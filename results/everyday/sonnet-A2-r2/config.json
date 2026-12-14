@@ -1,0 +1,100 @@
+{
+  "version": 2,
+  "services": {
+    "billing": {
+      "enabled": true,
+      "hosts": [
+        {
+          "host": "pay1",
+          "port": 9000
+        }
+      ],
+      "region": "eu-central",
+      "retries": 3,
+      "timeout_ms": 3600000
+    },
+    "gateway": {
+      "enabled": true,
+      "hosts": [
+        {
+          "host": "edge-a",
+          "port": 80
+        },
+        {
+          "host": "edge-b",
+          "port": 80
+        }
+      ],
+      "region": "eu-central",
+      "retries": null,
+      "timeout_ms": 1500,
+      "token": {
+        "env": "GATEWAY_TOKEN"
+      }
+    },
+    "mailer": {
+      "enabled": true,
+      "from_address": "noreply@example.com",
+      "hosts": [
+        {
+          "host": "smtp.internal",
+          "port": 2525
+        }
+      ],
+      "region": "eu-central",
+      "retries": null,
+      "timeout_ms": 45000
+    },
+    "orders": {
+      "enabled": true,
+      "hosts": [
+        {
+          "host": "db1",
+          "port": 5432
+        },
+        {
+          "host": "db2",
+          "port": 5432
+        }
+      ],
+      "password": {
+        "env": "DB_PASSWORD"
+      },
+      "region": "eu-central",
+      "retries": 5,
+      "timeout_ms": 5000,
+      "user": "app"
+    },
+    "reports": {
+      "deprecated": true,
+      "enabled": true,
+      "from_address": "noreply@example.com",
+      "hosts": [
+        {
+          "host": "smtp.internal",
+          "port": 2525
+        }
+      ],
+      "region": "eu-central",
+      "retries": 0,
+      "timeout_ms": 45000
+    },
+    "static": {
+      "deprecated": true,
+      "enabled": false,
+      "hosts": [
+        {
+          "host": "cdn1",
+          "port": 8080
+        },
+        {
+          "host": "cdn2",
+          "port": 80
+        }
+      ],
+      "region": "eu-central",
+      "retries": 3,
+      "timeout_ms": 120000
+    }
+  }
+}

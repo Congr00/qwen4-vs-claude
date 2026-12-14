@@ -1,0 +1,36 @@
+diff --git a/lib/matplotlib/cbook.py b/lib/matplotlib/cbook.py
+index c9699b2e21..1e65176c9a 100755
+--- a/lib/matplotlib/cbook.py
++++ b/lib/matplotlib/cbook.py
+@@ -788,6 +788,31 @@ class Grouper:
+     def __init__(self, init=()):
+         self._mapping = {weakref.ref(x): [weakref.ref(x)] for x in init}
+ 
++    def __getstate__(self):
++        # Convert weak refs to strong ones (preserving shared groups).
++        groups = {}
++        mapping = {}
++        for k, vs in self._mapping.items():
++            if k() is None:
++                continue
++            group = groups.get(id(vs))
++            if group is None:
++                group = groups[id(vs)] = [v() for v in vs if v() is not None]
++            mapping[k()] = group
++        return {**vars(self), "_mapping": mapping}
++
++    def __setstate__(self, state):
++        vars(self).update(state)
++        # Convert strong refs back to weak ones (preserving shared groups).
++        groups = {}
++        mapping = {}
++        for k, vs in self._mapping.items():
++            group = groups.get(id(vs))
++            if group is None:
++                group = groups[id(vs)] = [weakref.ref(v) for v in vs]
++            mapping[weakref.ref(k)] = group
++        self._mapping = mapping
++
+     def __contains__(self, item):
+         return weakref.ref(item) in self._mapping
+ 

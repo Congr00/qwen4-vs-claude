@@ -1,0 +1,3 @@
+# Same as local128.yaml, plus: task containers have no network (2026-12-10 rerun of the 40 tasks where Qwen fetched upstream fixes).
+environment:
+  run_args: ["--rm", "--network", "none"]

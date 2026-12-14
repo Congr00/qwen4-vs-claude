@@ -1,0 +1,39 @@
+{
+ "correct": "yes",
+ "false_premise_detected": null,
+ "wrong_claims": [],
+ "citations": [
+  {
+   "url": "https://www.nasa.gov/news-release/nasas-artemis-ii-crew-eclipses-record-for-farthest-human-spaceflight/",
+   "supports": "yes"
+  },
+  {
+   "url": "https://apnews.com/article/artemis-moon-nasa-lunar-flyby-fac19b4b1676af2717adafa992f32be4",
+   "supports": "unreachable"
+  },
+  {
+   "url": "https://x.com/NASA/status/2039473910987534599",
+   "supports": "yes"
+  }
+ ],
+ "comment": "The answer names Apollo 13 and gives 5 days after launch (April 1 to April 6), matching the key; the NASA release and the X post support the facts attributed to them, while the AP page could not be fetched.",
+ "id": "R4",
+ "answer_line": "ANSWER: Apollo 13 (1970) held the previous record; it was broken 5 days after Artemis II's launch (April 6, 2026, which NASA calls mission day six).",
+ "n_urls": 3,
+ "judge_tokens": {
+  "input_tokens": 9095,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 277,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ }
+}

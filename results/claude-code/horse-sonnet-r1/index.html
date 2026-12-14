@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Procedural 3D Horse – three.js</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #cfe0ea; font-family: system-ui, sans-serif; }
+  canvas { display: block; }
+  #hint {
+    position: fixed; left: 50%; bottom: 14px; transform: translateX(-50%);
+    color: #243; background: rgba(255,255,255,.55); padding: 6px 14px; border-radius: 14px;
+    font-size: 13px; pointer-events: none; backdrop-filter: blur(4px);
+  }
+</style>
+<script type="importmap">
+{ "imports": { "three": "./lib/three.module.js" } }
+</script>
+</head>
+<body>
+<div id="hint">Drag to orbit · scroll to zoom · right-drag to pan · <b>R</b> toggles auto-rotate</div>
+<script type="module" src="./horse.js"></script>
+</body>
+</html>

@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Realistic 3D Horse — three.js</title>
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; background: #0b0e14; }
+  #app { position: fixed; inset: 0; }
+  #hud {
+    position: fixed; left: 14px; bottom: 12px; z-index: 5;
+    font: 12px/1.5 system-ui, -apple-system, sans-serif;
+    color: rgba(235, 240, 250, 0.85);
+    background: rgba(10, 14, 22, 0.55);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 8px;
+    padding: 8px 12px;
+    user-select: none;
+    backdrop-filter: blur(4px);
+  }
+  #hud b { color: #ffd27f; font-weight: 600; }
+  #loading {
+    position: fixed; inset: 0; display: flex; align-items: center; justify-content: center;
+    color: #9fb0c8; font: 14px system-ui, sans-serif; z-index: 10; pointer-events: none;
+  }
+</style>
+</head>
+<body>
+<div id="app"></div>
+<div id="hud"><b>Horse</b> — drag to orbit · scroll to zoom · right-drag to pan</div>
+<div id="loading">loading three.js…</div>
+
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+  }
+}
+</script>
+
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+/* ------------------------------------------------------------------ */
+/* Renderer / scene / camera                                           */
+/* ------------------------------------------------------------------ */
+const container = document.getElementById('app');
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+renderer.setSize(window.innerWidth, window.innerHeight);
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.25;
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+container.appendChild(renderer.domElement);
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x0b0e14);
+scene.fog = new THREE.Fog(0x0b0e14, 26, 70);
+
+const camera = new THREE.PerspectiveCamera(45, window.innerWidth / window.innerHeight, 0.1, 200);
+camera.position.set(4.8, 2.6, 5.6);
+
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.target.set(0, 1.45, 0);
+controls.enableDamping = true;
+controls.dampingFactor = 0.06;
+controls.minDistance = 3;
+controls.maxDistance = 28;
+controls.maxPolarAngle = Math.PI * 0.495;
+
+document.getElementById('loading').remove();
+
+/* ------------------------------------------------------------------ */
+/* Lighting                                                            */
+/* ------------------------------------------------------------------ */
+const hemi = new THREE.HemisphereLight(0x9db4d8, 0x3a3325, 0.8);
+scene.add(hemi);
+
+const key = new THREE.DirectionalLight(0xfff1dc, 3.0);
+key.position.set(8, 12, 6);
+key.castShadow = true;
+key.shadow.mapSize.set(2048, 2048);
+key.shadow.camera.left = -9;
+key.shadow.camera.right = 9;
+key.shadow.camera.top = 9;
+key.shadow.camera.bottom = -9;
+key.shadow.camera.near = 1;
+key.shadow.camera.far = 40;
+key.shadow.bias = -0.0004;
+key.shadow.normalBias = 0.02;
+scene.add(key);
+
+const fill = new THREE.DirectionalLight(0x8fb2ff, 0.5);
+fill.position.set(-7, 6, -8);
+scene.add(fill);
+
+const rim = new THREE.DirectionalLight(0xffe6c0, 0.7);
+rim.position.set(-4, 7, 9);
+scene.add(rim);
+
+/* ------------------------------------------------------------------ */
+/* Materials                                                           */
+/* ------------------------------------------------------------------ */
+const coatMat = new THREE.MeshStandardMaterial({ color: 0x7a4a26, roughness: 0.62, metalness: 0.04 });
+const darkCoatMat = new THREE.MeshStandardMaterial({ color: 0x5e3719, roughness: 0.65, metalness: 0.03 });
+const maneMat = new THREE.MeshStandardMaterial({ color: 0x241811, roughness: 0.85, metalness: 0.0 });
+const hoofMat = new THREE.MeshStandardMaterial({ color: 0x2b2b30, roughness: 0.35, metalness: 0.15 });
+const eyeMat = new THREE.MeshStandardMaterial({ color: 0x0a0806, roughness: 0.12, metalness: 0.0 });
+const groundMat = new THREE.MeshStandardMaterial({ color: 0x2e3d28, roughness: 1.0, metalness: 0.0 });
+
+/* ------------------------------------------------------------------ */
+/* Helpers                                                             */
+/* ------------------------------------------------------------------ */
+const V3 = (x, y, z) => new THREE.Vector3(x, y, z);
+const UP = V3(0, 1, 0);
+
+function mesh(geo, mat, x = 0, y = 0, z = 0) {
+  const m = new THREE.Mesh(geo, mat);
+  m.position.set(x, y, z);
+  m.castShadow = true;
+  m.receiveShadow = true;
+  return m;
+}
+
+// A bone: tapered cylinder between two points with rounded sphere caps.
+// Points are in the coordinate space of `parent`.
+function bone(parent, mat, from, to, rFrom, rTo, radialSeg = 12) {
+  const dir = to.clone().sub(from);
+  const len = dir.length();
+  const g = new THREE.Group();
+  g.position.copy(from);
+  g.quaternion.setFromUnitVectors(UP, dir.clone().normalize());
+  parent.add(g);
+  // CylinderGeometry(radiusTop, radiusBottom, ...): top is at +Y, i.e. the `to` end.
+  const shaft = new THREE.Mesh(new THREE.CylinderGeometry(rTo, rFrom, len, radialSeg, 1, true), mat);
+  shaft.position.y = len / 2;
+  shaft.castShadow = true;
+  shaft.receiveShadow = true;
+  g.add(shaft);
+  const capA = new THREE.Mesh(new THREE.SphereGeometry(rFrom, radialSeg, radialSeg), mat);
+  capA.castShadow = true;
+  capA.receiveShadow = true;
+  g.add(capA);
+  const capB = new THREE.Mesh(new THREE.SphereGeometry(rTo, radialSeg, radialSeg), mat);
+  capB.position.y = len;
+  capB.castShadow = true;
+  capB.receiveShadow = true;
+  g.add(capB);
+  return g;
+}
+
+const DOWN = V3(0, -1, 0);
+
+// A fur/hair blade: cone with its wide root at `pos`, tip pointing along `dir`
+// (expressed in `parent` space). Flattened into a lock of hair.
+function blade(parent, mat, pos, dir, len, width) {
+  const geo = new THREE.ConeGeometry(width, len, 5);
+  geo.rotateX(Math.PI);          // tip now at -Y
+  geo.translate(0, -len / 2, 0); // root at the pivot
+  const m = new THREE.Mesh(geo, mat);
+  m.position.copy(pos);
+  m.quaternion.setFromUnitVectors(DOWN, dir.clone().normalize());
+  m.scale.set(0.45, 1, 1);       // flatten: thin side-to-side, wide along the flow
+  m.castShadow = true;
+  m.receiveShadow = true;
+  parent.add(m);
+  return m;
+}
+
+/* ------------------------------------------------------------------ */
+/* Ground                                                              */
+/* ------------------------------------------------------------------ */
+const ground = new THREE.Mesh(new THREE.CircleGeometry(45, 64), groundMat);
+ground.rotation.x = -Math.PI / 2;
+ground.receiveShadow = true;
+scene.add(ground);
+
+const grid = new THREE.GridHelper(40, 40, 0x3d5236, 0x33452e);
+grid.material.transparent = true;
+grid.material.opacity = 0.25;
+grid.position.y = 0.002;
+scene.add(grid);
+
+/* ------------------------------------------------------------------ */
+/* The horse                                                           */
+/* ------------------------------------------------------------------ */
+const horse = new THREE.Group();
+scene.add(horse);
+
+/* --- Torso ---------------------------------------------------------- */
+// Barrel: chest -> belly -> rump, slightly tapered at both ends.
+const barrel = mesh(new THREE.CapsuleGeometry(0.62, 1.5, 8, 20), coatMat, 0, 1.55, -0.05);
+barrel.rotation.x = Math.PI / 2;      // capsule axis -> Z (body length)
+barrel.scale.set(0.88, 1, 0.94);      // narrower than tall; slightly deeper at back
+horse.add(barrel);
+
+// Chest / shoulder mass
+const chest = mesh(new THREE.SphereGeometry(0.56, 20, 16), coatMat, 0, 1.5, 0.86);
+chest.scale.set(0.92, 1.0, 0.9);
+horse.add(chest);
+
+// Rump / hindquarters
+const rump = mesh(new THREE.SphereGeometry(0.6, 20, 16), coatMat, 0, 1.62, -0.95);
+rump.scale.set(0.95, 1.0, 1.0);
+horse.add(rump);
+
+// Withers bump
+const withers = mesh(new THREE.SphereGeometry(0.3, 16, 12), coatMat, 0, 2.0, 0.55);
+withers.scale.set(0.7, 0.75, 1.2);
+horse.add(withers);
+
+// Belly fullness
+const belly = mesh(new THREE.SphereGeometry(0.58, 20, 16), coatMat, 0, 1.38, 0.0);
+belly.scale.set(0.82, 0.9, 1.25);
+horse.add(belly);
+
+/* --- Neck & head ---------------------------------------------------- */
+// Neck: group pitched up-forward; the bone runs along local +Z.
+// (Negative X rotation tips +Z upward.)
+const neck = new THREE.Group();
+neck.position.set(0, 1.95, 0.92);
+neck.rotation.x = -0.45;
+horse.add(neck);
+
+bone(neck, coatMat, V3(0, 0, 0), V3(0, 0.1, 1.15), 0.42, 0.26, 16);
+
+// Crest muscle along the top of the neck
+const crest = mesh(new THREE.SphereGeometry(0.3, 14, 12), coatMat, 0, 0.22, 0.55);
+crest.scale.set(0.6, 0.8, 1.9);
+neck.add(crest);
+
+// Head group at the top of the neck, pitched back down so the muzzle
+// sits roughly level and the ears point up.
+const head = new THREE.Group();
+head.position.set(0, 0.12, 1.2);
+head.rotation.x = 0.51;
+neck.add(head);
+
+// Skull
+const skull = mesh(new THREE.SphereGeometry(0.3, 18, 14), coatMat, 0, 0.05, 0.12);
+skull.scale.set(0.82, 0.95, 1.15);
+head.add(skull);
+
+// Face: tapered bone from skull toward the muzzle (local +Z)
+bone(head, coatMat, V3(0, 0.02, 0.18), V3(0, -0.18, 0.82), 0.24, 0.13, 14);
+
+// Muzzle
+const muzzle = mesh(new THREE.SphereGeometry(0.15, 14, 12), darkCoatMat, 0, -0.2, 0.86);
+muzzle.scale.set(0.9, 0.85, 1.1);
+head.add(muzzle);
+
+// Nostrils
+for (const sx of [-1, 1]) {
+  const n = mesh(new THREE.SphereGeometry(0.035, 8, 8), eyeMat, sx * 0.07, -0.21, 1.0);
+  n.scale.set(1, 1.3, 0.6);
+  head.add(n);
+}
+
+// Eyes
+for (const sx of [-1, 1]) {
+  const eye = mesh(new THREE.SphereGeometry(0.055, 12, 10), eyeMat, sx * 0.21, 0.1, 0.28);
+  head.add(eye);
+  // brow ridge
+  const brow = mesh(new THREE.SphereGeometry(0.07, 10, 8), coatMat, sx * 0.2, 0.16, 0.26);
+  brow.scale.set(0.7, 0.5, 1.0);
+  head.add(brow);
+}
+
+// Ears
+for (const sx of [-1, 1]) {
+  const ear = mesh(new THREE.ConeGeometry(0.07, 0.24, 10), coatMat, sx * 0.14, 0.34, -0.02);
+  ear.rotation.set(-0.15, 0, sx * -0.25);
+  head.add(ear);
+  const inner = mesh(new THREE.ConeGeometry(0.04, 0.16, 8), darkCoatMat, sx * 0.14, 0.33, 0.0);
+  inner.rotation.set(-0.15, 0, sx * -0.25);
+  head.add(inner);
+}
+
+// Forelock between the ears, hanging down over the forehead
+for (let i = 0; i < 5; i++) {
+  const sx = (i - 2) * 0.04;
+  blade(head, maneMat, V3(sx, 0.28, 0.2), V3(sx * 1.5, -0.6, 0.8), 0.28, 0.035);
+}
+
+/* --- Mane (crest of the neck, swept up-and-back so it clears the body) */
+const manePivots = [];
+const jitter = i => {
+  const x = Math.sin(i * 12.9898) * 43758.5453;
+  return x - Math.floor(x);
+};
+for (let i = 0; i < 16; i++) {
+  const t = i / 15;
+  const z = 0.15 + t * 0.9;
+  // Root the blades on top of the neck silhouette (bone + crest muscle).
+  const boneTop = 0.087 * z + (0.42 - 0.139 * z);
+  const dz = (z - 0.55) / 0.57;
+  const crestTop = 0.22 + 0.24 * Math.sqrt(Math.max(0, 1 - dz * dz));
+  const pivot = new THREE.Group();
+  pivot.position.set(0, Math.max(boneTop, crestTop) + 0.02, z);
+  neck.add(pivot);
+  manePivots.push(pivot);
+  const len = (0.34 - t * 0.12) * (0.85 + 0.3 * jitter(i));
+  blade(pivot, maneMat, V3(0, 0, 0), V3(0, 0.7, -0.7), len, 0.065);
+}
+
+/* --- Tail ------------------------------------------------------------ */
+const tailRoot = new THREE.Group();
+tailRoot.position.set(0, 1.85, -1.45); // tucked into the rump so the join is seamless
+tailRoot.rotation.x = 2.35; // bones run along +Z: dock angles back-and-down
+horse.add(tailRoot);
+
+const tailPivots = [tailRoot];
+let parent = tailRoot;
+const segLens = [0.45, 0.4, 0.35, 0.3];
+for (let i = 0; i < segLens.length; i++) {
+  bone(parent, i < 2 ? coatMat : maneMat, V3(0, 0, 0), V3(0, 0, segLens[i]), 0.09 - i * 0.015, 0.075 - i * 0.015, 8);
+  if (i < segLens.length - 1) {
+    const g = new THREE.Group();
+    g.position.set(0, 0, segLens[i]);
+    parent.add(g);
+    tailPivots.push(g);
+    parent = g;
+  }
+}
+// Tail hair tuft, continuing the tail's fall and flaring out
+for (let i = 0; i < 6; i++) {
+  const a = (i / 6) * Math.PI * 2;
+  blade(parent, maneMat, V3(Math.cos(a) * 0.04, Math.sin(a) * 0.04, segLens[segLens.length - 1]), V3(Math.cos(a) * 0.35, Math.sin(a) * 0.35, 0.9), 0.4, 0.04);
+}
+
+/* --- Legs ------------------------------------------------------------ */
+// Local space of each leg group: hip at origin, +Z forward, -Y down.
+// Segment lengths are chosen so a straight leg planted at mid-stance
+// puts the hoof exactly on the ground (HIP_Y = 1.53):
+//   front: 0.66 + 0.59 + 0.28 = 1.53   (0.28 = pastern 0.14 + hoof 0.14)
+//   hind:  0.67 + 0.58 + 0.28 = 1.53
+const HIP_Y = 1.53;
+function buildLeg(front, side) {
+  const leg = new THREE.Group();
+  leg.position.set(side * 0.42, HIP_Y, front ? 0.78 : -0.92);
+  horse.add(leg);
+
+  const hip = new THREE.Group();
+  leg.add(hip);
+
+  // Thigh / upper section
+  const upperLen = front ? 0.66 : 0.67;
+  bone(hip, front ? coatMat : darkCoatMat, V3(0, 0, 0), V3(0, -upperLen, front ? 0.03 : -0.08), front ? 0.22 : 0.28, 0.14, 12);
+  if (!front) {
+    // Hindquarter muscle mass
+    const thigh = mesh(new THREE.SphereGeometry(0.3, 14, 12), darkCoatMat, 0, -0.12, -0.05);
+    thigh.scale.set(0.75, 1.25, 1.0);
+    hip.add(thigh);
+  }
+
+  // Knee / hock joint
+  const knee = new THREE.Group();
+  knee.position.set(0, -upperLen, front ? 0.03 : -0.08);
+  hip.add(knee);
+
+  const kneeBall = mesh(new THREE.SphereGeometry(front ? 0.12 : 0.11, 12, 10), coatMat, 0, 0, 0);
+  knee.add(kneeBall);
+
+  // Lower section (cannon) — nearly vertical
+  const lowerLen = front ? 0.59 : 0.58;
+  bone(knee, coatMat, V3(0, 0, 0), V3(0, -lowerLen, front ? -0.02 : 0.05), 0.08, 0.055, 10);
+
+  // Fetlock
+  const fetlock = new THREE.Group();
+  fetlock.position.set(0, -lowerLen, front ? -0.02 : 0.05);
+  knee.add(fetlock);
+
+  // Pastern + hoof: hoof top meets the pastern end, so the hoof center
+  // sits 0.14 + 0.07 below the fetlock and its bottom is 0.28 below.
+  const pasternLen = 0.14;
+  bone(fetlock, coatMat, V3(0, 0, 0), V3(0, -pasternLen, 0.02), 0.055, 0.06, 8);
+  const hoof = mesh(new THREE.CylinderGeometry(0.08, 0.095, 0.14, 12), hoofMat, 0, -pasternLen - 0.07, 0.02);
+  fetlock.add(hoof);
+
+  // Lateral-sequence walk: LF 0, RH 0.25, RF 0.5, LH 0.75
+  const phase = front ? (side > 0 ? 0.0 : 0.5) : (side > 0 ? 0.75 : 0.25);
+
+  return { hip, knee, fetlock, front, phase };
+}
+
+const legs = [];
+for (const front of [true, false]) {
+  for (const side of [-1, 1]) {
+    legs.push(buildLeg(front, side));
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/* Animation: walk cycle                                                */
+/* ------------------------------------------------------------------ */
+const TAU = Math.PI * 2;
+const STANCE = 0.6;      // fraction of the cycle the hoof is planted
+const HIP_SWING = 0.24;  // hip rotation amplitude during stance (rad)
+
+function legPose(l, p) {
+  // p in [0,1): 0..STANCE stance (planted), STANCE..1 swing.
+  // Negative hip rotation.x swings the leg forward; front knees fold
+  // forward (negative), hind hocks fold backward (positive).
+  let hipA, kneeA, fetA;
+  if (p < STANCE) {
+    const s = (p / STANCE) * 2 - 1;              // -1 (touchdown) .. +1 (toe-off)
+    hipA = HIP_SWING * s;
+    const bend = 0.06 + 0.06 * Math.max(0, -s);  // slight flex, more at touchdown
+    kneeA = l.front ? -bend : bend;
+    fetA = -0.04;
+  } else {
+    const s = (p - STANCE) / (1 - STANCE);       // 0 .. 1
+    const lift = Math.sin(Math.PI * s);
+    hipA = THREE.MathUtils.lerp(HIP_SWING, -HIP_SWING, THREE.MathUtils.smoothstep(s, 0, 1));
+    const fold = 0.1 + 0.5 * lift;               // fold the leg up to clear the ground
+    kneeA = l.front ? -fold : fold * 0.8;
+    fetA = -0.12 * lift;
+  }
+  l.hip.rotation.x = hipA;
+  l.knee.rotation.x = kneeA;
+  l.fetlock.rotation.x = fetA;
+}
+
+const clock = new THREE.Clock();
+let walkT = 0;
+const WALK_SPEED = 0.55; // cycles per second
+
+function animate() {
+  const dt = Math.min(clock.getDelta(), 0.05);
+  walkT += dt * WALK_SPEED;
+  const t = walkT % 1;
+
+  // Legs
+  for (const l of legs) {
+    legPose(l, (t + l.phase) % 1);
+  }
+
+  // Body bob & sway (two beats per cycle)
+  const bob = Math.sin(t * TAU * 2);
+  horse.position.y = bob * 0.025;
+  horse.rotation.z = Math.sin(t * TAU) * 0.012;
+  horse.rotation.x = Math.sin(t * TAU * 2 + 1.2) * 0.008;
+
+  // Head nod, counter to the bob
+  head.rotation.x = 0.51 + Math.sin(t * TAU * 2 + 2.4) * 0.05;
+  neck.rotation.x = -0.45 + Math.sin(t * TAU * 2 + 2.0) * 0.03;
+
+  // Tail swish: negative base curl bends the fall downward, tip to the ground
+  for (let i = 1; i < tailPivots.length; i++) {
+    tailPivots[i].rotation.y = Math.sin(t * TAU + i * 0.9) * 0.12;
+    tailPivots[i].rotation.x = -0.14 + Math.sin(t * TAU * 0.5 + i) * 0.04;
+  }
+  tailRoot.rotation.z = Math.sin(t * TAU * 0.7) * 0.08;
+
+  // Mane sway
+  for (let i = 0; i < manePivots.length; i++) {
+    manePivots[i].rotation.z = Math.sin(t * TAU + i * 0.55) * 0.09;
+    manePivots[i].rotation.x = Math.sin(t * TAU * 0.8 + i * 0.4) * 0.05;
+  }
+}
+
+renderer.setAnimationLoop(() => {
+  animate();
+  controls.update();
+  renderer.render(scene, camera);
+});
+
+/* ------------------------------------------------------------------ */
+/* Resize                                                              */
+/* ------------------------------------------------------------------ */
+window.addEventListener('resize', () => {
+  camera.aspect = window.innerWidth / window.innerHeight;
+  camera.updateProjectionMatrix();
+  renderer.setSize(window.innerWidth, window.innerHeight);
+});
+</script>
+</body>
+</html>

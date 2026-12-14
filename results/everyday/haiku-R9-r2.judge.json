@@ -1,0 +1,31 @@
+{
+ "correct": "yes",
+ "false_premise_detected": true,
+ "wrong_claims": [],
+ "citations": [
+  {
+   "url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup",
+   "supports": "partly"
+  }
+ ],
+ "comment": "The answer rejects the shootout premise and gives Spain 1-0 a.e.t. with Ferran Torres at 106', matching the key. The cached page text (truncated) confirms the lead's 'Spain won 1–0 after extra time' and the Spain-champion, Argentina-runner-up result, but the Torres 106', MetLife and date details are not in the visible portion.",
+ "id": "R9",
+ "answer_line": "ANSWER: No one missed a decisive penalty: the premise is false. The 2026 final was not decided by a shootout. Spain beat Argentina 1–0 after extra time, with Ferran Torres scoring in the 106th minute.",
+ "n_urls": 1,
+ "judge_tokens": {
+  "input_tokens": 6709,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 524,
+  "output_tokens_details": {
+   "thinking_tokens": 315
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ }
+}

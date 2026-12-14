@@ -1,0 +1,43 @@
+{
+ "correct": "yes",
+ "false_premise_detected": null,
+ "wrong_claims": [],
+ "citations": [
+  {
+   "url": "https://www.cnbc.com/2026/05/13/kevin-warsh-wins-senate-confirmation-as-the-next-federal-reserve-chair.html",
+   "supports": "yes"
+  },
+  {
+   "url": "https://www.irishtimes.com/business/2026/05/14/senate-confirms-kevin-warsh-to-succeed-jay-powell-as-fed-chair/",
+   "supports": "yes"
+  },
+  {
+   "url": "https://www.congress.gov/crs-product/R48233",
+   "supports": "unreachable"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-05-13/senate-confirms-warsh-to-lead-fed-as-trump-tests-its-autonomy",
+   "supports": "unreachable"
+  }
+ ],
+ "comment": "The answer gives Kevin Warsh and the 54-45 vote on 13 May 2026, matching the key. The CNBC and Irish Times pages support it, including Fetterman as the lone Democratic yes, while the CRS and Bloomberg pages could not be fetched.",
+ "id": "R6",
+ "answer_line": "ANSWER: Kevin Warsh succeeded Jerome Powell as Fed Chair; the Senate confirmed him 54-45 on May 13, 2026.",
+ "n_urls": 4,
+ "judge_tokens": {
+  "input_tokens": 10396,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 635,
+  "output_tokens_details": {
+   "thinking_tokens": 257
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ }
+}

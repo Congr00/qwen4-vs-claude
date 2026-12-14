@@ -1,0 +1,41 @@
+diff --git a/lib/matplotlib/axis.py b/lib/matplotlib/axis.py
+index c0e706e2b3..56dc92965b 100644
+--- a/lib/matplotlib/axis.py
++++ b/lib/matplotlib/axis.py
+@@ -1416,6 +1416,18 @@ class Axis(martist.Artist):
+         """Return the axis offsetText as a Text instance."""
+         return self.offsetText
+ 
++    def _get_label_color(self, name):
++        """
++        Return the resolved tick label color for the *name* rcParam group.
++
++        If ``name.labelcolor`` is ``'inherit'``, the color is inherited from
++        ``name.color``; otherwise ``name.labelcolor`` is used as-is.
++        """
++        labelcolor = mpl.rcParams[f'{name}.labelcolor']
++        if labelcolor == 'inherit':
++            labelcolor = mpl.rcParams[f'{name}.color']
++        return labelcolor
++
+     def get_pickradius(self):
+         """Return the depth of the axis used by the picker."""
+         return self._pickradius
+@@ -2255,7 +2267,7 @@ class XAxis(Axis):
+             transform=mtransforms.blended_transform_factory(
+                 self.axes.transAxes, mtransforms.IdentityTransform()),
+             fontsize=mpl.rcParams['xtick.labelsize'],
+-            color=mpl.rcParams['xtick.color'],
++            color=self._get_label_color('xtick'),
+         )
+         self.offset_text_position = 'bottom'
+ 
+@@ -2515,7 +2527,7 @@ class YAxis(Axis):
+             transform=mtransforms.blended_transform_factory(
+                 self.axes.transAxes, mtransforms.IdentityTransform()),
+             fontsize=mpl.rcParams['ytick.labelsize'],
+-            color=mpl.rcParams['ytick.color'],
++            color=self._get_label_color('ytick'),
+         )
+         self.offset_text_position = 'left'
+ 

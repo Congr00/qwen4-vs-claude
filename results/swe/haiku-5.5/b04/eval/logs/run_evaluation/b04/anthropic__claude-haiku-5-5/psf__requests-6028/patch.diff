@@ -1,0 +1,15 @@
+diff --git a/requests/utils.py b/requests/utils.py
+index 1c2ae4e0..e97ca6bd 100644
+--- a/requests/utils.py
++++ b/requests/utils.py
+@@ -974,6 +974,10 @@ def prepend_scheme_if_needed(url, new_scheme):
+     if not netloc:
+         netloc, path = path, netloc
+ 
++    if auth:
++        # Preserve any credentials (e.g. proxy auth) that parse_url split out
++        netloc = '@'.join([auth, netloc])
++
+     if scheme is None:
+         scheme = new_scheme
+     if path is None:

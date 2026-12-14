@@ -1,0 +1,1 @@
+{"id": "R5", "correct": "yes", "false_premise_detected": null, "wrong_claims": [], "answer_line": "ANSWER: Python 3.15.0 final was released on 2026-10-09 (Friday). The extra third release candidate (3.15.0rc3, released 2026-10-02) was caused by PEP 810 (explicit lazy imports), which had last-minute release blockers."}

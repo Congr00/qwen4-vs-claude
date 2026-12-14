@@ -1,0 +1,1 @@
+{"id": "R5", "correct": "yes", "false_premise_detected": null, "wrong_claims": [], "answer_line": "ANSWER: Python 3.15.0 final was released on 9 October 2026; the extra rc3 (and postponement from the originally planned 1 Oct, then the week of 2 Oct) was caused by last-minute lazy-import release blockers, i.e. PEP 810 (explicit lazy imports)."}

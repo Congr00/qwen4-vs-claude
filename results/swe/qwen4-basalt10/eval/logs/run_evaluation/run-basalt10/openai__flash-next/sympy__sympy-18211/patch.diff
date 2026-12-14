@@ -1,0 +1,27 @@
+diff --git a/sympy/core/relational.py b/sympy/core/relational.py
+index f581bfa3c4..a3f37cbe0b 100644
+--- a/sympy/core/relational.py
++++ b/sympy/core/relational.py
+@@ -388,11 +388,20 @@ def __nonzero__(self):
+ 
+     def _eval_as_set(self):
+         # self is univariate and periodicity(self, x) in (0, None)
+-        from sympy.solvers.inequalities import solve_univariate_inequality
++        from sympy.solvers.solveset import solveset
+         syms = self.free_symbols
+         assert len(syms) == 1
+         x = syms.pop()
+-        return solve_univariate_inequality(self, x, relational=False)
++        if x.is_extended_real is False:
++            # inequalities are not defined on the complex domain; only
++            # equalities/inequalities (Eq/Ne) can be solved there
++            if isinstance(self, (Equality, Unequality)):
++                domain = S.Complexes
++            else:
++                return S.EmptySet
++        else:
++            domain = S.Reals
++        return solveset(self, x, domain)
+ 
+     @property
+     def binary_symbols(self):

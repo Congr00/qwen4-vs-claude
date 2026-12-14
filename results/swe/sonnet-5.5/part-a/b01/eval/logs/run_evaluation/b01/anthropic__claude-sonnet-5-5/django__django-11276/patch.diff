@@ -1,0 +1,51 @@
+diff --git a/django/utils/html.py b/django/utils/html.py
+index 9c519978f5..0fca1edb52 100644
+--- a/django/utils/html.py
++++ b/django/utils/html.py
+@@ -2,6 +2,7 @@
+ 
+ import json
+ import re
++from html import escape as html_escape
+ from html.parser import HTMLParser
+ from urllib.parse import (
+     parse_qsl, quote, unquote, urlencode, urlsplit, urlunsplit,
+@@ -24,15 +25,6 @@ word_split_re = re.compile(r'''([\s<>"']+)''')
+ simple_url_re = re.compile(r'^https?://\[?\w', re.IGNORECASE)
+ simple_url_2_re = re.compile(r'^www\.|^(?!http)\w[^@]+\.(com|edu|gov|int|mil|net|org)($|/.*)$', re.IGNORECASE)
+ 
+-_html_escapes = {
+-    ord('&'): '&amp;',
+-    ord('<'): '&lt;',
+-    ord('>'): '&gt;',
+-    ord('"'): '&quot;',
+-    ord("'"): '&#39;',
+-}
+-
+-
+ @keep_lazy(str, SafeString)
+ def escape(text):
+     """
+@@ -43,7 +35,7 @@ def escape(text):
+     This may result in double-escaping. If this is a concern, use
+     conditional_escape() instead.
+     """
+-    return mark_safe(str(text).translate(_html_escapes))
++    return mark_safe(html_escape(str(text)))
+ 
+ 
+ _js_escapes = {
+diff --git a/docs/releases/3.0.txt b/docs/releases/3.0.txt
+index b279f9a451..a89dd01cd5 100644
+--- a/docs/releases/3.0.txt
++++ b/docs/releases/3.0.txt
+@@ -348,6 +348,9 @@ Miscellaneous
+   the session and :func:`django.contrib.auth.logout` no longer preserves the
+   session's language after logout.
+ 
++* :func:`django.utils.html.escape` now uses :func:`html.escape` from the
++  standard library. It converts ``'`` to ``&#x27;`` rather than ``&#39;``.
++
+ .. _deprecated-features-3.0:
+ 
+ Features deprecated in 3.0

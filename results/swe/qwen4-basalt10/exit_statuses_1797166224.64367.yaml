@@ -1,0 +1,13 @@
+instances_by_exit_status:
+    BadRequestError:
+    - sympy__sympy-19040
+    Submitted:
+    - pytest-dev__pytest-7571
+    - sphinx-doc__sphinx-8035
+    - sphinx-doc__sphinx-9658
+    - sympy__sympy-13757
+    - sympy__sympy-13852
+    - sympy__sympy-16597
+    - sympy__sympy-18211
+    - sympy__sympy-19495
+    - sympy__sympy-22714

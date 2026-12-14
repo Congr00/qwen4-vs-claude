@@ -1,0 +1,2527 @@
+order_id,date,region,product,qty,unit_price
+52869,25 Feb 2026,west,Kettle,5,"84,00 zł"
+50823,1 Jul 2026,South,Toaster,1,"129,99"
+54083,12/11/2026,East,Mixer,2,"394,49 zł"
+53486,10/10/2026,East,Scale,6,59.99
+51448,2026/04/23,South,Toaster,1,PLN 119.99
+51084,2026-01-13,North,Air fryer,6,"459,00 zł"
+52697,30 Jul 2026,South,Toaster,6,"124,00 zł"
+53152,2026/10/13, east,Toaster,6,"129,99"
+52964,2026-04-18,West,Scale,3,"59,99"
+51251,2026-05-20,SOUTH ,Coffee grinder,6,"179,00"
+50618,15/09/2026,North,Blender,3 pcs,"239,49"
+52666,2026-09-29,North , scale,2,59.00
+53751,26/06/2026,south, toaster,6,PLN 129.49
+53213,2026/11/22, NORTH,Toaster,2,PLN 129.00
+50410,24 Oct 2026,East,Kettle,5,PLN 84.49
+54339,25/01/2026,West,Air fryer,4,"449,00"
+51699,2026-05-13,East,Toaster,6 pcs,"124,49"
+50924,10/11/2026,East,Blender,2,249.49
+52280,02/01/2026,West,Coffee grinder,2,PLN 179.00
+53115,2026/07/20,south, air fryer,4,"459,99 zł"
+52311,16 Feb 2026, NORTH,Blender,4,249.49
+50457,2026/05/24,East,Air fryer,6,"459,00"
+51404,23/11/2026, east,Kettle,6,PLN 89.49
+50154,13/11/2026, east,Coffee grinder,2,"174,99"
+53947,14 Jan 2026,East,Toaster,4,PLN 129.00
+53457,18 Nov 2026,north,Mixer,1 pcs,"399,00"
+53931,17 Mar 2026, NORTH,Mixer,3,399.99
+54450,2026/09/08,South,Toaster,6,PLN 129.00
+54184,10 Jan 2026,west, toaster,5,PLN 129.00
+51153,21/10/2026,SOUTH ,Mixer,1,"399,49 zł"
+54307,2026/03/11,SOUTH ,Coffee grinder,5,174.00
+53579,2026/11/23,south,Toaster,2,"119,00"
+50800,2026-01-25,north,Toaster,3,?
+51110,2026/09/12, east,Blender,3,PLN 249.49
+53715,2026-07-14,South,Coffee grinder,5,PLN 179.49
+51816,5 Sep 2026,west,Mixer,1,399.99
+50649,2026/02/03, east,Blender,5,"244,00 zł"
+51606,2026/01/31,SOUTH ,Coffee grinder,4,179.00
+51967,2026-06-11,south,Kettle,4,79.49
+54244,2026/08/09,west,Scale,5,"59,49"
+53371,2026-07-06,WEST, mixer,6,"394,99"
+54397,21/03/2026,north,Blender,-1,"244,49 zł"
+50996,07/07/2026,East,Kettle,3 pcs,"79,00 zł"
+54697,28/01/2026,East,Scale,6,PLN 59.00
+51352,2026-09-13,WEST,Mixer,2,"399,99"
+53447,21/02/2026,West,Coffee grinder,4,179.99
+53001,2026/01/10,East, scale,4,?
+53374,3 Jun 2026, east,Toaster,3,"129,49 zł"
+54063,17/06/2026,North ,Mixer,5,"389,49 zł"
+53470,2026/08/26,West,Mixer,6,
+53581,2026/09/02,WEST,Coffee grinder,1 pcs,"179,00 zł"
+53690,2026/11/12,SOUTH ,Toaster,6,PLN 129.99
+53698,20/09/2026,West,Toaster,1,PLN 119.00
+52360,21/02/2026, east,Mixer,6,PLN 399.49
+54248,2026-02-28,North ,Mixer,6,"399,99 zł"
+53500,2026/05/08,East,Scale,6,"59,49"
+52162,2026-10-24,West,Kettle,5,89.99
+54288,2026/08/01, east,Blender,3,239.49
+51490,2026/05/07,WEST,Toaster,4 pcs,129.49
+51529,22/09/2026,North , air fryer,5,"459,49 zł"
+52735,2026/02/25,WEST,Mixer,2,399.99
+51758,11 May 2026,WEST,Coffee grinder,6,179.00
+53224,2026/06/30,West,Toaster,6,124.49
+53241,2026-04-19,WEST,Scale,1,PLN 49.49
+52015,2026-02-17,South,Air fryer,3,PLN 449.99
+50434,2026/04/15,SOUTH ,Mixer,1 pcs,"399,00"
+51416,15 Sep 2026, east,Kettle,5 pcs,PLN 89.49
+50474,2026-04-14, east,Toaster,6,129.49
+51204,21/11/2026,West,Kettle,4,"89,00 zł"
+52137,2026/02/13,SOUTH ,Scale,6 pcs,"59,49 zł"
+53027,26/06/2026,North,Kettle,-1,
+52905,17 Apr 2026,South, coffee grinder,4 pcs,179.49
+52144,02/07/2026,SOUTH ,Coffee grinder,4,"179,99"
+53396,2026/11/09, east, scale,5,59.00
+51918,21/08/2026,West,Blender,3 pcs,"239,00 zł"
+53603,2026/11/13, NORTH,Air fryer,-1,"459,99 zł"
+52789,2026-08-04,north,Mixer,-2,394.00
+52139,2026/11/17,North ,Scale,4,59.49
+52007,22 May 2026, east,Toaster,3 pcs,"129,00"
+50098,2026/09/18,west,Air fryer,3 pcs,"449,00"
+50130,2026-10-05,north,Kettle,-1,PLN 89.49
+50763,29/01/2026,North ,Toaster,3,"119,00 zł"
+52853,2026-02-20,WEST,Kettle,5 pcs,"89,49 zł"
+54256,9 Jul 2026, NORTH,Blender,1,"249,00"
+54260,2026/10/10,South,Coffee grinder,1,PLN 169.49
+51479,2026/11/02,East,Kettle,6,PLN 89.99
+54568,20 Feb 2026,West,Blender,3,PLN 244.00
+52854,2026-03-29,West,Mixer,1,PLN 399.99
+53331,06/04/2026,west,Air fryer,5,?
+50052,21/06/2026,East,Mixer,5 pcs,399.99
+52127,16/05/2026,west,Toaster,1 pcs,"129,99"
+53207,13/03/2026, east,Scale,1,"59,99"
+54101,2026-02-22,south,Air fryer,4,PLN 449.49
+50942,06/07/2026,north,Scale,5,PLN 54.49
+53831,08/07/2026,East,Air fryer,5,449.00
+50204,2026-07-05, east, mixer,1 pcs,"399,00 zł"
+50281,27/01/2026,East,Scale,1 pcs,59.00
+50124,12/09/2026,South,Kettle,3 pcs,84.49
+50941,2026/05/20, east,Blender,1 pcs,"249,00 zł"
+53720,3 Jan 2026,East,Kettle,5,"89,99 zł"
+52096,16/10/2026,WEST,Scale,3,49.00
+53244,16/11/2026,North,Mixer,2,389.49
+50195,2026-08-16, NORTH, coffee grinder,6,PLN 179.49
+54119,14/03/2026,West,Mixer,3,"394,99 zł"
+53936,2026/08/13,south,Coffee grinder,2 pcs,n/a
+52344,2026-07-25,west,Scale,6,"59,49 zł"
+51674,15/03/2026,West,Toaster,4,PLN 129.99
+54124,26/04/2026,South,Coffee grinder,6,PLN 169.00
+51916,16 Feb 2026, NORTH,Toaster,2 pcs,"129,99 zł"
+51442,2026/11/17,south, kettle,6,89.00
+52877,2026-02-14,south,Scale,5,59.49
+53471,2026-05-30,north,Toaster,6,"129,00 zł"
+51263,21 May 2026,south,Air fryer,2,"454,49"
+53047,18 Nov 2026,North,Mixer,4,"399,49 zł"
+50777,29/08/2026,west,Kettle,6,"84,49"
+51970,15/10/2026,north,Blender,6 pcs,"249,49"
+50389,12/06/2026,SOUTH ,Coffee grinder,6,179.99
+52266,09/04/2026,north,Kettle,1,"84,00"
+50598,13/06/2026,WEST,Air fryer,3,449.49
+51218,2026-10-28,East,Blender,3,PLN 249.49
+51830,18/02/2026,North ,Mixer,5 pcs,"389,00 zł"
+53754,2026/09/06,East,Scale,4 pcs,"59,99"
+54282,2026-08-13,west,Blender,5,249.49
+52921,24/09/2026,SOUTH ,Blender,2,"239,00"
+50816,2026-03-26,West,Mixer,1,"399,49"
+50812,28 Apr 2026,South,Mixer,4,"399,00 zł"
+53054,2026/08/30,SOUTH ,Blender,6,"249,49 zł"
+53288,2026/02/05,SOUTH ,Air fryer,4,"459,49 zł"
+53328,2026-10-28,north, toaster,2,"129,49 zł"
+51588,30/08/2026,North,Toaster,6 pcs,124.99
+54164,13/05/2026,SOUTH ,Air fryer,5 pcs,"459,49 zł"
+51079,4 Jun 2026, east,Air fryer,6,PLN 459.00
+50377,2026/04/09,SOUTH ,Kettle,3,"89,00"
+50709,2026/06/08,SOUTH , scale,6,54.99
+51575,2026/10/11,SOUTH ,Scale,3,59.99
+54673,31/01/2026,South,Mixer,3,394.00
+50306,2026-05-18,West,Air fryer,3,"459,49"
+51877,2026/11/18,West,Kettle,1,79.99
+53781,2026/11/11, NORTH,Kettle,2,PLN 89.49
+51965,2026-08-30, east,Coffee grinder,2,179.00
+54723,22/04/2026,WEST,Mixer,3,PLN 399.99
+53641,2026/03/11,North,Toaster,3,PLN 129.49
+54271,22 Jun 2026, NORTH,Toaster,3 pcs,"119,49 zł"
+51171,2026-03-24,north,Air fryer,2,459.00
+52870,2026/03/30,South,Coffee grinder,2 pcs,?
+51158,16/06/2026,North , mixer,3,PLN 399.00
+50602,2026-06-21,North ,Coffee grinder,2 pcs,PLN 179.99
+52676,28 Oct 2026,East,Blender,1 pcs,"239,99 zł"
+52091,4 Jul 2026,North,Mixer,1 pcs,389.49
+52240,23/09/2026,north,Scale,3,"59,99 zł"
+53658,06/07/2026, east,Scale,1 pcs,"54,00"
+52469,2026-08-16,North,Kettle,1,"79,00"
+52029,9 May 2026,south,Air fryer,4,459.00
+50003,4 Jun 2026,West,Mixer,2,"399,49 zł"
+50700,24/01/2026,west,Mixer,6,"399,99"
+51292,08/08/2026,south,Blender,4,"249,00"
+53777,25 Oct 2026,East,Air fryer,4,459.99
+52484,13 Apr 2026,SOUTH ,Blender,2 pcs,"249,99"
+52539,2026/09/09,SOUTH ,Mixer,1,399.99
+53306,5 Mar 2026,South,Blender,-2,244.99
+52727,2026/09/08, east,Air fryer,4,"454,00"
+53514,2026-07-24,North ,Scale,2,49.00
+53873,2026/09/29,SOUTH ,Kettle,3,"79,49"
+51638,05/02/2026,west,Scale,4,"59,99 zł"
+54349,04/03/2026,SOUTH ,Scale,3,49.99
+50555,2026/04/11,North,Mixer,4,PLN 399.99
+52204,2026-09-29,WEST,Kettle,4,PLN 79.00
+51149,06/03/2026,SOUTH ,Air fryer,6 pcs,"454,49"
+50013,2026-02-21,WEST,Kettle,4,"89,00 zł"
+50547,8 Apr 2026, east,Toaster,4 pcs,"129,99 zł"
+50019,2026/11/17,WEST,Kettle,1,"89,99"
+52982,01/04/2026,East,Scale,1,"49,00"
+52757,11 Mar 2026,North,Toaster,4,PLN 124.49
+50273,19 Oct 2026, east,Air fryer,2 pcs,"449,49 zł"
+52284,2026-11-26,south,Mixer,6,"399,49 zł"
+53260,2026/08/28,East, air fryer,3 pcs,459.00
+52918,2026-10-03,South,Kettle,4,PLN 89.49
+51919,2026/02/04,south,Blender,2,PLN 249.00
+51252,2026-08-05,North, toaster,3,124.00
+53570,2026/11/09, NORTH,Scale,5,"59,99"
+53906,2026-02-15,East,Mixer,4,"399,00"
+54000,25 Nov 2026,west,Blender,4,244.49
+50132,2026/11/26,East,Air fryer,4,"449,00 zł"
+51585,25/02/2026,west,Air fryer,5,PLN 459.49
+50586,04/02/2026,East,Air fryer,-2,"459,99"
+53368,18/03/2026, east,Blender,6 pcs,PLN 239.00
+51551,30/10/2026,west,Air fryer,2,454.00
+50255,03/02/2026,North ,Coffee grinder,-2,"179,99 zł"
+53036,2026-04-12,WEST,Kettle,6,"89,99 zł"
+51895,15 Oct 2026,SOUTH ,Mixer,3 pcs,"399,49 zł"
+50989,2026/05/20,WEST,Toaster,5,"129,00"
+52535,26/03/2026,North ,Blender,2,PLN 244.49
+53238,2026/01/18,south,Air fryer,5,"449,99 zł"
+50179,27/11/2026,West,Kettle,5,"89,99"
+51378,10/04/2026,WEST,Blender,5,"249,99 zł"
+50467,2026/06/20,south,Scale,3 pcs,PLN 54.00
+50520,2026-05-26,East,Air fryer,5,"459,49"
+50398,2026/06/16,west,Scale,5,"59,00"
+50485,2026-10-20,South,Scale,3,"54,00 zł"
+53896,20 Mar 2026, NORTH,Kettle,1,89.49
+52607,19/08/2026,South,Air fryer,-1,PLN 459.00
+53437,22 Jan 2026, east,Air fryer,6,"459,49"
+51178,2026/05/23,North ,Coffee grinder,5,PLN 179.99
+51119,2026-11-29,south,Toaster,4,"129,99"
+51136,24 Jan 2026,north,Coffee grinder,1,179.49
+51976,19/04/2026,North ,Kettle,5,89.99
+52968,2026/03/29,West,Scale,5 pcs,59.49
+51264,04/05/2026, NORTH,Blender,1,244.00
+52667,22/10/2026,North ,Kettle,6 pcs,"89,00"
+51677,19 Feb 2026,west,Mixer,1,PLN 399.49
+54796,2026/03/27,north,Toaster,6,"129,49"
+51086,20/04/2026,SOUTH ,Mixer,2,394.00
+50434,2026/04/15,SOUTH ,Mixer,1 pcs,"399,00"
+50370,23 Jun 2026,East,Toaster,2,129.99
+52993,22 Jun 2026,South,Mixer,3,PLN 399.99
+52779,16 Jul 2026,north,Coffee grinder,1,"179,00"
+53765,30 Oct 2026,South,Scale,2,54.00
+53671,2026-03-18,south,Toaster,3 pcs,129.99
+52657,28/11/2026,East, coffee grinder,1,"174,99 zł"
+54378,2026/01/04,SOUTH ,Scale,5,PLN 59.49
+52152,18/08/2026,west, toaster,4,"129,00"
+53369,27/01/2026,North , mixer,-1,PLN 399.49
+50945,27/03/2026, east,Scale,3,"59,99"
+50014,2026/03/17,SOUTH ,Air fryer,1,"459,99 zł"
+54460,25/04/2026,north,Scale,6 pcs,"59,00"
+51937,2026/04/12,North,Toaster,1,"124,00 zł"
+54678,2026-11-26,South,Toaster,2,"129,00"
+54625,2026/02/15,SOUTH ,Air fryer,-2,459.99
+51645,2026/05/27, NORTH,Mixer,6,"399,99"
+52359,21 Jan 2026, east, toaster,5,"119,00"
+51517,14 Jun 2026,South,Air fryer,5 pcs,PLN 459.49
+52815,2026-11-16,south,Coffee grinder,3,PLN 179.00
+53823,16/02/2026,WEST,Scale,1,"59,49"
+54542,2026-07-05,East,Scale,2,"49,00 zł"
+54654,25/03/2026,west,Kettle,1,PLN 84.00
+53008,29/07/2026, east,Mixer,3,PLN 394.49
+50257,2026/02/17,North,Scale,2 pcs,"59,49 zł"
+54448,23 Jun 2026,south,Kettle,2,PLN 89.49
+53427,12/09/2026, east,Scale,6,PLN 59.99
+54392,23 Oct 2026,North ,Blender,3,249.00
+53601,2026-04-01,south,Mixer,6 pcs,399.00
+50006,2026-03-26,West, coffee grinder,5,"169,00"
+50117,2026-05-20,South,Toaster,6,129.99
+52234,2026/05/01,SOUTH ,Mixer,1,"389,49 zł"
+53912,29 Apr 2026,SOUTH ,Toaster,5,129.49
+50840,24 Nov 2026,East,Blender,3,249.49
+51513,14/07/2026,WEST,Coffee grinder,2,"169,99"
+52788,2026/11/17,west,Toaster,4,PLN 124.49
+54712,2026-06-25,SOUTH ,Mixer,4,399.49
+50446,2026/10/01,WEST,Blender,4,
+50541,15 Aug 2026, east,Toaster,1 pcs,"129,00 zł"
+54279,2026/07/27,SOUTH ,Coffee grinder,5,"174,49"
+54013,27/03/2026,SOUTH ,Blender,1,PLN 239.99
+51230,2026/10/19,WEST,Blender,2,PLN 249.99
+50634,2026-06-01,East,Toaster,4,"129,99 zł"
+50618,15/09/2026,North,Blender,3 pcs,"239,49"
+52459,4 Apr 2026,North,Mixer,1,"399,00"
+51807,18/11/2026,North ,Blender,5,"249,00"
+53117,2026/06/17,East,Coffee grinder,4,179.49
+53911,2026/04/25, NORTH,Kettle,3,"89,49 zł"
+52890,12/01/2026,East,Toaster,5,124.99
+54445,09/04/2026,north,Mixer,5,"399,49 zł"
+54383,2026/11/11, east,Coffee grinder,1 pcs,"179,00"
+50804,04/02/2026,North ,Blender,2,239.99
+53793,06/11/2026,WEST,Kettle,3,PLN 84.00
+52056,2026-08-15,East,Scale,2,59.49
+50356,2 Feb 2026,East,Toaster,2,129.99
+51957,2026/02/05,East,Toaster,3,124.99
+50509,16 Jul 2026,East, mixer,5,"394,00"
+52392,2026-06-27, NORTH,Scale,6,59.49
+52866,2026/11/19,west,Mixer,2,399.00
+52156,2026/11/11,WEST,Scale,5,"59,00"
+50278,2026-06-17,west,Mixer,2 pcs,PLN 399.99
+51275,27/05/2026,north,Kettle,6,"84,99 zł"
+54643,2026/03/05,SOUTH ,Blender,1,249.00
+54556,2026/01/26,West,Air fryer,5,"459,99 zł"
+53689,04/03/2026,SOUTH , kettle,5,"89,99 zł"
+50404,2026-11-20, NORTH,Toaster,5 pcs,"129,00"
+51524,2026/11/16,north,Toaster,4,PLN 119.99
+54428,2026/05/16,west,Kettle,2,89.49
+54199,2026/06/21,West,Kettle,3 pcs,PLN 89.49
+50368,2026/07/11,SOUTH ,Coffee grinder,1,PLN 179.99
+52974,16 Nov 2026,west,Air fryer,6,n/a
+54469,2026-06-06,WEST,Toaster,6 pcs,"124,49"
+51515,9 Nov 2026,West,Kettle,3,"84,00 zł"
+53127,2026/06/17,south,Coffee grinder,2,"174,00 zł"
+53683,17/03/2026,SOUTH ,Coffee grinder,6,"174,99"
+54388,2026/04/10,North ,Scale,1,59.49
+54651,16 Nov 2026, east,Coffee grinder,-2,PLN 179.49
+51835,2026-02-03,west,Mixer,4,399.99
+50398,2026/06/16,west,Scale,5,"59,00"
+54364,7 Nov 2026,South,Blender,1,PLN 249.99
+53060,2026/01/05,SOUTH ,Blender,2,"244,99"
+52023,2026/06/03,North ,Kettle,4,"89,49"
+54202,01/11/2026,East,Scale,3 pcs,"59,99 zł"
+54688,2026/09/02,West,Coffee grinder,5,"174,00"
+51894,9 Mar 2026, east, blender,3,PLN 249.49
+53735,2026-06-11,SOUTH ,Kettle,2 pcs,"84,00"
+51595,2026-02-11, NORTH,Mixer,1,"389,00"
+50525,2026-07-30, NORTH,Coffee grinder,2 pcs,179.00
+52987,2026/08/06,south,Kettle,3 pcs,89.00
+53158,2026-06-12,South,Kettle,6,89.99
+52022,21 Apr 2026,East,Coffee grinder,5,"169,99 zł"
+50191,2026-01-14,SOUTH ,Coffee grinder,2,"179,49"
+54790,2026-10-21,WEST,Coffee grinder,1,179.00
+51294,2026/11/26,West,Coffee grinder,4,"179,49 zł"
+51113,2026/09/10,East,Scale,5,"54,99 zł"
+51478,8 May 2026,SOUTH ,Coffee grinder,6,"179,99 zł"
+50498,2026-04-14, NORTH,Mixer,1 pcs,"399,00 zł"
+50670,2026-05-04,north,Blender,3,244.49
+51268,28 Jul 2026, NORTH,Mixer,4,399.00
+50396,2026/02/12,SOUTH ,Toaster,1,"124,99"
+53416,2026/02/04,North ,Air fryer,2,"459,00"
+52487,2026/04/13,North , blender,2,"239,00 zł"
+52217,2026/03/24,WEST,Air fryer,3,PLN 459.49
+53387,20 Nov 2026,WEST,Toaster,5,129.49
+52626,28/02/2026,west,Coffee grinder,2,179.49
+50951,21 Jul 2026,North ,Air fryer,6,"459,00 zł"
+50167,2026-05-17,WEST,Air fryer,2,"459,99 zł"
+51740,1 Jun 2026,west,Air fryer,1,459.99
+52027,1 Mar 2026, east,Kettle,3,"89,49"
+54498,21 Sep 2026,North,Mixer,2,
+52030,15 Jun 2026,south,Air fryer,4,"459,99 zł"
+52167,2026/03/19,West,Blender,5,"249,99"
+51436,23 Oct 2026, east,Air fryer,2,"459,00 zł"
+50076,14/03/2026,North ,Air fryer,1,PLN 459.00
+50908,2026/11/07,East,Coffee grinder,4,PLN 179.49
+52765,2026-08-10, east,Blender,4 pcs,239.49
+51074,25/01/2026, NORTH,Toaster,4 pcs,"129,99 zł"
+52342,07/03/2026,north, kettle,5 pcs,89.00
+51891,20 Jan 2026,West,Coffee grinder,6 pcs,179.99
+54375,16 Feb 2026,north,Mixer,5,"399,99 zł"
+50029,2026/02/25, NORTH,Air fryer,5,"459,99"
+54338,2026/04/28, east,Kettle,3,89.49
+51648,2026-10-26,north,Air fryer,1,PLN 459.99
+53322,2026-03-13,SOUTH ,Scale,6,PLN 59.99
+51708,2026-01-15,South,Coffee grinder,6,"179,00 zł"
+52080,25 May 2026,north, mixer,4,"399,49 zł"
+52444,2026-04-03,North,Scale,2,59.99
+54421,2026/06/26,north,Blender,5,PLN 244.49
+53385,2026/06/20,East,Kettle,1,"79,49 zł"
+52379,2026/08/26, NORTH, coffee grinder,5 pcs,n/a
+53489,2026/10/12,East,Air fryer,3,PLN 454.00
+51082,24 Aug 2026,WEST,Mixer,-2,PLN 394.00
+54605,4 May 2026, east,Blender,5,249.00
+54637,2026-06-27,East,Scale,2 pcs,59.00
+51998,2026-06-11, east,Mixer,1 pcs,"399,00"
+52012,12/02/2026, NORTH,Kettle,3 pcs,"89,99 zł"
+50227,2026/03/15,SOUTH ,Kettle,4,89.49
+50161,2026/02/04,SOUTH ,Scale,2,PLN 59.00
+50716,2026/10/11,East,Scale,6 pcs,"59,49"
+52309,23/07/2026,north, kettle,1,89.49
+52393,29 Mar 2026,North ,Blender,4,"239,00 zł"
+52040,2026/09/23,North ,Air fryer,1,PLN 449.99
+54223,18/06/2026,South,Coffee grinder,6,179.49
+54627,2026/07/09,south, kettle,4,"79,49"
+51921,2026-08-26,North,Coffee grinder,4,"179,99"
+51890,19 Jun 2026,SOUTH ,Air fryer,3 pcs,PLN 459.49
+54162,18 Mar 2026,west, blender,6,"249,49"
+52440,01/06/2026,WEST,Air fryer,3,459.00
+52287,2026-08-14,west,Kettle,6,PLN 89.49
+54650,02/11/2026,west,Kettle,5,"89,00 zł"
+54227,15/08/2026,North,Air fryer,5,PLN 449.00
+54640,9 Nov 2026, east,Toaster,3,129.00
+53092,2026/07/20, NORTH,Blender,2,?
+51562,25 Oct 2026,south,Coffee grinder,5,174.00
+51414,2026-07-17,SOUTH ,Air fryer,1,PLN 459.49
+52799,2026-01-19,North,Coffee grinder,4,PLN 179.49
+54320,3 Jan 2026,East,Coffee grinder,5,179.00
+54536,2026/05/08,north,Kettle,6,PLN 79.99
+50035,16/01/2026,West,Toaster,3 pcs,"119,99"
+53395,2026/04/12,WEST, air fryer,5,"459,00 zł"
+51666,28/06/2026,south, kettle,4,89.00
+50550,16 Sep 2026,WEST,Kettle,2,79.99
+53506,2026/09/20,East,Air fryer,4,PLN 459.00
+54742,2026/09/16,west, air fryer,2,"459,49 zł"
+50180,12 Sep 2026,north,Blender,4,"249,99"
+51788,26 Aug 2026,west,Coffee grinder,4,174.00
+51757,15 May 2026, east,Kettle,6,PLN 84.00
+52933,11 Sep 2026,WEST, coffee grinder,3,"179,49"
+53254,3 May 2026,SOUTH ,Blender,6,"244,49 zł"
+51042,2026-02-18,West,Air fryer,2,PLN 449.99
+51768,2026-11-06,west,Air fryer,1,454.00
+52804,2026-11-02,West,Toaster,2,129.49
+51038,2026/03/03,North ,Toaster,1,"119,49 zł"
+51727,2026/10/21, NORTH,Air fryer,-2,?
+51194,2026-06-26,west,Mixer,3,399.00
+51875,10/04/2026, NORTH,Toaster,6,"129,99"
+50443,2026/02/08,East,Scale,6 pcs,59.49
+54692,16/01/2026,East,Blender,4,"244,99"
+51499,2026/05/24,west,Air fryer,6,PLN 459.99
+52255,24 Apr 2026,West,Scale,6,59.49
+52808,2026/11/05,East, kettle,1,89.49
+52874,2026/08/24, east,Blender,4,244.00
+52688,07/05/2026, east,Kettle,4 pcs,89.00
+51739,21/04/2026,WEST,Toaster,3,"129,99 zł"
+52249,2026-09-05,West,Scale,3,"49,99 zł"
+53924,2026-03-01,west, toaster,2,"129,00"
+52558,2026/03/19,SOUTH ,Toaster,6 pcs,"124,00"
+53518,2026-08-27,north,Coffee grinder,6,"169,49 zł"
+51225,2026/01/12,WEST,Air fryer,6,"449,49"
+51038,2026/03/03,North ,Toaster,1,"119,49 zł"
+51510,13 Nov 2026,south,Mixer,1,"399,00"
+53355,2026-11-19,south,Air fryer,2,"459,00"
+50081,30/03/2026,WEST,Scale,5,PLN 54.49
+54803,05/09/2026, east,Toaster,1,119.49
+51115,2026-11-20,West,Kettle,1,79.00
+54514,11/11/2026,North ,Coffee grinder,1,
+52364,10/10/2026,North,Kettle,-1,79.99
+51008,1 Aug 2026,south,Toaster,1 pcs,129.49
+50760,19/07/2026, NORTH,Mixer,2,394.00
+53670,01/05/2026,North,Air fryer,2,459.99
+53271,2026-06-03,south,Mixer,6 pcs,
+51958,2026/01/25, NORTH,Mixer,6 pcs,"399,49"
+51610,30/07/2026,south,Coffee grinder,6,179.00
+50152,12 Aug 2026,north,Scale,5,"54,49 zł"
+54582,2026/06/04,west,Toaster,2,PLN 119.99
+54741,2026/07/22, NORTH,Mixer,2 pcs,"399,99 zł"
+51650,2026-05-24,North ,Scale,-2,PLN 59.49
+53262,2026/02/17,north,Air fryer,2,459.00
+53844,16/03/2026,WEST,Air fryer,3,459.49
+51587,14/07/2026, east,Coffee grinder,1,179.49
+50381,28 Apr 2026,SOUTH ,Air fryer,3,PLN 454.00
+50092,2026/06/13,North ,Mixer,1 pcs,PLN 394.99
+50297,02/11/2026,North,Toaster,5 pcs,129.49
+51324,31 Aug 2026,East,Mixer,1 pcs,399.00
+54709,2026/06/05,north,Blender,4 pcs,"249,99 zł"
+51372,16 Mar 2026,West, blender,4,PLN 249.99
+54042,03/05/2026,north,Scale,6 pcs,"49,99"
+50674,14 Jun 2026,west,Blender,5 pcs,"249,99"
+52038,2026/06/07,East,Toaster,6,PLN 129.49
+53090,2026/01/04,south,Air fryer,6 pcs,PLN 449.00
+52141,12/05/2026,SOUTH , kettle,6,89.49
+52102,05/09/2026, east,Air fryer,3,PLN 459.99
+51237,24/05/2026,SOUTH ,Scale,4,59.49
+52928,12/11/2026,WEST,Blender,3,PLN 244.49
+52381,2026-02-27, NORTH,Toaster,6,"119,49"
+52680,6 Jun 2026, NORTH,Blender,1,PLN 249.00
+53160,04/09/2026,south,Scale,5,"49,00"
+51328,2026-11-13,west,Air fryer,3,449.99
+50338,27 Aug 2026,SOUTH ,Scale,3,"59,00 zł"
+50040,19/06/2026,SOUTH , mixer,6,"399,99 zł"
+51753,09/02/2026,south,Air fryer,-2,"459,49"
+52554,2026-02-06,north,Blender,3,244.00
+52304,22 Nov 2026, east,Coffee grinder,1,"174,49 zł"
+53885,2026-10-23,East,Air fryer,1,"459,00 zł"
+52371,11 Feb 2026, east,Kettle,3,"79,00"
+50832,12/07/2026,South,Toaster,6,PLN 124.99
+53292,01/09/2026,South,Mixer,4,389.49
+52497,22 Feb 2026,East,Coffee grinder,6,PLN 179.00
+50801,2026/11/28,East, scale,4 pcs,PLN 59.49
+51813,2026-06-22, east, coffee grinder,5 pcs,"179,99"
+53281,2026/01/25, east, scale,4,"49,00 zł"
+53496,2026/10/15,South,Coffee grinder,1,"169,49"
+52952,2026/07/20, east,Mixer,6,"399,49"
+51453,17 Oct 2026,SOUTH ,Blender,3,249.00
+52174,17 Feb 2026,north,Air fryer,3,"459,49 zł"
+53564,21/05/2026,west,Toaster,1,"129,99 zł"
+50316,2026-10-26,South,Scale,5,PLN 59.00
+53985,2026-07-10,west,Toaster,2,PLN 119.99
+54281,2026-07-13,South,Mixer,1,"399,00 zł"
+50826,2026/07/24,south,Air fryer,6,459.00
+53124,15/10/2026,north,Toaster,2,"129,49 zł"
+53216,28 Aug 2026,South,Scale,1,"59,00"
+51977,29/08/2026,WEST,Air fryer,6,PLN 459.00
+53847,2026/02/28,SOUTH ,Coffee grinder,5,PLN 179.00
+54080,10/03/2026,WEST,Toaster,5,"119,49"
+54409,31/07/2026,South,Coffee grinder,3,"179,99"
+52350,2026/02/05,north,Coffee grinder,5,179.00
+53775,2026/07/01,North,Mixer,4,399.99
+50587,2026/02/28,North,Toaster,6,129.99
+53280,2026/11/15,south,Coffee grinder,4,"179,49"
+53642,2026-05-06,west,Mixer,4,"399,00 zł"
+51558,2026/02/11,SOUTH ,Scale,1 pcs,54.99
+51190,2026/02/22,West,Coffee grinder,3,?
+54648,2026-02-03, NORTH,Kettle,1,89.00
+51148,2026/03/14,South,Coffee grinder,5,"174,00 zł"
+53015,06/10/2026,WEST,Blender,3,"239,49 zł"
+53196,2026/05/11,North,Air fryer,4 pcs,"459,49 zł"
+50978,16 Apr 2026, NORTH,Coffee grinder,3,"169,00"
+53061,26/08/2026,East,Mixer,1 pcs,PLN 394.49
+53050,2026-01-02,WEST,Mixer,6,"399,49"
+51999,2026/05/28,South,Toaster,3 pcs,"129,49"
+53509,2026/09/20,West,Mixer,3,PLN 394.00
+54077,2026/06/04,South,Scale,2,PLN 49.99
+52336,2026/10/29,south,Kettle,5,89.00
+53788,24/02/2026,South,Mixer,4,"394,49"
+50450,17/10/2026,SOUTH ,Air fryer,5,"459,00 zł"
+51714,25 Mar 2026,East,Coffee grinder,4,"179,00 zł"
+51710,10 Nov 2026,north,Mixer,4,"399,49 zł"
+53714,2026-11-10,west,Blender,1,"244,49"
+53022,2026/10/09, NORTH, kettle,6,89.49
+50900,24 Jul 2026,South, toaster,4,"124,99 zł"
+50472,27/03/2026, east,Scale,1,59.49
+50857,2026-10-31,East,Kettle,2,"89,00"
+51711,16/02/2026, east,Air fryer,3,"459,99"
+53177,02/09/2026, NORTH,Coffee grinder,3,169.49
+54665,2026-04-14,WEST,Toaster,5,124.99
+52691,2026-07-24,south,Blender,3,"249,99"
+53988,2026-07-30,north,Blender,3,"249,49"
+51857,20/06/2026, east, coffee grinder,3,179.00
+54502,2026-08-31,WEST,Air fryer,3,PLN 459.99
+53484,2026-08-09,North,Blender,1,249.00
+52526,2026-01-15,WEST,Blender,2,PLN 239.99
+54267,22/05/2026,west,Coffee grinder,6,"179,49 zł"
+50548,11/08/2026,North ,Scale,5 pcs,59.00
+50596,2026/03/02,North,Kettle,4,"89,49 zł"
+50138,2026-07-07,west,Kettle,3,"89,49"
+54654,25/03/2026,west,Kettle,1,PLN 84.00
+50208,2026-04-26,North,Scale,2,PLN 59.99
+51461,27 Nov 2026,West,Scale,2,"49,49 zł"
+50790,2026-01-23,south,Coffee grinder,2 pcs,179.00
+54738,2026/01/16,WEST,Kettle,6,PLN 84.99
+52980,2026-09-24,South,Kettle,5,"84,49"
+53147,2026/02/28,WEST,Kettle,1 pcs,"84,99"
+50880,31/08/2026,south,Blender,6,"244,49"
+53380,2026/02/01,north,Blender,5,"249,00 zł"
+53625,2026-01-02,west,Coffee grinder,6,179.99
+50712,2026/08/22,south,Kettle,2,89.99
+54717,2026-11-14,south,Air fryer,1,454.99
+50044,31/03/2026,West,Toaster,1,PLN 129.99
+52219,30/10/2026,North,Blender,1,?
+53634,15 Jul 2026,North,Toaster,2,"119,99 zł"
+52670,2026-09-18,WEST, coffee grinder,6,174.99
+51595,2026-02-11, NORTH,Mixer,1,"389,00"
+54696,9 Feb 2026,West,Kettle,2 pcs,"79,49"
+50867,2026-03-23,South,Air fryer,5,454.00
+50886,2026-01-03,East,Scale,4 pcs,"59,00 zł"
+53424,2026/08/31,WEST,Mixer,2,PLN 399.00
+51018,03/01/2026,south,Coffee grinder,2,?
+52810,2026-09-10,north,Mixer,1,"389,00"
+53246,19/08/2026,North,Blender,2 pcs,"249,49"
+51200,2026-01-28,North,Kettle,4,PLN 89.00
+52410,27/07/2026,WEST,Scale,6,59.49
+54027,2026-10-02,West,Air fryer,-2,"454,49 zł"
+52645,2026-03-20,SOUTH ,Coffee grinder,2,"179,49"
+52712,2026-08-26,South,Kettle,-1,89.49
+53595,14 Jan 2026,East,Blender,2,249.00
+50664,2026-08-14, east,Kettle,1,PLN 89.99
+52684,07/07/2026,North ,Toaster,3,"129,00 zł"
+51567,2026/06/08,North ,Toaster,3,124.00
+51445,23 Sep 2026,South,Kettle,3,PLN 89.99
+50697,25 Jun 2026,West,Kettle,3 pcs,PLN 89.99
+50793,2026-10-15,south, scale,6,54.49
+51733,2026/01/21, east,Air fryer,6,"459,00"
+54217,25 Mar 2026,SOUTH ,Toaster,1,119.99
+53202,2026-07-16,SOUTH ,Kettle,3,"84,00"
+50129,2026/04/26,South,Coffee grinder,1 pcs,PLN 179.99
+50613,09/08/2026,WEST,Blender,4 pcs,"249,49 zł"
+50828,14/01/2026,SOUTH ,Kettle,5,"84,00"
+51652,17 Oct 2026,north,Coffee grinder,5,174.00
+54593,8 Sep 2026,south,Toaster,2,124.49
+53383,2026-03-17,WEST,Coffee grinder,2,"179,99"
+52017,2026-07-04,WEST,Kettle,1,PLN 79.99
+52599,2026-02-24,WEST,Blender,4,PLN 244.49
+51502,11/10/2026,North ,Scale,6 pcs,"59,00 zł"
+50895,2026-06-10,South,Kettle,5 pcs,PLN 89.99
+50084,11/06/2026,WEST,Scale,3,"59,00"
+53095,2026/01/31,SOUTH ,Air fryer,6,PLN 449.99
+52213,2026-03-05,west,Blender,5,PLN 249.49
+54612,2026/09/09,East,Scale,3,"59,49 zł"
+51303,2026-07-03,SOUTH ,Blender,5,"249,99 zł"
+50192,28 Sep 2026,South,Mixer,5,"399,99"
+50983,18/03/2026,SOUTH , scale,1,"54,49 zł"
+52123,27 Nov 2026,East,Coffee grinder,1 pcs,PLN 174.49
+51919,2026/02/04,south,Blender,2,PLN 249.00
+51164,24/04/2026,SOUTH ,Scale,4,PLN 59.99
+51671,2026-06-07, NORTH, toaster,6,"129,00 zł"
+50639,28 Apr 2026,East,Kettle,2,PLN 89.00
+53192,2026-08-13, NORTH,Coffee grinder,4 pcs,PLN 179.00
+50322,17/06/2026,south,Scale,2,"59,49"
+54665,2026-04-14,WEST,Toaster,5,124.99
+53351,23/11/2026,SOUTH ,Kettle,4,79.49
+54130,2026-09-06,SOUTH ,Scale,5 pcs,PLN 59.99
+52557,2026/03/09,East,Mixer,4,PLN 399.99
+52830,23/04/2026,WEST,Mixer,3,"394,00"
+54711,7 Nov 2026,North ,Kettle,6,PLN 84.49
+50324,15/11/2026,South,Scale,5,54.99
+53791,2026/03/04, NORTH,Kettle,1,"79,00 zł"
+50669,2026/05/16,WEST,Coffee grinder,1,PLN 179.00
+53550,21 Feb 2026,South,Kettle,3,"84,49"
+52004,2026/09/15, east,Mixer,5,"394,00"
+51545,2026/03/30, NORTH,Blender,3,"244,00 zł"
+52872,2026/04/14,south,Toaster,2 pcs,129.99
+54159,2026-10-01,West,Toaster,4,PLN 119.99
+53806,30/10/2026,west,Scale,6,"59,49 zł"
+53904,2026-07-20,north,Mixer,6,"389,00"
+50864,12/08/2026,South,Air fryer,1 pcs,"454,49 zł"
+54228,28/04/2026,South,Blender,6,"249,99 zł"
+53576,2026/05/08,East,Mixer,1,PLN 389.49
+51887,03/06/2026,WEST,Kettle,3,"89,49"
+53836,2026/08/20,West,Kettle,6,PLN 89.99
+51344,20 Apr 2026,west,Scale,2,PLN 49.49
+54325,2026-02-08,North,Kettle,5,"84,00 zł"
+53967,2026/09/19,SOUTH ,Blender,3,"249,99 zł"
+51155,26/11/2026,south,Mixer,5,"399,00"
+50499,2026/04/25,SOUTH ,Scale,2,"54,00"
+54786,25/11/2026,North ,Mixer,3,"394,49"
+54440,11 May 2026,North,Kettle,5,"89,49"
+54463,2026/09/10,south,Air fryer,5,449.49
+54038,13/10/2026,south,Toaster,6,129.49
+51750,2026-06-28,WEST,Toaster,1,129.00
+50261,2026/09/01,West,Kettle,2,"84,49"
+50963,02/08/2026,WEST,Blender,4,PLN 244.99
+52486,2026-11-27, NORTH, scale,6,PLN 59.00
+51644,01/10/2026,south,Toaster,3,119.49
+54196,2026/07/15,East,Kettle,5,"89,49"
+50948,5 Jan 2026,west,Air fryer,1,"454,00 zł"
+54629,2026/02/17,WEST,Mixer,5 pcs,"399,00 zł"
+54052,2026-02-15,East,Coffee grinder,1,PLN 169.00
+53013,26/10/2026, east,Air fryer,1,459.00
+51695,2026-11-14,East,Blender,1,PLN 249.99
+51564,3 Mar 2026,SOUTH ,Air fryer,3 pcs,PLN 459.99
+53235,02/05/2026,South,Toaster,5,"119,00"
+50740,2026/10/03, east,Mixer,2,"389,00 zł"
+50045,2026-09-25, NORTH,Coffee grinder,6,"179,99"
+50568,2026-07-28,south,Mixer,-1,"399,99"
+51441,15/11/2026,North, toaster,2,PLN 129.00
+51437,24/03/2026,west,Kettle,5,89.49
+52837,2026-02-07,WEST,Scale,4,"49,99 zł"
+51151,17 Feb 2026, NORTH,Coffee grinder,6 pcs,179.00
+52798,04/10/2026,west,Kettle,-1,"89,00 zł"
+51698,27 Jun 2026,East,Mixer,2 pcs,PLN 399.00
+51773,2026-10-02, east,Toaster,4,129.49
+50906,10/07/2026,west,Toaster,5,124.00
+51591,30 Mar 2026,East,Mixer,5,"399,00"
+54412,2026/05/21,North,Scale,3,49.00
+53812,08/05/2026, east,Toaster,1 pcs,PLN 129.00
+52352,12 Jun 2026,south,Coffee grinder,6,"179,99"
+52237,22 Jan 2026,west,Scale,3 pcs,"59,00"
+53780,8 Mar 2026,north,Mixer,3,"394,99 zł"
+51262,31 May 2026, NORTH, toaster,4,"119,49"
+53377,2026-02-21,West,Blender,6 pcs,"249,99"
+53800,17 Sep 2026,north,Coffee grinder,5,179.99
+53427,12/09/2026, east,Scale,6,PLN 59.99
+53039,21/08/2026,WEST,Mixer,4,399.00
+51500,14/06/2026,WEST,Scale,2,59.49
+50901,2 Jan 2026, east,Scale,4,59.49
+50456,31 Jul 2026, NORTH,Coffee grinder,5 pcs,
+54301,15 May 2026,West,Coffee grinder,6,"179,99 zł"
+50217,06/02/2026,north,Scale,3,"59,49 zł"
+50269,2026-03-06,SOUTH ,Mixer,4,"399,49"
+53762,2026-05-04,North ,Air fryer,3,PLN 459.99
+52306,7 Jun 2026,SOUTH ,Toaster,3,PLN 129.99
+52446,2026-02-17,North ,Coffee grinder,2,179.99
+51601,03/07/2026,South,Blender,6 pcs,239.99
+52061,12 Feb 2026,East,Scale,2,"59,00"
+53859,2026-03-03,SOUTH ,Scale,5,PLN 54.49
+52584,26 Mar 2026,SOUTH ,Kettle,1 pcs,PLN 84.00
+50275,2026/03/20,west, blender,4,239.00
+53834,2026/04/10, east, toaster,4,"124,00"
+52888,2026-06-25, east,Scale,3,PLN 54.00
+52450,2026/01/07,north,Blender,3,"244,99 zł"
+52721,2026-07-29,North ,Toaster,3,"124,49 zł"
+53524,2026-08-31,South,Kettle,5 pcs,"84,99 zł"
+53827,05/05/2026, east,Scale,1,"49,49 zł"
+52784,13 May 2026,SOUTH ,Blender,6 pcs,?
+54366,3 Nov 2026,south,Toaster,3,119.00
+53545,02/05/2026,SOUTH ,Kettle,2,79.00
+52753,22/05/2026,SOUTH ,Mixer,4,389.00
+51423,2026-01-16,south,Scale,2,54.00
+53472,2026-11-13,SOUTH ,Coffee grinder,3,"179,00 zł"
+52233,02/09/2026,WEST,Mixer,5,"399,99 zł"
+51146,2026/08/22,West,Scale,-2,49.99
+53853,06/05/2026,West,Blender,1,"249,99 zł"
+52164,22/07/2026,East,Air fryer,2,PLN 449.99
+53598,14 Feb 2026,north,Mixer,2,PLN 389.00
+51995,11/11/2026, NORTH,Blender,6,"249,00"
+54608,27 Apr 2026,SOUTH ,Kettle,5 pcs,PLN 84.49
+53227,22/09/2026,South,Air fryer,2,"459,99"
+53303,2026-08-14,North ,Scale,3,"49,00"
+50244,21 Apr 2026,south,Scale,6 pcs,PLN 59.49
+54176,2026-04-09,West,Kettle,1 pcs,PLN 89.00
+51484,22/09/2026,North,Mixer,4,"399,00"
+53928,21/03/2026,West,Scale,3,"54,00"
+54055,26 Sep 2026,south,Kettle,5,89.00
+53542,2026-07-13,west,Kettle,3,"79,99 zł"
+52490,9 Mar 2026,East,Coffee grinder,3,
+54275,2026/09/21,south,Toaster,2 pcs,"129,49"
+52295,28 Oct 2026, east,Air fryer,2,459.49
+52009,2026-09-06,North,Kettle,1,PLN 84.49
+54619,2026/07/23,South, air fryer,3,"449,00 zł"
+52515,25 Oct 2026, east,Kettle,6,PLN 89.00
+54209,11 Sep 2026,East,Blender,-1,249.99
+51630,2026/01/27,WEST,Toaster,4,"129,49 zł"
+54395,31 Mar 2026,East,Kettle,1 pcs,79.00
+53290,2026/07/15,SOUTH ,Scale,3,"49,00 zł"
+51256,2026-07-30, NORTH,Mixer,2,394.00
+50079,2026-01-03, NORTH,Mixer,5 pcs,"399,00"
+52555,02/10/2026,west,Blender,3 pcs,"239,49 zł"
+50987,2026/05/21,south,Toaster,1,PLN 129.00
+54359,03/02/2026,south,Blender,4 pcs,"249,49 zł"
+54262,21 Nov 2026,South,Mixer,4,389.00
+51654,2 Nov 2026,North , kettle,4,89.99
+52996,2026-11-16,West,Blender,6,"249,00 zł"
+53898,2026/03/13, east,Air fryer,6 pcs,PLN 459.99
+50255,03/02/2026,North ,Coffee grinder,-2,"179,99 zł"
+53418,28/04/2026,South,Blender,3,"249,99 zł"
+50495,2026-04-05,East,Air fryer,6,459.00
+53173,2026-07-07,WEST,Blender,6 pcs,"244,00 zł"
+54751,21/05/2026,north, coffee grinder,6 pcs,179.99
+53582,2026/05/05,west,Blender,3,"249,00"
+52551,2026-03-28,SOUTH ,Blender,1,"249,00"
+51474,2026/05/29,SOUTH ,Air fryer,3 pcs,?
+50266,2026-02-23,SOUTH , kettle,2,"89,99"
+52584,26 Mar 2026,SOUTH ,Kettle,1 pcs,PLN 84.00
+54338,2026/04/28, east,Kettle,3,89.49
+50874,21 Mar 2026,North ,Toaster,5,"124,49 zł"
+50359,2026-05-06,SOUTH ,Coffee grinder,5,PLN 179.00
+54473,16/11/2026,East,Coffee grinder,6,PLN 179.00
+50284,10 Sep 2026,WEST,Mixer,3 pcs,PLN 399.49
+54450,2026/09/08,South,Toaster,6,PLN 129.00
+50325,6 Aug 2026,East,Scale,1,"49,00"
+50387,22/02/2026,East,Toaster,3,PLN 129.00
+50973,2026-10-16,North,Blender,3 pcs,"249,00"
+51300,2026/08/25, NORTH, coffee grinder,-1,"179,00 zł"
+50985,2026-11-05,north,Scale,3 pcs,"59,49"
+50413,04/02/2026,SOUTH , coffee grinder,6,179.99
+51599,2026/01/09,East,Coffee grinder,6,174.00
+52057,2026-03-11,north,Scale,2,59.99
+53561,2026-06-27, east,Mixer,3,"394,99"
+54530,25 Jul 2026, NORTH,Toaster,5,PLN 129.49
+51657,2026/11/29, east,Coffee grinder,2 pcs,PLN 179.99
+51470,27/03/2026,South, blender,5,PLN 244.49
+54259,2026-08-04, east,Blender,-2,"249,99"
+52134,2026-06-28,East,Kettle,5,89.99
+50385,26/01/2026,East,Air fryer,2,PLN 459.00
+51396,7 Mar 2026,South,Mixer,1,394.00
+51077,2026/05/28, east,Scale,4 pcs,"54,49"
+50319,2026-01-06, NORTH, toaster,6,PLN 119.49
+50524,26 Jul 2026, east,Mixer,4,PLN 399.99
+53201,14/04/2026,West,Blender,2 pcs,"249,99"
+54457,17/07/2026,SOUTH , blender,5,"249,49"
+50150,2026-10-28, NORTH,Scale,2,"54,49 zł"
+54011,2026/07/06,North ,Coffee grinder,3,"179,99"
+51858,2026-11-26, east, scale,2,"54,49"
+50453,11 Jul 2026,East,Toaster,4,124.49
+52170,06/10/2026,south,Kettle,6,79.00
+53723,2026-04-24,South,Scale,6,PLN 59.99
+53727,9 Jun 2026,West,Air fryer,6,PLN 459.00
+51385,18 Apr 2026, NORTH,Coffee grinder,1,"179,99"
+53400,22 Oct 2026, NORTH,Kettle,3,
+50998,2026-04-10,North, mixer,6,"394,99 zł"
+51142,30 Sep 2026,SOUTH ,Coffee grinder,4 pcs,169.49
+53554,31 Jul 2026,WEST,Blender,6,PLN 249.49
+51419,01/05/2026, east,Coffee grinder,6,"179,99"
+54254,14/01/2026,south,Scale,2,"59,49"
+50361,5 Jun 2026,North ,Coffee grinder,3,"174,99"
+50461,2026/07/01,West, toaster,3,"124,00"
+54171,2026/05/29,West, mixer,4,"399,99 zł"
+53266,2026/02/04,WEST,Air fryer,6,459.00
+53206,2026/04/15,SOUTH ,Coffee grinder,6 pcs,"179,99"
+50085,2026/03/27,north,Scale,1,PLN 59.99
+53365,2026/08/29,East,Kettle,3 pcs,89.49
+51614,09/10/2026,West,Mixer,1,PLN 399.00
+52924,12 Jun 2026,north,Scale,6 pcs,"59,00 zł"
+50508,2026-10-16,North,Coffee grinder,4,"169,99 zł"
+50125,12/11/2026,north,Kettle,6,PLN 79.00
+52339,02/02/2026,North,Blender,4 pcs,PLN 249.00
+50663,2026/10/01,East,Scale,6,"54,99"
+50783,22 Jul 2026,East,Coffee grinder,2,PLN 179.49
+50884,2026/05/25,South,Toaster,5,
+51618,9 Nov 2026,SOUTH ,Mixer,4,PLN 389.49
+51241,2026/04/17,East,Scale,1,PLN 59.49
+50758,21/09/2026,South,Blender,5,239.00
+53866,30/08/2026,North, scale,5,PLN 59.49
+51665,2026-11-01,West,Toaster,5,124.00
+50902,2026-05-27,East, air fryer,2 pcs,"449,49 zł"
+50486,2026/10/11,South,Blender,2,249.49
+51117,2026/02/01,WEST,Air fryer,2,459.49
+50149,27 May 2026,South,Mixer,-1,"399,99"
+54418,04/11/2026,south,Mixer,4,"399,49 zł"
+51435,24 Aug 2026,WEST,Blender,4,PLN 244.99
+53825,2026/01/26,West,Air fryer,1,449.00
+50977,4 Jun 2026,North ,Kettle,1,"89,49"
+50958,11/01/2026,West,Kettle,6,"84,00"
+54442,11 Apr 2026,north,Mixer,5,394.49
+54086,19 Feb 2026,East,Coffee grinder,4,"169,49"
+53042,01/02/2026,west, scale,5,"54,49 zł"
+54527,2026-09-06,SOUTH ,Coffee grinder,4 pcs,PLN 179.99
+51223,2026-01-25,SOUTH ,Scale,1,PLN 54.99
+50605,10 May 2026,West,Mixer,6,399.49
+51928,21/06/2026, NORTH,Mixer,3,399.99
+52502,2026/10/28,west,Scale,1,54.00
+53452,26 Jul 2026,WEST,Blender,4,"249,99 zł"
+53121,2026-02-03,South,Kettle,3 pcs,89.49
+52231,4 Apr 2026,south,Blender,4,PLN 239.00
+50806,27/01/2026, NORTH,Blender,5,"249,00 zł"
+50184,21/07/2026,west,Air fryer,2,"449,00 zł"
+53950,13/04/2026,North,Mixer,6 pcs,"394,99 zł"
+50239,2026-05-30,West,Mixer,4,PLN 389.00
+53718,05/07/2026, east,Scale,6,"59,49"
+51737,2026/06/30, east,Scale,6,PLN 59.99
+52588,2026/04/13, east,Scale,5,"54,99"
+51906,2026-09-04,north, kettle,2,PLN 84.00
+51068,23 Jul 2026, east,Scale,6,59.99
+51549,2026/04/08,East, mixer,3,394.99
+51974,2 Nov 2026,south, toaster,2,PLN 129.49
+52115,2026-06-20, NORTH,Kettle,4,PLN 89.99
+53445,5 Sep 2026,North ,Mixer,1,PLN 399.49
+52772,2026-07-14,East,Air fryer,5,"454,00"
+50028,2026/03/05,East, toaster,3 pcs,n/a
+52456,2026/06/26,West,Scale,2 pcs,"49,99"
+53458,23/05/2026,north,Mixer,4,"389,49"
+52704,19 Feb 2026,north,Blender,2,244.49
+54214,2026/07/17,west,Air fryer,3,"459,49 zł"
+53827,05/05/2026, east,Scale,1,"49,49 zł"
+52715,22/01/2026,north,Mixer,2,"389,99 zł"
+52746,2026-04-21,West,Toaster,4,124.00
+54731,2026-09-05,north,Scale,6,?
+53030,30 Jan 2026,west,Kettle,3,79.99
+54192,2026/01/21,north,Scale,5,PLN 59.00
+52048,2026/07/08,South,Toaster,2,"129,49 zł"
+53181,2026/05/20, east,Scale,3,"59,49"
+52980,2026-09-24,South,Kettle,5,"84,49"
+51842,5 Jul 2026, NORTH,Coffee grinder,1,"169,00 zł"
+50476,2026/10/14, east, mixer,5,"394,00 zł"
+50212,2026/05/22,north,Blender,1,"244,00"
+53143,24/10/2026,East, kettle,1,84.00
+50820,8 Apr 2026,South,Mixer,1,"399,00"
+53879,2026-07-05, east,Toaster,3,"129,00 zł"
+53284,11/02/2026, NORTH,Blender,6,PLN 249.00
+52020,2026/11/23, east,Kettle,3,"89,49 zł"
+53803,2026/11/25,west,Coffee grinder,4 pcs,"174,99 zł"
+50048,19 Oct 2026,SOUTH ,Blender,5 pcs,"249,00"
+52301,2026-07-03,west,Air fryer,2,"459,49 zł"
+53325,31 Aug 2026,WEST,Toaster,2,
+50362,2026/11/30,south,Toaster,2,"119,00"
+54240,06/11/2026,East,Scale,1,"49,99"
+52922,22 Apr 2026,WEST,Toaster,3,129.00
+51607,2026/05/12,East,Air fryer,2,459.99
+53183,07/07/2026,south,Mixer,1,PLN 389.99
+52374,2 Jun 2026,south,Coffee grinder,6 pcs,174.99
+54571,2026/06/08,SOUTH ,Scale,1,"49,00"
+54655,2026-01-29,South,Toaster,3,"129,49 zł"
+52700,2026/04/14,north,Mixer,6,PLN 399.00
+52669,5 Jan 2026,WEST,Scale,-2,"59,49 zł"
+53655,16/09/2026, east,Toaster,2,PLN 119.00
+53664,21/11/2026,SOUTH ,Coffee grinder,6,169.00
+51682,2026-05-08,WEST, coffee grinder,3 pcs,PLN 179.99
+53644,10 Nov 2026,WEST,Blender,5,PLN 244.99
+52966,2026-11-09,south, blender,1,"244,49 zł"
+52353,2026/05/04, NORTH,Coffee grinder,-2,169.99
+50418,2026-10-11, NORTH,Mixer,3,399.99
+54170,2026-02-21,west,Toaster,5 pcs,129.49
+52843,2026-07-10, NORTH, coffee grinder,1,"174,49 zł"
+53443,2026/06/08,South,Kettle,6,PLN 84.99
+52702,11 Jan 2026,West,Blender,2,"244,99"
+54555,2026-06-10,west,Toaster,4,129.49
+50802,2026-06-17,East,Air fryer,5,459.00
+52117,15 Nov 2026,west,Scale,5,59.49
+53464,2026-08-25,WEST, coffee grinder,5,169.99
+51944,2026-05-31,north,Toaster,2,129.00
+50413,04/02/2026,SOUTH , coffee grinder,6,179.99
+50313,2026/03/17,WEST, blender,6,249.99
+53841,27/08/2026,south,Air fryer,5,PLN 459.00
+54551,15/01/2026,west,Air fryer,3 pcs,"454,49 zł"
+54680,2026/11/04,North,Blender,2,"249,00"
+52813,2026/07/22,North , mixer,2,"394,00 zł"
+50392,20 Mar 2026,East, scale,-1,59.00
+54523,18 Mar 2026,West,Toaster,5 pcs,"129,99 zł"
+51983,03/01/2026,SOUTH , air fryer,6 pcs,"459,00"
+54761,2026/07/30,West,Coffee grinder,2,"179,99 zł"
+51400,17/02/2026,north,Kettle,3,"89,99"
+50347,12 Feb 2026,South,Air fryer,5,449.49
+54468,2026/08/05, east,Kettle,6,PLN 79.00
+53003,06/05/2026,East,Mixer,1,"399,99 zł"
+53750,30 Nov 2026,south,Scale,4,PLN 59.49
+51415,2026/02/19, east,Air fryer,4 pcs,PLN 459.99
+50702,4 Mar 2026,north,Kettle,2 pcs,"89,00 zł"
+52228,2026-10-13, NORTH,Blender,5,"249,99"
+51013,2026-08-11,west,Blender,4,249.00
+52335,2026-05-28,west,Scale,6,"59,99"
+50185,2026-06-13,west,Kettle,3,PLN 89.00
+53407,12 Nov 2026,East,Toaster,-1,129.00
+54146,18 Mar 2026,North ,Air fryer,1 pcs,"459,99 zł"
+54007,7 Oct 2026,south,Air fryer,6 pcs,PLN 454.49
+51406,26 Feb 2026,west,Scale,3 pcs,PLN 49.99
+51779,2026/06/03,west,Coffee grinder,3,PLN 179.49
+53828,15/07/2026,South,Blender,1,249.99
+53033,2026/10/07,WEST,Scale,2,"59,99 zł"
+52361,28 Apr 2026,South,Kettle,6,"89,49 zł"
+53869,27 Apr 2026,North,Toaster,1,119.99
+52706,2026-06-29,West,Kettle,6,"89,49"
+50767,7 Jun 2026,North ,Kettle,1,"79,00"
+53434,2026/10/01,north,Scale,2,54.99
+52288,2 Aug 2026,SOUTH ,Blender,1,PLN 249.49
+54208,13/08/2026, east,Toaster,5 pcs,"119,49 zł"
+53585,2026/08/15,West,Coffee grinder,3,"179,00"
+52079,13/07/2026,SOUTH ,Kettle,4 pcs,PLN 89.49
+52271,2026/11/28,West,Air fryer,2,454.49
+54579,2026-01-09,SOUTH ,Mixer,1,"394,49 zł"
+50795,2026-11-18,WEST,Toaster,5,129.00
+52303,2026/06/10,south,Kettle,6,"89,99"
+51468,2026/08/15,south,Scale,5,PLN 59.00
+54631,24/02/2026,south,Toaster,6,"129,49 zł"
+54001,2026-08-03,West,Coffee grinder,2,"179,99 zł"
+54712,2026-06-25,SOUTH ,Mixer,4,399.49
+50272,2026-06-01,East, kettle,2,PLN 84.00
+53981,10 Jan 2026,West,Blender,3,PLN 239.49
+50106,21/10/2026,North,Kettle,2 pcs,"79,00 zł"
+50483,2026/04/26,West,Coffee grinder,6,179.00
+51256,2026-07-30, NORTH,Mixer,2,394.00
+53621,26 Nov 2026,WEST,Mixer,1 pcs,"394,00"
+51179,16/11/2026,East,Kettle,5,"84,49 zł"
+50780,18/01/2026,North ,Air fryer,5 pcs,"459,99"
+50519,13/01/2026,East,Blender,2,PLN 249.00
+50871,29 Oct 2026,North ,Coffee grinder,3,PLN 179.99
+53947,14 Jan 2026,East,Toaster,4,PLN 129.00
+52209,18/07/2026,West,Toaster,1,?
+54097,20/08/2026,North,Coffee grinder,2,"174,99"
+54199,2026/06/21,West,Kettle,3 pcs,PLN 89.49
+53536,2026-09-18,East,Blender,4,249.99
+54672,30 Jun 2026,west,Air fryer,1 pcs,"449,00"
+50678,2026/08/15,south,Toaster,1,"124,99"
+52191,2026-06-06,SOUTH ,Kettle,5,PLN 79.99
+50009,2026-07-17, east,Mixer,3,"399,99 zł"
+52349,06/11/2026,west,Coffee grinder,2,PLN 174.49
+54667,15/02/2026, NORTH,Coffee grinder,5,"174,99 zł"
+51183,23/08/2026,East, kettle,5 pcs,"79,99"
+50202,30/06/2026,SOUTH ,Scale,6,"49,49 zł"
+51908,2026-07-04,SOUTH ,Scale,6,"59,99"
+52090,31 Aug 2026,WEST,Kettle,6,"84,99 zł"
+52256,12/07/2026,South, mixer,4,389.99
+53580,29 Jan 2026,SOUTH ,Air fryer,4,PLN 459.49
+51693,14 Aug 2026,south,Scale,1 pcs,PLN 59.00
+50373,2026/03/08,west,Kettle,1,"84,99"
+52939,10/05/2026,North ,Coffee grinder,4 pcs,"179,00 zł"
+53984,2026-07-15,East,Kettle,1,"89,49"
+51522,2026/02/01, NORTH,Scale,2,59.00
+51656,12 Nov 2026, east, air fryer,3,"449,49"
+54423,2026/03/01,west,Coffee grinder,4,169.49
+51048,2026/04/24,East,Toaster,5,"119,49 zł"
+52318,03/08/2026, NORTH,Coffee grinder,2,PLN 179.00
+52663,26 Jan 2026,SOUTH ,Scale,-1,59.49
+53979,2026/01/15,North,Mixer,2,399.00
+51942,2026/10/14,South,Coffee grinder,3,"179,00"
+51966,04/10/2026,West,Blender,5,"249,00"
+54062,08/02/2026,south, kettle,3,"89,00"
+54526,13/07/2026,WEST, kettle,6,PLN 89.00
+54674,25/09/2026,North ,Mixer,3,PLN 394.00
+52268,2026-07-01,WEST, mixer,5,"394,00 zł"
+52659,2026-05-15, NORTH,Air fryer,2,PLN 449.99
+52529,1 Feb 2026,East, scale,5 pcs,"59,99 zł"
+50690,01/08/2026,South,Air fryer,1,459.49
+54403,2026-01-21, east, kettle,5,"89,49"
+54539,16/01/2026,SOUTH ,Air fryer,2,PLN 454.99
+52496,29/08/2026, east,Mixer,2,"399,00 zł"
+54238,2026/11/01,WEST, mixer,1,"399,00"
+54479,9 Feb 2026, east,Kettle,1,PLN 84.49
+54779,08/11/2026,East,Mixer,5,PLN 394.99
+50573,2026/06/07,west,Air fryer,3 pcs,459.99
+51926,09/04/2026,North,Blender,3,"239,99"
+52022,21 Apr 2026,East,Coffee grinder,5,"169,99 zł"
+54567,12 May 2026,East,Scale,4,n/a
+50513,2026-06-09, NORTH,Mixer,6,n/a
+54470,2026-03-25,North,Blender,-2,"244,49"
+52346,2026/01/12,North,Scale,2,54.49
+51459,05/08/2026,WEST,Toaster,6,"129,99 zł"
+51723,24/08/2026,West,Air fryer,1,PLN 454.49
+53340,2026/04/20,south,Kettle,1 pcs,79.49
+50972,2026/01/27,North,Blender,3,249.49
+50719,2026-09-10,south,Toaster,1,124.99
+50962,2026/10/02,north,Kettle,6,"89,99 zł"
+53461,2026/10/05, east,Blender,6,"249,49 zł"
+53870,16/03/2026,south,Mixer,3,399.99
+51886,1 Jan 2026,East,Kettle,4,"79,49 zł"
+50935,2026/07/03,south,Blender,6 pcs,244.00
+52617,17/02/2026,SOUTH ,Toaster,3,PLN 119.99
+51464,31/07/2026,west,Blender,6,"249,49"
+52661,2026-11-05,North,Air fryer,6,"449,00 zł"
+51730,6 Apr 2026, east,Coffee grinder,2,"179,00"
+51111,2026-01-17, NORTH,Blender,3 pcs,"239,99 zł"
+54327,2026/06/08,west,Blender,4,PLN 249.99
+53825,2026/01/26,West,Air fryer,1,449.00
+50379,2026-09-08,west,Blender,5 pcs,"239,00 zł"
+54591,2026-01-08,WEST,Scale,6 pcs,"59,99"
+52827,8 Feb 2026,North,Coffee grinder,4,"174,00 zł"
+53799,13 Jan 2026,south, blender,1 pcs,PLN 249.49
+52677,2026-01-27,West,Toaster,3,PLN 129.49
+50980,11 Feb 2026,North ,Mixer,1,"399,49 zł"
+51546,19 May 2026,West,Mixer,3,"399,49 zł"
+51249,2026/03/24, east,Scale,1 pcs,PLN 49.49
+51471,2026-11-30,SOUTH ,Blender,6,PLN 244.49
+50103,2026/04/18,west,Coffee grinder,4 pcs,179.99
+53532,2026/11/27,SOUTH ,Scale,4,"49,49"
+51871,2026-02-28,South,Scale,3 pcs,PLN 59.00
+52524,2026-10-26,south,Mixer,5,PLN 399.99
+54250,2026-05-04, NORTH,Coffee grinder,3,"169,99 zł"
+53863,11/08/2026,North ,Scale,6,PLN 59.49
+51763,26/08/2026,North,Blender,5,239.00
+51697,20 Jan 2026,East,Toaster,6,"119,49"
+51914,2026/08/29,WEST, kettle,4 pcs,"89,00"
+50853,10/04/2026,West,Mixer,2 pcs,394.99
+50063,2026/06/02, NORTH,Mixer,2,PLN 399.49
+51481,2026-06-23, NORTH,Coffee grinder,5 pcs,"174,00 zł"
+50732,09/07/2026,North ,Air fryer,6,PLN 459.49
+53482,15 Sep 2026,North ,Toaster,-2,"129,49"
+54587,25/10/2026,West,Blender,3,249.00
+50280,06/07/2026,North,Coffee grinder,1 pcs,PLN 179.00
+53771,28/10/2026,East,Blender,4,"249,49 zł"
+53479,10/02/2026, NORTH,Toaster,5,"119,49 zł"
+51266,06/08/2026,South,Toaster,6,PLN 129.00
+54299,2026-02-27,west,Air fryer,5 pcs,459.99
+51331,2026-10-08,East,Toaster,1,"129,00"
+54582,2026/06/04,west,Toaster,2,PLN 119.99
+50666,17 Apr 2026,North, air fryer,2 pcs,PLN 459.49
+54633,2026/07/20,WEST,Scale,6,"54,00"
+52863,20/05/2026,west,Toaster,3,PLN 129.00
+53546,2026/01/27,SOUTH ,Blender,6,"249,99 zł"
+54264,13 Nov 2026,North , coffee grinder,4,PLN 179.99
+51220,2026-03-06,East,Mixer,4,PLN 389.49
+54207,2026-09-15,WEST,Blender,5,PLN 244.00
+54045,2026-06-06,north,Kettle,-2,PLN 89.49
+51541,2026-02-19, east,Coffee grinder,4,"179,99 zł"
+50675,2026/01/21,WEST,Toaster,3,"119,99 zł"
+53513,27 May 2026,South,Air fryer,5,"459,49"
+54128,22 May 2026,East,Scale,2,59.99
+51428,23 Sep 2026, NORTH,Toaster,6,129.00
+51636,20/11/2026,East,Coffee grinder,1,"179,00"
+54140,2026/07/12,north,Coffee grinder,4,"174,49 zł"
+50750,2026-04-08, east,Air fryer,1,"459,99"
+52567,2026/10/16, east,Toaster,6,"129,49"
+50599,2026-03-28,west, air fryer,6,449.00
+52434,2026/01/16,North,Scale,1 pcs,"49,49 zł"
+52292,2026-07-06,west,Blender,6,"249,00"
+52805,2026/08/27,WEST,Air fryer,3,PLN 449.00
+50667,2026-03-23,North ,Kettle,3 pcs,"89,00"
+52897,2026/05/08,East,Mixer,3,"399,99 zł"
+53917,13 Feb 2026,West,Coffee grinder,1,174.99
+52559,11/09/2026,WEST,Blender,2,"249,49"
+51852,06/03/2026,west,Toaster,5,"129,49"
+53249,2026/09/01,West,Mixer,5 pcs,399.00
+53246,19/08/2026,North,Blender,2 pcs,"249,49"
+53921,2026-01-15, east,Scale,6,"49,00"
+52382,2026/07/10,North,Blender,5,PLN 249.99
+51898,2026-10-11,south,Air fryer,5,"454,99 zł"
+50154,13/11/2026, east,Coffee grinder,2,"174,99"
+52977,02/03/2026,SOUTH ,Scale,4,PLN 59.00
+54023,2026-06-19,North,Air fryer,5,PLN 454.49
+50318,2026/01/06,south,Blender,2,"249,99 zł"
+53570,2026/11/09, NORTH,Scale,5,"59,99"
+53108,2026-10-20,west,Mixer,6 pcs,399.99
+54103,06/10/2026,North ,Blender,6,"249,99 zł"
+50847,27/09/2026, NORTH, blender,6,"244,00"
+51662,2026/04/05,North ,Toaster,5,"129,49 zł"
+50944,2026-10-08, east,Scale,1,PLN 59.00
+51128,12/10/2026, east,Scale,3,PLN 59.00
+51604,2026-10-25,WEST,Scale,1,
+51621,17/08/2026,North,Kettle,6,"89,49"
+52796,18 Mar 2026,north,Kettle,2,PLN 89.99
+54691,17 Oct 2026,West,Kettle,6 pcs,79.99
+53534,2026/01/05,East,Coffee grinder,-1,PLN 179.99
+52944,26 Sep 2026,south,Air fryer,5,"459,00"
+52407,3 Feb 2026,South,Blender,3,"249,00 zł"
+54513,2026/02/05, east,Kettle,6,84.00
+54312,31 Jan 2026,South,Scale,6,"59,99"
+53955,2026-05-29, east,Toaster,1 pcs,?
+51931,14 Mar 2026,south,Coffee grinder,6 pcs,"174,99"
+54544,11/07/2026,SOUTH , scale,2,59.49
+50756,30 Jul 2026,north,Air fryer,5,PLN 449.49
+53559,4 Aug 2026,South,Blender,6,249.00
+53274,24 Jun 2026,West,Coffee grinder,4,"179,00 zł"
+50111,2026/08/09,West,Scale,6,PLN 49.00
+50605,10 May 2026,West,Mixer,6,399.49
+52835,3 Sep 2026,South,Blender,2,249.49
+53949,2026-01-10,west, mixer,4,394.99
+50787,2026-10-01, east,Blender,4,"239,99"
+53245,9 Jul 2026,West,Air fryer,2,459.00
+52431,14/10/2026,South,Coffee grinder,3,PLN 179.99
+53078,15 May 2026, NORTH,Air fryer,5,"459,00"
+54156,19 Aug 2026, east,Mixer,4,"389,99 zł"
+52370,19/03/2026,North ,Blender,4,"249,49 zł"
+50857,2026-10-31,East,Kettle,2,"89,00"
+54168,17/04/2026, east,Mixer,5,PLN 399.99
+54488,2026/01/28, east, coffee grinder,2,169.00
+53850,2026/03/31,East,Coffee grinder,6,"169,49"
+52743,2026-10-31,west,Air fryer,4,"459,99"
+53075,2026-10-11,north,Scale,1,"59,00 zł"
+52597,2026/01/19,south,Mixer,3,"399,00 zł"
+51735,2026-10-19,North,Coffee grinder,5 pcs,"174,49 zł"
+50249,24/07/2026,west,Coffee grinder,6,"179,49 zł"
+53713,2 Nov 2026,WEST,Blender,3,"249,49 zł"
+50351,21 Mar 2026,East,Toaster,4,n/a
+53300,17 Jun 2026,West,Coffee grinder,4,PLN 179.99
+53748,20/07/2026, east,Scale,6,"54,99"
+51210,28 May 2026, NORTH,Toaster,6,PLN 119.49
+52909,2026/07/10,North ,Mixer,6,394.99
+50331,2026-01-23,West,Air fryer,1,"459,99 zł"
+50834,19 Jul 2026,west,Air fryer,1,"459,49"
+52127,16/05/2026,west,Toaster,1 pcs,"129,99"
+53819,11/11/2026,South,Toaster,2 pcs,"129,49 zł"
+54482,13 Jan 2026,south,Mixer,4,"399,49 zł"
+53144,2026-04-20,East,Mixer,6,"394,99 zł"
+51254,2026-04-18,WEST,Mixer,4 pcs,"394,00 zł"
+50898,2026-01-24,West,Kettle,3,"89,99"
+54550,2026-06-12, east,Scale,4,"54,99 zł"
+53856,2026/04/11,South,Kettle,6,"84,49 zł"
+54236,2026-02-08,south,Toaster,1,"119,00 zł"
+54421,2026/06/26,north,Blender,5,PLN 244.49
+51125,2026/09/26,south,Coffee grinder,6 pcs,"179,00"
+52593,27/02/2026,south,Blender,1,249.00
+50623,4 Oct 2026, east,Toaster,5,"129,99 zł"
+54188,11/03/2026,North,Mixer,2,"389,49 zł"
+53546,2026/01/27,SOUTH ,Blender,6,"249,99 zł"
+52773,2026/10/27,East,Blender,5,"249,00"
+52633,2026/03/16,south,Blender,5 pcs,"244,00 zł"
+53719,2026/01/03,North,Kettle,5,"89,49 zł"
+51732,2026/11/17,WEST,Blender,5,"249,99"
+50155,2026/08/06,west,Mixer,4,399.00
+54613,3 Apr 2026,North ,Coffee grinder,6,"179,49"
+50478,21 Mar 2026,South,Mixer,1 pcs,"399,00 zł"
+50169,19 Aug 2026,west,Mixer,2,"399,49 zł"
+54003,2026-11-06,north,Toaster,3,PLN 129.49
+50350,28 Apr 2026, NORTH,Kettle,5,89.00
+51263,21 May 2026,south,Air fryer,2,"454,49"
+52466,3 Mar 2026,SOUTH ,Air fryer,4,PLN 454.49
+50394,2026/08/24, east,Blender,1,PLN 249.99
+52293,2026/03/09,West,Coffee grinder,3 pcs,"179,99"
+53920,2026/11/02, east,Blender,5,PLN 239.00
+52057,2026-03-11,north,Scale,2,59.99
+54483,2026-04-18,East,Kettle,5,89.00
+53853,06/05/2026,West,Blender,1,"249,99 zł"
+51577,03/07/2026,WEST,Toaster,4 pcs,119.49
+53229,19/09/2026,East,Coffee grinder,6,PLN 179.00
+53052,2026/07/13,North,Scale,6,"54,99 zł"
+50680,17/04/2026,West,Coffee grinder,2,PLN 179.49
+54497,2026-10-03,WEST,Blender,2,249.00
+52596,2026/08/06,south,Coffee grinder,4,169.00
+51093,24 Aug 2026,west,Mixer,1,"389,00"
+51756,2026/10/18,WEST, mixer,6,394.00
+50122,01/07/2026,East,Kettle,5,"84,49 zł"
+52802,20 Jul 2026,west,Coffee grinder,1,PLN 169.00
+51971,2026/04/09,north,Blender,6 pcs,249.99
+52183,2026-08-02,North , air fryer,4,"449,99"
+52718,16 Jun 2026,south,Kettle,1,89.00
+51228,2026-04-04,north,Coffee grinder,4,PLN 169.99
+54585,11/09/2026,West,Mixer,4,"399,99"
+52441,6 Apr 2026,north,Kettle,2,"89,49 zł"
+50741,2026/09/30,west, kettle,4,"79,49 zł"
+52545,2026/01/27,south,Coffee grinder,1 pcs,179.00
+52967,11/08/2026,north,Blender,1 pcs,"249,49"
+54524,2026/07/20, east,Kettle,6,"79,99 zł"
+53673,2 May 2026,North,Kettle,6,"89,00 zł"
+53961,2026-07-15,south,Scale,2 pcs,54.00
+51572,03/09/2026, NORTH,Kettle,2 pcs,89.99
+52328,20 Nov 2026,South,Air fryer,4,PLN 459.00
+50843,23/02/2026,South,Air fryer,3,"454,00"
+52111,9 Mar 2026, east,Mixer,6 pcs,"399,99"
+51780,4 May 2026,East,Blender,5,249.49
+51036,15 Nov 2026,North ,Mixer,1,399.49
+50564,10 Jul 2026,West,Blender,6,?
+51544,2026/11/19,East,Air fryer,4,459.49
+52468,24 Jan 2026, NORTH,Air fryer,3,"459,49 zł"
+50753,2026-10-02,East,Coffee grinder,4,"169,00 zł"
+51868,18/02/2026, east,Mixer,3,"399,00 zł"
+54386,07/09/2026,East,Blender,3 pcs,239.00
+50883,15 Aug 2026,west,Kettle,6,89.00
+50355,22 Jan 2026,West,Blender,3 pcs,PLN 249.99
+53105,04/03/2026,west,Scale,1,54.99
+51603,2026-11-23,West,Kettle,4,"84,99 zł"
+51348,2026-08-19,East,Toaster,6,"129,49"
+51404,23/11/2026, east,Kettle,6,PLN 89.49
+51951,2026/03/14,North,Scale,6 pcs,PLN 49.00
+50341,2026-07-07,North,Toaster,5 pcs,129.00
+53100,11 May 2026, NORTH,Blender,2,PLN 249.49
+53998,2026-11-28,SOUTH ,Toaster,1,"129,00"
+51654,2 Nov 2026,North , kettle,4,89.99
+50622,14/04/2026,south,Kettle,1,"79,49 zł"
+50638,15 Jun 2026,South,Toaster,5,129.49
+50859,05/05/2026,East, kettle,1,"89,99 zł"
+54016,28 Apr 2026, east,Coffee grinder,1 pcs,"174,00 zł"
+50928,15/11/2026,North,Toaster,6,"124,49 zł"
+52236,27/07/2026,West,Blender,4,239.00
+52513,2026/01/14,south,Scale,1,PLN 54.99
+50224,25/08/2026,WEST, coffee grinder,2,"169,99 zł"
+50769,2026-04-15,West,Scale,2,59.99
+50514,2026-10-12,SOUTH ,Toaster,1,"129,49 zł"
+51851,2026/11/20,North,Kettle,4 pcs,"79,49"
+50206,2026-09-28, NORTH, scale,3,"49,49 zł"
+53185,2026-10-07,West,Air fryer,6,PLN 449.99
+50797,9 Nov 2026,south,Mixer,-1,399.99
+52073,18/09/2026,East,Kettle,1 pcs,"89,00 zł"
+51539,10/07/2026,north,Coffee grinder,5,PLN 179.00
+54290,19/06/2026,west,Kettle,6,79.99
+52750,2026-07-10,west,Toaster,6,PLN 129.00
+50288,2026/08/31, NORTH,Scale,6,59.49
+51088,2026-06-11,West, kettle,1 pcs,79.00
+52850,12/08/2026, east,Kettle,5,"79,99 zł"
+50369,5 Jul 2026,North,Air fryer,5,449.99
+52953,2026-05-02,south,Kettle,4 pcs,89.00
+51668,2026-04-02,South,Air fryer,4,PLN 459.00
+54181,16 Oct 2026,East,Blender,2,"239,49 zł"
+52610,2026/08/22,South,Kettle,1 pcs,PLN 84.49
+53637,11 Sep 2026,East,Scale,-1,PLN 59.00
+53497,21 Aug 2026,East,Mixer,2 pcs,399.00
+54115,2026-01-13,East,Kettle,6,PLN 79.49
+54285,2026/05/02,south,Air fryer,5,"459,49 zł"
+53725,13/08/2026,North,Scale,6 pcs,"59,00 zł"
+52071,2026/01/27,north,Kettle,5 pcs,"89,00 zł"
+52248,2026-01-28,north,Kettle,3,"84,49"
+53230,29 Jul 2026,West,Air fryer,4,PLN 459.99
+50593,6 Jul 2026,WEST,Mixer,1 pcs,"399,00 zł"
+53149,22 Jun 2026,WEST,Scale,1,"59,99 zł"
+51889,2026-10-06,SOUTH ,Coffee grinder,4,PLN 174.99
+53362,2026/03/11,south,Toaster,4,"124,00"
+54044,26/06/2026,East,Mixer,1,"399,99"
+53218,2026-09-04, east,Blender,4,239.99
+50430,2026-04-13,South,Scale,3,49.49
+54090,21 Aug 2026, NORTH,Toaster,4,PLN 129.00
+51381,2026/06/29, east,Toaster,4,
+53361,08/10/2026,north,Scale,4,"59,00 zł"
+52886,26 Oct 2026,WEST,Scale,-1,"54,49 zł"
+52079,13/07/2026,SOUTH ,Kettle,4 pcs,PLN 89.49
+52263,24 Mar 2026,WEST,Scale,3,"59,49"
+52428,2026/10/09,south,Coffee grinder,5,"169,00 zł"
+53661,23/11/2026,East,Toaster,1,"129,49"
+51651,28/05/2026,North ,Mixer,4,PLN 399.49
+50669,2026/05/16,WEST,Coffee grinder,1,PLN 179.00
+53188,31/07/2026,North ,Coffee grinder,5 pcs,PLN 179.99
+50689,01/04/2026,North , kettle,2,PLN 84.99
+54203,18/09/2026, NORTH,Blender,4,244.00
+52737,2026-01-08,North ,Scale,1,59.99
+53818,2026/03/29,south,Air fryer,3,"449,99 zł"
+52907,19 Oct 2026,west,Coffee grinder,2 pcs,179.49
+54315,2026-03-19,West,Air fryer,2,PLN 459.00
+52913,23 Aug 2026,west,Mixer,-2,PLN 399.00
+54621,2026-02-23,East,Mixer,3,PLN 389.00
+50748,2026-02-01,SOUTH , air fryer,3,"459,49"
+51973,2026/03/31,north,Toaster,4,119.99
+51679,27/08/2026,SOUTH , coffee grinder,3,179.49
+53029,2026/05/28,WEST,Scale,5,"49,49 zł"
+50409,2026-04-09, east,Toaster,4 pcs,PLN 124.49
+52185,2026-11-19,West,Scale,1,PLN 59.99
+52621,2026/08/03,East,Scale,6,"59,00"
+53064,2026/07/02,SOUTH ,Air fryer,4,PLN 454.49
+50656,15 Nov 2026,East, kettle,4 pcs,"89,00 zł"
+50466,1 Jul 2026,West,Scale,6,PLN 49.00
+54015,23/02/2026,SOUTH ,Coffee grinder,4 pcs,"169,99"
+52454,2026-05-22,South,Mixer,2,"399,99 zł"
+54207,2026-09-15,WEST,Blender,5,PLN 244.00
+52768,09/10/2026,West,Blender,4,"244,99"
+53939,2026-09-29, east,Toaster,-1,PLN 129.99
+52741,2026/08/11,North,Toaster,6,"129,49"
+50172,25 Jul 2026,North ,Toaster,5,"129,49"
+54152,29 May 2026,South,Toaster,3,129.00
+50380,18/05/2026,North, kettle,5,"89,49 zł"
+54662,06/11/2026,East,Coffee grinder,1,174.49
+54465,2026-09-02,WEST,Coffee grinder,1 pcs,PLN 169.49
+50214,2026/11/08,South,Toaster,3,PLN 129.49
+51360,6 Jul 2026,North ,Toaster,3 pcs,"129,00 zł"
+51631,2026-01-27,WEST,Kettle,4,89.99
+50158,2026-10-16,East,Mixer,1,"399,49"
+52548,23/04/2026, east,Coffee grinder,6,PLN 169.49
+54615,5 Jan 2026,WEST,Kettle,3,89.99
+51641,2026/03/27,north,Scale,4,"59,49 zł"
+50642,10 Aug 2026,south,Toaster,3,"124,99"
+54030,15/09/2026, NORTH, kettle,1,"89,00 zł"
+54150,2026/02/12,south,Kettle,6,"84,00 zł"
+54204,2026-09-25,East,Mixer,4,"399,99 zł"
+52044,20/06/2026, east,Kettle,1,"89,00"
+51051,09/03/2026, east,Kettle,2 pcs,"84,49"
+50837,2026/11/19,WEST,Kettle,1,"89,00 zł"
+53655,16/09/2026, east,Toaster,2,PLN 119.00
+51346,2026/08/11,East,Coffee grinder,2,PLN 174.00
+50417,2026-10-20, east,Mixer,2,399.49
+53221,2026-04-19,North, blender,2,
+54670,2026/02/25,East,Toaster,5,PLN 129.99
+51683,2026-10-02,South, kettle,5,"89,49 zł"
+51215,2026/04/17,East,Toaster,4,PLN 129.00
+51686,25/01/2026,north,Toaster,3 pcs,119.49
+51308,01/09/2026,South,Toaster,4 pcs,"119,99 zł"
+52145,23 Jan 2026,South,Mixer,2 pcs,PLN 399.00
+53319,2026-04-25,North ,Air fryer,4,PLN 454.49
+54103,06/10/2026,North ,Blender,6,"249,99 zł"
+53277,06/09/2026,South,Toaster,6,?
+52212,2026/11/02,north,Air fryer,3,"459,00 zł"
+54622,2026-08-17,West, scale,2,PLN 59.00
+53622,2026-05-16, NORTH,Toaster,2,"129,99 zł"
+53071,24 Jul 2026,East,Coffee grinder,5 pcs,PLN 179.00
+51035,2026/11/05,north,Blender,4,249.99
+52483,3 Sep 2026,north,Coffee grinder,2,169.99
+52448,05/06/2026,East,Air fryer,6,459.00
+53958,2026-07-06,west,Air fryer,2,"459,00"
+54425,21 Nov 2026,WEST,Blender,2 pcs,244.00
+52936,22/01/2026,North,Mixer,5,"394,00 zł"
+54659,2026/11/12,WEST,Coffee grinder,3,179.99
+51016,2026-07-16,West, scale,6,59.99
+53877,2026/06/24,East,Air fryer,2,459.00
+53477,2026-07-31, NORTH,Scale,5,"59,00"
+53453,12 Aug 2026,west,Air fryer,6,"459,99"
+51302,2026-03-14,East,Scale,4 pcs,"59,49"
+52467,2026-11-27,west,Mixer,2,PLN 399.99
+54113,26/08/2026,West,Scale,2,PLN 59.49
+54496,05/05/2026,north,Scale,5,"59,49"
+50479,22/04/2026,South,Blender,5,"239,99"
+54721,2026/10/06,SOUTH , air fryer,-1,"459,00 zł"
+53977,2026/05/04, east,Kettle,3,89.49
+53459,2 Mar 2026,South,Kettle,5,"79,99"
+53233,2026-08-04,south,Scale,6,54.49
+51791,2026/07/13,South,Toaster,5 pcs,PLN 129.99
+50260,2026/03/03,south,Coffee grinder,1,"179,00"
+50953,26/06/2026,South,Kettle,6 pcs,"89,99 zł"
+50377,2026/04/09,SOUTH ,Kettle,3,"89,00"
+51118,12/04/2026, NORTH,Mixer,5,"399,49"
+53277,06/09/2026,South,Toaster,6,?
+54356,14/01/2026,west,Toaster,5 pcs,"129,99"
+50635,2026-10-11,SOUTH ,Kettle,-1,89.49
+54736,26 Feb 2026,south,Air fryer,5,"459,99 zł"
+50307,2026/03/21,west,Coffee grinder,1,169.49
+53236,2026/01/27, east,Mixer,1 pcs,PLN 399.49
+53611,2026-03-05,WEST,Toaster,3,PLN 129.49
+52053,06/10/2026, east,Blender,3,"249,99"
+52222,12/06/2026,North,Scale,3,"59,00 zł"
+52776,2026/02/06,West,Mixer,1,"394,00 zł"
+50438,19 Apr 2026,north, blender,5,PLN 249.99
+53190,2026-08-09,North ,Kettle,2 pcs,PLN 89.49
+52943,2026-06-04,SOUTH ,Air fryer,1 pcs,"454,49"
+54577,10/06/2026, east,Air fryer,3,PLN 459.99
+54291,03/08/2026,west,Air fryer,2,459.99
+52840,25/08/2026,East,Toaster,6,"124,00"
+50830,2026/02/02, east,Kettle,2,89.49
+53267,16/09/2026,SOUTH ,Toaster,4,"129,49 zł"
+53074,6 Jun 2026, east,Scale,6,PLN 59.49
+50074,2026-06-30,SOUTH ,Kettle,6 pcs,PLN 89.00
+50724,16/02/2026,west,Air fryer,2,PLN 454.49
+53166,2026/01/29,West,Kettle,3,"84,99 zł"
+51060,2026-08-04,North ,Blender,5,"249,00"
+53067,2026/08/12,North ,Coffee grinder,1 pcs,PLN 179.49
+52833,2026-07-27,south,Mixer,5,"399,99"
+51029,2026/09/13, east,Coffee grinder,6,"169,99"
+54730,12 Jul 2026, NORTH,Air fryer,-1,"459,00 zł"
+53834,2026/04/10, east, toaster,4,"124,00"
+53132,2026/11/25,South,Mixer,4,389.00
+51438,04/05/2026,north,Kettle,3,89.49
+54368,2026-05-01,North ,Toaster,1,PLN 129.00
+51053,15 Jul 2026,west,Scale,3 pcs,PLN 59.00
+54788,2026/09/05,SOUTH ,Toaster,5,124.99
+53888,30 Aug 2026,WEST,Mixer,6,PLN 399.99
+54367,20 Jun 2026,South,Air fryer,1,"459,99 zł"
+54081,2026/01/22,East,Coffee grinder,5,174.49
+50788,2026/02/14,North,Kettle,3,PLN 84.00
+52266,09/04/2026,north,Kettle,1,"84,00"
+52325,2026-01-16,north,Scale,2,"59,00"
+52036,01/02/2026,SOUTH ,Toaster,4,PLN 129.49
+53829,18/01/2026,SOUTH ,Scale,2,"59,49 zł"
+53183,07/07/2026,south,Mixer,1,PLN 389.99
+50818,28 Sep 2026,East,Coffee grinder,-2,?
+54026,2026-09-18,north,Toaster,6,n/a
+52451,2026-09-13,East,Coffee grinder,4,"179,00"
+51882,2026-01-07, east,Toaster,5,"124,49"
+53428,2026-01-13,South,Toaster,5,"129,99 zł"
+53943,23 Feb 2026, east,Coffee grinder,6,"169,00"
+50502,2026/05/13,SOUTH ,Blender,3,PLN 249.00
+50024,10/09/2026,West,Kettle,5,"89,00 zł"
+54645,10/11/2026, east,Coffee grinder,4,179.99
+52628,7 Nov 2026,north,Blender,3,PLN 244.49
+54222,2026/08/12,SOUTH ,Mixer,5,PLN 394.49
+53790,17/11/2026,south,Toaster,3,"119,00"
+53091,02/09/2026,North,Coffee grinder,-1,179.00
+54297,25/11/2026, east, air fryer,5,449.49
+53119,2026/07/30,North,Blender,6,PLN 249.99
+53352,2026-08-03,north,Air fryer,-2,"459,99"
+50905,2026-03-06,west,Air fryer,2,"449,49 zł"
+52385,16 Sep 2026,south,Coffee grinder,2,"169,99 zł"
+51573,2026/10/12, east,Toaster,4,"129,00 zł"
+54594,18/06/2026,south,Blender,5 pcs,239.99
+54783,2026-10-30,WEST,Coffee grinder,2,"179,99 zł"
+53250,2026-05-08,West,Scale,6,"59,99"
+53309,2026-08-04,West,Mixer,2,"394,49 zł"
+51337,2026/08/12,South, toaster,5,"124,99 zł"
+51140,28/04/2026,South,Scale,3 pcs,"59,99 zł"
+53516,2026/05/04,WEST,Blender,1,"249,99"
+50492,09/04/2026,north,Air fryer,1,"454,49"
+53542,2026-07-13,west,Kettle,3,"79,99 zł"
+51205,2026/02/14,North ,Scale,3,59.49
+52089,2026/06/17, east,Blender,5,249.99
+51045,2026/06/13,West, blender,4,PLN 249.99
+52315,2026-10-19,SOUTH ,Mixer,5,"399,00 zł"
+50694,2026-07-14,North,Mixer,5,"399,99 zł"
+53976,13/05/2026,North ,Blender,3,"244,00 zł"
+54100,2026/03/01, east,Toaster,4,"129,99"
+53746,2026-02-20,East,Air fryer,6,"454,49 zł"
+50524,26 Jul 2026, east,Mixer,4,PLN 399.99
+52526,2026-01-15,WEST,Blender,2,PLN 239.99
+50433,16 Apr 2026, NORTH,Kettle,6 pcs,PLN 79.49
+50146,2026/10/02,north,Toaster,1 pcs,119.99
+51002,18 Jun 2026,south,Coffee grinder,6,179.00
+51031,2026/01/17,south,Air fryer,1,454.49
+51874,2026-10-30,East, scale,4,PLN 59.49
+52494,2026-09-07,West,Mixer,5 pcs,"389,49 zł"
+50590,25 May 2026,north,Blender,2,PLN 249.00
+52561,31 Oct 2026,West,Toaster,1,124.00
+54043,30 Jun 2026,south,Coffee grinder,2 pcs,174.00
+51028,2026-09-13,west,Mixer,5,"399,00 zł"
+50544,10 Oct 2026,south,Blender,4,"244,99"
+53740,29/01/2026,west,Air fryer,3 pcs,"459,00"
+51366,2026-08-04,East,Toaster,1,"129,99"
+51443,2026-03-03,north,Mixer,1,PLN 389.00
+54767,2026/01/07,North,Kettle,4,"89,99"
+54770,2026/04/02,South,Air fryer,4,459.00
+51340,19 Jan 2026, east,Toaster,4,"124,49 zł"
+54299,2026-02-27,west,Air fryer,5 pcs,459.99
+53440,2026-10-30, east,Scale,4,"49,99 zł"
+51124,2026/03/08,West,Mixer,6,"399,00"
+53915,2026/07/03,South,Blender,2,PLN 249.99
+54174,26 Jan 2026,west,Toaster,1,"129,49 zł"
+54437,2026-11-11,SOUTH ,Coffee grinder,2,"179,00 zł"
+51578,25 Oct 2026,south, air fryer,1,459.00
+50279,2026/10/12, east,Air fryer,3 pcs,454.49
+53807,01/07/2026,north,Air fryer,5,"459,99"
+50190,29/01/2026,East,Toaster,3,119.49
+51508,2026/06/05,East, blender,3,PLN 249.99
+54644,2026/08/22,South,Coffee grinder,5 pcs,PLN 179.00
+53036,2026-04-12,WEST,Kettle,6,"89,99 zł"
+52479,11/03/2026,East,Kettle,2,PLN 89.99
+53693,25 Jan 2026,WEST,Scale,2,"59,00 zł"
+52014,17 Apr 2026,west,Blender,6,"249,00"
+51855,2026-01-02, east,Air fryer,3 pcs,"454,00 zł"
+51067,20/06/2026,North ,Coffee grinder,4 pcs,174.99
+51839,2026/05/24,west,Scale,3 pcs,PLN 59.00
+52068,4 Apr 2026,SOUTH ,Blender,1 pcs,PLN 249.49
+51412,25 Apr 2026,SOUTH ,Mixer,5,399.00
+53278,2026-10-18,North,Toaster,1,PLN 124.00
+54798,17/06/2026,South,Toaster,2,"124,49"
+53109,2026-02-14,SOUTH ,Air fryer,6,454.99
+51746,20 Oct 2026,WEST,Toaster,1,"129,49"
+51197,26 Mar 2026,North,Blender,5,PLN 244.99
+50994,23 Jun 2026,North,Coffee grinder,4,"179,49"
+53696,04/11/2026, east,Scale,3,"59,99 zł"
+54776,11/01/2026,WEST,Toaster,6,PLN 129.49
+52180,2026/06/08,south,Kettle,3,PLN 89.99
+50560,2026-08-21,East,Air fryer,4,PLN 459.99
+52656,2026-10-09,south,Air fryer,3,PLN 459.00
+50372,22 Oct 2026,WEST,Blender,4,"244,49 zł"
+52749,2026-04-06,South, blender,6 pcs,PLN 244.49
+50632,2026-01-26, east,Air fryer,2,PLN 449.49
+53008,29/07/2026, east,Mixer,3,PLN 394.49
+52990,2026-06-12,WEST,Coffee grinder,2,PLN 179.99
+54270,7 Mar 2026,WEST,Air fryer,3,459.49
+52541,9 May 2026,south, blender,4,244.99
+53285,06/03/2026,North,Air fryer,6 pcs,PLN 454.00
+51138,17 Jan 2026, east,Scale,3,59.49
+53465,2026/02/15,East, air fryer,2,"459,49 zł"
+54576,2026/07/29,WEST,Kettle,5 pcs,"89,99 zł"
+54590,2026-10-23,south,Mixer,3 pcs,PLN 399.49
+50648,10 Jan 2026,south,Scale,1 pcs,"59,49"
+51992,18 Jul 2026,North ,Air fryer,2,459.49
+53311,2026-10-30,West,Scale,4,PLN 54.99
+52243,8 Jan 2026,East,Scale,2 pcs,"59,49 zł"
+50966,2026-06-26,North, mixer,6,PLN 389.00
+52321,10 Nov 2026,south,Scale,6 pcs,PLN 59.00
+51306,2026/10/06,North ,Coffee grinder,3,n/a
+51181,5 Jan 2026, east,Scale,1,"49,99 zł"
+53274,24 Jun 2026,West,Coffee grinder,4,"179,00 zł"
+52389,17 Nov 2026, east,Toaster,3 pcs,"129,49"
+50966,2026-06-26,North, mixer,6,PLN 389.00
+52769,2026-03-20,West,Scale,6,59.00
+51358,2026-02-20,north,Kettle,6,"89,49 zł"
+52825,2026-03-27, east,Toaster,4,"119,49 zł"
+50187,23 Aug 2026, NORTH,Scale,3,PLN 59.99
+51212,30 Oct 2026, east,Blender,5,"249,00 zł"
+53628,18 Nov 2026,South,Kettle,3,"89,00"
+51000,2026-10-21,South,Air fryer,4 pcs,449.99
+51627,19/07/2026,SOUTH ,Kettle,1 pcs,89.99
+50722,2026-07-19,North,Coffee grinder,1 pcs,"179,00 zł"
+52261,10 Feb 2026,West,Mixer,6 pcs,PLN 399.49
+50109,01/04/2026,west,Mixer,3,"399,49 zł"
+52248,2026-01-28,north,Kettle,3,"84,49"
+50730,10 May 2026, NORTH,Coffee grinder,6 pcs,"169,00"
+53710,01/05/2026, NORTH,Mixer,5,"399,00"
+52857,2026-04-03,west,Mixer,2,"399,00"
+51187,7 Nov 2026,East,Coffee grinder,1,"179,99"
+50810,2026-05-02, east,Scale,5,59.49
+51327,10/10/2026,South,Blender,5,
+51943,2026/07/23, east,Toaster,4,"129,49 zł"
+54253,10 Jul 2026,East,Scale,5 pcs,"59,99"
+52299,17/06/2026,south, mixer,5,PLN 399.00
+53558,20/03/2026,south,Coffee grinder,5,"169,99 zł"
+53298,2026-01-29,WEST,Blender,6,249.49
+51969,28/08/2026, NORTH,Air fryer,6,459.49
+52367,13 Sep 2026,west,Coffee grinder,4,PLN 179.00
+53714,2026-11-10,west,Blender,1,"244,49"
+54066,2026/04/04,WEST,Air fryer,4,"459,49"
+54632,2026-02-06,SOUTH ,Coffee grinder,5,169.00
+53475,2026-03-08,west,Mixer,4,399.49
+53526,29/08/2026,North ,Air fryer,3,PLN 454.00
+50939,25 Jun 2026,North,Coffee grinder,-1,169.00
+51738,04/05/2026,South,Kettle,5,PLN 89.99
+52226,2026-01-19, NORTH,Blender,4,239.99
+51450,12/06/2026,west,Kettle,3,89.99
+54096,22 Jun 2026,south,Scale,6,"59,99"
+53315,2026-06-04,north, toaster,1,"129,99"
+54246,28/05/2026,North ,Toaster,6,119.00
+53493,16/06/2026,WEST,Coffee grinder,5,179.00
+52587,2026-03-16, east,Blender,5,"244,99"
+52819,2026-09-22,North , coffee grinder,3,PLN 179.00
+54046,2026/02/04, NORTH,Air fryer,1,"459,49"
+51742,2026/05/27,WEST,Blender,3,"239,49"
+53852,2026/04/05,North,Toaster,3,129.99
+52948,8 Nov 2026,North,Mixer,1,PLN 399.49
+50447,05/05/2026,west,Toaster,2,"119,00"
+52257,2026/05/11,SOUTH ,Scale,-2,"54,00"
+50198,2026/05/06, NORTH, scale,2,"49,00"
+52099,2026/06/20,north,Kettle,4,"89,99"
+50230,2026-04-08,SOUTH ,Toaster,5,"129,49 zł"
+51121,2026/06/10,East,Mixer,4,399.99
+50785,08/05/2026,WEST,Blender,2,PLN 244.99
+54506,2026/02/16,South,Mixer,3,"394,99"
+50774,2026/08/18,SOUTH ,Blender,3,"249,00"
+54127,28 Apr 2026,North,Coffee grinder,6,"179,49 zł"
+52160,16/02/2026,north,Mixer,1,PLN 394.99
+53083,2026-09-23,East,Kettle,6,89.99
+50115,22/08/2026,West,Toaster,4,129.99
+50233,2026/10/12,North ,Kettle,2,PLN 79.49
+53760,25/11/2026,West, coffee grinder,6,"174,00 zł"
+54183,21/09/2026,north,Kettle,4 pcs,"89,49 zł"
+52636,2026-10-30,south,Air fryer,3,PLN 459.99
+51649,2026-08-21, east,Kettle,-1,89.00
+52388,21 Aug 2026,West,Coffee grinder,1,PLN 179.49
+50378,04/01/2026,south,Mixer,2 pcs,399.99
+54501,10/01/2026,North ,Mixer,6,"389,49 zł"
+54198,2026-11-20,west,Mixer,3,"399,99"
+53874,10 Jan 2026, NORTH,Toaster,2,"129,49 zł"
+52782,2026/11/09,south,Toaster,3,PLN 129.99
+51207,7 Apr 2026,South,Kettle,6,"84,00"
+50685,2026/04/28,South,Blender,5,"244,00 zł"
+52419,2026/11/18,South,Scale,3,PLN 59.49
+54759,2026/07/01,South,Scale,4,"49,49"
+51364,2 Aug 2026,west,Kettle,4,84.99
+53730,2026-05-17,South,Scale,3,"59,49"
+53501,30 Jun 2026, east,Mixer,5,PLN 389.99
+53163,05/11/2026,WEST,Scale,4,"54,00 zł"
+50558,30/03/2026,North, blender,3,PLN 249.49
+53794,14 Feb 2026,west,Blender,5,"249,49"
+52615,22/04/2026,West,Kettle,5 pcs,89.49
+52124,2026/09/19,North ,Toaster,1,"129,49 zł"
+52405,10 May 2026, east, air fryer,4,"459,49 zł"
+51765,02/03/2026,west,Blender,6,"249,99"
+53398,2026-09-11, NORTH,Coffee grinder,-1,PLN 179.49
+53068,30/05/2026,East,Blender,5 pcs,249.00
+52569,2026-08-12,south,Scale,2 pcs,"54,00"
+53772,2026-09-24,South,Toaster,3,"129,99 zł"
+54724,2026/11/05,SOUTH ,Blender,2 pcs,"249,00 zł"
+50057,19 Jan 2026, east,Scale,3,"59,49 zł"
+50134,2026/08/26,North ,Scale,6,PLN 59.49
+54126,2026/06/26,south,Mixer,2,PLN 399.49
+52082,31 Oct 2026,WEST,Kettle,4,89.49
+51431,2026-08-27,west,Scale,2,"49,49"
+50845,17/06/2026, east,Air fryer,2 pcs,"454,49 zł"
+54511,2026-10-31, NORTH,Coffee grinder,5,"179,49"
+53481,06/07/2026,West, coffee grinder,5,"179,99"
+51114,21/04/2026,East,Air fryer,4,"454,00 zł"
+50970,6 May 2026, east,Coffee grinder,2 pcs,"174,99 zł"
+54489,2026-07-07,North ,Air fryer,2,PLN 459.49
+50919,19 Feb 2026,North,Coffee grinder,2,"179,99 zł"
+51314,11/10/2026,west,Scale,4,"59,00"
+52214,2026/06/28,North ,Coffee grinder,2,PLN 174.99
+52733,2026/06/23, NORTH,Air fryer,4,PLN 459.99
+50537,6 Feb 2026,South, toaster,6,"129,00"
+54677,2026-10-14,East,Blender,2,PLN 249.00
+52107,19/04/2026,East,Mixer,4,PLN 399.00
+53086,2026/02/03, NORTH,Kettle,1,"79,49"
+54470,2026-03-25,North,Blender,-2,"244,49"
+52913,23 Aug 2026,west,Mixer,-2,PLN 399.00
+54549,13 Mar 2026,East,Coffee grinder,1 pcs,174.49
+51656,12 Nov 2026, east, air fryer,3,"449,49"
+50916,2026-02-12,west,Air fryer,1 pcs,PLN 459.00
+51201,6 Feb 2026, east,Air fryer,3,"459,00"
+52296,2026-02-03, east,Scale,4 pcs,"54,49 zł"
+52911,2026/03/27,East,Scale,3,"54,00 zł"
+54482,13 Jan 2026,south,Mixer,4,"399,49 zł"
+52787,2026-03-02,south,Mixer,1,PLN 399.49
+53411,01/03/2026,south,Mixer,4,PLN 399.99
+53167,23 Jun 2026,south,Kettle,1,79.00
+54219,2026-09-15,South,Air fryer,4,449.49
+54793,28/02/2026,South,Air fryer,5,PLN 459.99
+50093,08/11/2026, east,Kettle,3,"79,49 zł"
+52478,18/06/2026, east,Toaster,6 pcs,"129,00 zł"
+52398,2026-02-16,west,Coffee grinder,3 pcs,179.99
+50291,2 May 2026, east,Air fryer,4 pcs,459.00
+51321,2026/05/12,west,Coffee grinder,3,PLN 179.49
+52177,25 Nov 2026,south,Coffee grinder,2 pcs,"179,49 zł"
+53310,31/08/2026,East,Coffee grinder,5,"169,99"
+51363,14 Mar 2026, east,Mixer,3,"394,99"
+53729,2026/09/26,North ,Blender,3,PLN 249.99
+52355,2026-07-23,West, scale,1,54.99
+50200,08/07/2026,SOUTH ,Blender,4,239.49
+51100,2026/08/11,SOUTH ,Blender,2,"249,49"
+53199,01/05/2026,south,Coffee grinder,-1,"174,00 zł"
+52290,09/11/2026, NORTH, coffee grinder,2,"174,00"
+51776,03/11/2026,West,Kettle,1 pcs,89.49
+53651,5 Sep 2026, east,Toaster,3,"119,00"
+51570,2026/05/29,East, blender,5,PLN 249.99
+51318,2026-11-26,WEST,Scale,6,"59,99 zł"
+53018,12 Sep 2026,North,Toaster,6,129.49
+51735,2026-10-19,North,Coffee grinder,5 pcs,"174,49 zł"
+53768,2026-09-09,West, air fryer,3,PLN 459.99
+51107,2026/02/15, east,Mixer,2,"394,49"
+51866,3 Nov 2026,North,Kettle,3,"89,00"
+50584,2026/03/30,SOUTH ,Toaster,4,"119,49"
+50067,3 Mar 2026,west,Blender,3,239.00
+51852,06/03/2026,west,Toaster,5,"129,49"
+54432,03/05/2026,West,Toaster,2,"129,00 zł"
+53733,2026-05-05, east,Mixer,1 pcs,"399,00 zł"
+51271,2026-10-21, NORTH,Blender,6 pcs,"244,49 zł"
+50504,16 Jan 2026, east,Mixer,6,"399,00 zł"
+53686,27/04/2026, east,Coffee grinder,5,PLN 174.99
+51924,2026-04-30, east,Toaster,5 pcs,PLN 119.99
+54310,2026-07-27, east,Toaster,2,"119,00"
+54189,2026-08-19,WEST, mixer,3,399.00
+53172,25/06/2026,West,Blender,4,"249,00"
+51243,11 May 2026,south,Air fryer,6,"449,00"
+54752,2026-11-30,west,Kettle,3 pcs,89.00
+51964,2026-05-10,SOUTH , scale,5,PLN 59.49
+50686,1 Jan 2026, NORTH,Coffee grinder,4,"179,49"
+50246,2026/03/24,East,Toaster,2,PLN 124.49
+54496,05/05/2026,north,Scale,5,"59,49"
+51334,2026/03/09,north,Kettle,2 pcs,"89,99"
+52686,21 Jul 2026,North ,Air fryer,6,"459,00 zł"
+51090,15/07/2026, east,Mixer,2 pcs,399.99
+51557,10 Nov 2026,north,Air fryer,2,459.49
+54137,19 May 2026,North,Kettle,1,PLN 79.00
+50695,12 Jun 2026,west,Mixer,4,"399,99 zł"
+52043,2026-08-13,North,Mixer,6 pcs,"399,49 zł"
+51660,2026-10-25, NORTH,Coffee grinder,4 pcs,"179,99 zł"
+52915,13 Jul 2026,North,Scale,6,PLN 59.99
+51410,11/05/2026,East,Coffee grinder,1 pcs,"174,99 zł"
+52332,2026/06/29,SOUTH ,Kettle,4,PLN 79.49
+50813,2026-01-31,WEST,Toaster,6,124.00
+53897,2026/08/21, NORTH,Mixer,4,"399,49 zł"
+52574,2026-10-01,North ,Kettle,5 pcs,89.49
+50336,2026-11-11,South,Air fryer,6 pcs,449.00
+51580,16 Mar 2026,North,Toaster,6 pcs,129.99
+53345,2026-01-15,North, mixer,6,?
+54574,2026-10-25,North,Mixer,5,PLN 389.49
+54087,2026-06-07,West,Blender,6,"239,00"
+50173,31 Jan 2026,East,Blender,2,"249,00"
+54706,9 Jan 2026, east,Scale,6,"59,99"
+52956,2026-03-12,West,Blender,3 pcs,249.99
+51594,9 Mar 2026,SOUTH ,Mixer,2,PLN 399.49
+54533,06/09/2026,East,Scale,2,"59,49"
+50923,2026/08/12,South,Kettle,-1,PLN 89.99
+50575,22/11/2026, east, scale,6 pcs,PLN 59.00
+53861,8 Jun 2026, east,Coffee grinder,2,174.99
+51682,2026-05-08,WEST, coffee grinder,3 pcs,PLN 179.99
+54131,29 Sep 2026,West,Mixer,2,PLN 389.49
+50535,6 Jun 2026,WEST,Toaster,-1,"124,49"
+54034,2026/02/21,south,Coffee grinder,5,PLN 179.99
+54169,13/08/2026, east, mixer,1,394.00
+51516,9 Nov 2026,North,Mixer,5,PLN 399.99
+52132,14 Jan 2026, east,Kettle,3 pcs,"79,49"
+54609,9 Jan 2026,South,Scale,5 pcs,"49,00"
+50626,2026-08-28,South,Coffee grinder,4,"179,00 zł"
+53089,08/08/2026,west,Toaster,2 pcs,124.00
+54485,02/05/2026,south,Blender,1,"249,00 zł"
+52324,2026-03-18,south,Air fryer,6,459.99
+54509,2026-11-08,East,Mixer,6,399.00
+53403,2026/08/10,North,Coffee grinder,2,"169,99"
+52639,27/09/2026,west,Coffee grinder,5,"179,49 zł"
+52201,27 Nov 2026, east,Blender,6,PLN 249.00
+54108,28 Aug 2026,West, mixer,4,"394,00"
+51954,23/04/2026,East,Blender,1,"244,49"
+50375,03/02/2026,West,Scale,6,49.00
+51797,2026/01/10,South,Blender,2,"244,00"
+51880,2026/11/23,East,Kettle,3,PLN 89.49
+52543,2026/06/10,south,Mixer,5,399.99
+51387,2026/05/23,North ,Toaster,5,"129,49 zł"
+51628,2026/08/28,WEST,Blender,-2,PLN 249.99
+52000,2026-10-19,west,Kettle,6,79.00
+50914,2026/05/29,North,Air fryer,1,"459,00"
+53129,13 Apr 2026,south,Scale,4,54.49
+51130,23 Feb 2026,west,Mixer,5,PLN 399.49
+54072,2026-11-03,north,Kettle,-1,"84,00"
+52880,2026/06/20,north,Mixer,1,"399,00"
+51282,23/10/2026,west,Coffee grinder,4,PLN 174.99
+52580,18/07/2026,East,Kettle,4,PLN 89.49
+53731,9 Apr 2026,East,Blender,1,249.00
+53811,2026-03-12, east,Kettle,5,PLN 84.49
+53964,2026/05/20, east,Mixer,3 pcs,"389,99"
+50360,2026-11-22,East,Kettle,6,PLN 89.99
+50661,2026/04/10,SOUTH ,Toaster,2,"129,00"
+51314,11/10/2026,west,Scale,4,"59,00"
+51935,01/10/2026,west,Toaster,1 pcs,"129,99 zł"
+54718,2026/06/21,West,Mixer,-1,"399,49"
+51057,2026/01/08,East,Toaster,2,"119,00"
+50419,12/10/2026, east,Blender,1 pcs,PLN 244.00
+50968,2026/03/16,WEST, scale,2,"59,49"
+53102,16/11/2026,south,Toaster,3,"119,49 zł"
+53792,08/06/2026,South,Blender,1,"239,49 zł"
+52002,24/09/2026,WEST,Toaster,2,PLN 119.00
+54788,2026/09/05,SOUTH ,Toaster,5,124.99
+54075,06/03/2026, east,Air fryer,2 pcs,"454,49 zł"
+53997,2026/03/17,South,Air fryer,6,459.99
+53522,16/06/2026,west,Kettle,4,PLN 89.99
+50718,04/03/2026,East,Toaster,1,n/a
+50506,27 Feb 2026, NORTH,Air fryer,3 pcs,"449,99"
+54476,2026-10-05,north,Coffee grinder,-2,"179,99 zł"
+54329,20 Jul 2026,North,Blender,4,PLN 239.99
+50308,12 Mar 2026,East,Toaster,4 pcs,129.00
+51848,2026/10/17, east,Coffee grinder,6 pcs,PLN 174.49
+53944,30 Jun 2026,west,Scale,4,59.49
+52394,2026/01/08,west,Coffee grinder,3,179.49
+52729,2026-09-09,West,Blender,2 pcs,"249,99 zł"
+50932,2026/09/02,North,Coffee grinder,3,179.49
+52065,22/07/2026,West,Kettle,3,"84,49 zł"
+50328,09/08/2026,North ,Scale,-1,PLN 49.99
+51901,06/03/2026,West,Kettle,1,"89,99"
+52847,17 Jul 2026, east, blender,4,PLN 249.00
+52577,25 Sep 2026,South,Coffee grinder,6 pcs,174.00
+50737,2026-10-08, east,Coffee grinder,2,179.99
+51939,2026/01/27,East,Scale,1 pcs,PLN 54.00
+54658,2026-02-01,West,Scale,2,59.99
+50691,12 Nov 2026,East,Coffee grinder,2,"169,99"
+54733,2026-04-02,west,Air fryer,1 pcs,"459,00"
+52059,20 Aug 2026, east,Air fryer,2,"459,00"
+51456,2026-09-15, east,Mixer,2 pcs,n/a
+50693,2026-06-24,west,Mixer,5,"399,00"
+54518,13 Jan 2026,SOUTH ,Kettle,6,84.00
+54005,2026-05-24, NORTH,Mixer,2 pcs,PLN 394.49
+51532,14/06/2026,East,Blender,4,"239,00 zł"
+52742,02/09/2026,South,Scale,6 pcs,59.00
+53952,2026-08-04,WEST,Coffee grinder,1,PLN 179.00
+51526,2026/08/17,WEST,Mixer,6 pcs,389.49
+50242,2026-08-30,West,Blender,5 pcs,"249,99 zł"
+52098,14 Apr 2026,North ,Mixer,1,"399,49"
+50796,28 Jun 2026,North ,Air fryer,2,"459,99 zł"
+54799,2026/06/09,SOUTH ,Toaster,5,119.49
+50655,2026-03-04,East,Toaster,6,"124,00 zł"
+51102,2 May 2026,East,Mixer,2 pcs,399.99
+53677,13/11/2026,south, mixer,1,PLN 399.49
+53590,2026-08-09,south,Coffee grinder,-1,"179,99"
+52166,2026/02/01,North ,Air fryer,2,"454,00 zł"
+53875,2026/01/26,West,Coffee grinder,6,179.49
+52861,2026/07/07,SOUTH ,Air fryer,6,PLN 459.49
+54306,30 Sep 2026,East,Air fryer,1 pcs,"459,00"
+53021,23 Jun 2026,North, coffee grinder,3 pcs,179.49
+51946,2026-07-05,WEST,Air fryer,3 pcs,459.99
+50745,2026-03-20,North,Toaster,3,129.99
+51795,2026/09/27,north,Mixer,4,"399,00 zł"
+52403,20/05/2026,North,Mixer,6,399.99
+50044,31/03/2026,West,Toaster,1,PLN 129.99
+52884,10 Jan 2026,WEST,Kettle,5,"79,99 zł"
+50271,2026/05/07,East,Blender,4,249.00
+51633,28/01/2026, NORTH,Blender,4 pcs,PLN 239.49
+51800,2026/01/21,East,Scale,2,PLN 54.99
+50277,2026-07-28, NORTH,Air fryer,2,459.49
+51026,2026/04/21, NORTH,Kettle,1,PLN 84.00
+54454,2026-09-29,SOUTH ,Scale,6 pcs,"49,00"
+51157,2026/05/06,West,Coffee grinder,6,"169,00 zł"
+52093,2026-09-18,North,Scale,6,59.49
+54051,29/08/2026,north,Blender,5,"249,00 zł"
+52188,2026/08/07,East,Scale,6,"59,49 zł"
+54380,2026/07/08, NORTH,Mixer,5 pcs,"389,99 zł"
+51469,28/09/2026,East,Mixer,1,399.00
+51808,2026-07-05,SOUTH ,Kettle,2,PLN 89.49
+51206,17 Aug 2026,SOUTH ,Toaster,3,"119,49 zł"
+51948,17 Sep 2026,North,Mixer,6,PLN 399.00
+52356,2026-02-05,WEST,Coffee grinder,2,PLN 179.49
+53935,2026-04-29, east,Air fryer,6 pcs,459.49
+54492,2026-10-06,East,Air fryer,6,"454,00"
+54210,2026-03-06,South, kettle,6,"89,49"
+51447,2026/07/01,North,Scale,1,"59,49"
+50423,02/09/2026, east,Kettle,3,PLN 84.99
+51399,2026/06/14,SOUTH ,Toaster,1,"129,00 zł"
+51885,2026-01-24,WEST,Blender,2,"239,00 zł"
+50862,2026/06/08,SOUTH ,Air fryer,4,"459,00"
+51309,2026/11/05,North ,Toaster,2,PLN 129.00
+54035,2026/07/08,WEST,Toaster,4,"119,99"
+51577,03/07/2026,WEST,Toaster,4 pcs,119.49
+50708,20/11/2026, east,Blender,4 pcs,"239,00"
+54272,23 May 2026,East,Blender,5,"249,49 zł"
+51233,20/03/2026,North ,Air fryer,4,PLN 459.49
+50095,2026-01-11,North , kettle,1,"79,99 zł"
+51803,14 Jun 2026,East,Toaster,4,129.99
+51819,2026-05-06,East,Coffee grinder,4,179.99
+51390,24/02/2026,WEST,Mixer,6,"394,99 zł"
+51583,2026/01/30,SOUTH , mixer,1,"389,99 zł"
+54451,2026-10-19,East,Toaster,3,
+51837,2026-07-22, NORTH,Blender,4,"239,00 zł"
+52108,12/04/2026,North ,Toaster,2,PLN 129.49
+50339,2026-05-01,north,Air fryer,-2,"459,00"
+54763,21 Jan 2026,North,Blender,2 pcs,"249,00"
+54362,2026/03/29,West,Toaster,4,119.00
+51989,2026/11/12,WEST,Air fryer,2,"449,99"
+54122,2026/06/25, east,Mixer,4 pcs,"399,49 zł"
+53578,2026-06-11, east,Kettle,4,"89,99"
+54258,28 Apr 2026,West,Blender,5,249.49
+52651,2026-09-28,WEST,Blender,6,PLN 249.49
+54147,2026-09-12,East,Air fryer,5,459.49
+52517,26/02/2026,north,Air fryer,3,"459,00 zł"
+51384,2026-09-23,East,Mixer,4,399.00
+53019,2026-02-14,SOUTH ,Kettle,1,89.99
+50659,11 Jun 2026,WEST,Air fryer,4,PLN 454.49
+53449,14 Sep 2026,West,Blender,5,PLN 244.49
+50719,2026-09-10,south,Toaster,1,124.99
+51824,3 Jun 2026,West, air fryer,-2,PLN 459.49
+51833,2026/08/09,North ,Toaster,5,129.49
+52694,13/08/2026,West,Mixer,-1,"399,00"
+53638,2026/02/03,WEST,Air fryer,5,PLN 459.00
+50673,4 Feb 2026,WEST,Mixer,2,"389,00 zł"
+51720,29/05/2026,north,Toaster,4 pcs,PLN 129.00
+54237,12/02/2026,North,Scale,2,"49,99"
+50426,2026/08/22,west,Blender,6,249.99
+52181,5 Jun 2026,West,Mixer,3,PLN 389.99
+50077,13 Nov 2026,East,Kettle,6,"89,49"
+52492,2026/05/25,South,Kettle,2,PLN 84.00
+52740,2026/01/19,North,Coffee grinder,3,"179,00"
+50891,2026/08/01, east,Scale,3 pcs,"54,99 zł"
+52277,2026/09/10,East,Mixer,2,PLN 399.99
+53004,2026-05-01,south,Toaster,1,PLN 119.49
+53751,26/06/2026,south, toaster,6,PLN 129.49
+51863,10/07/2026,south, air fryer,3 pcs,"459,00"
+52499,2026-10-26,East,Mixer,5,PLN 394.49
+50238,2026/05/06,South,Toaster,2,"129,99"
+52885,27/06/2026,East,Air fryer,4,"449,49"
+54461,7 Nov 2026,West,Toaster,4,"129,49 zł"
+52449,4 Feb 2026,North,Blender,-2,"249,99"
+50683,2026/09/18, NORTH,Kettle,4 pcs,"79,00"
+52032,2026/08/30,south,Mixer,6,PLN 399.00
+51496,2026/01/18,North ,Coffee grinder,4,"179,99"
+52176,2026-06-06,North,Mixer,1,"389,00 zł"
+52504,25 Nov 2026,East,Mixer,1,"399,49 zł"
+52025,2026/10/06,WEST,Kettle,2,"89,99 zł"
+52112,2026/06/30,East,Coffee grinder,1,"179,99 zł"
+50616,21/06/2026, east,Air fryer,4,"459,00 zł"
+51845,2026-09-18,West,Mixer,2,"399,99 zł"
+53688,2026-01-28,North ,Coffee grinder,6,"169,00 zł"
+54462,2026/10/23, east,Blender,6,PLN 249.99
+51259,2026/07/03,SOUTH ,Kettle,-2,"84,99 zł"
+50521,12 Aug 2026, east,Kettle,-1,"84,00 zł"
+51133,10 Apr 2026,North,Scale,4,"59,99"
+50510,2026/05/13, east,Blender,2,"239,00 zł"
+50530,09/02/2026,East,Kettle,5,"84,00"
+53557,29 Mar 2026,North,Mixer,3 pcs,n/a
+54547,12/05/2026,west,Blender,2,"249,00 zł"
+51613,10 Nov 2026,north,Scale,2,"59,49"
+53934,2026/03/11,SOUTH ,Toaster,3 pcs,PLN 129.99
+54273,22 Feb 2026,West,Toaster,2,PLN 124.49
+52760,2026/10/10,north,Toaster,5 pcs,"119,99 zł"
+53894,3 Nov 2026,north,Blender,3 pcs,"249,49 zł"
+54058,10 Jan 2026,South,Blender,5,"244,49 zł"
+54583,2026/08/16, east,Mixer,4,PLN 399.99
+54150,2026/02/12,south,Kettle,6,"84,00 zł"
+50997,07/02/2026,south,Scale,6,"59,00"
+54107,2026/09/23,East,Kettle,-1,89.00
+53510,27/01/2026,WEST,Coffee grinder,5,179.49
+53007,2026-03-05,south,Coffee grinder,1 pcs,?
+53093,2026/03/08,East,Coffee grinder,3,174.00
+51072,04/09/2026,South,Coffee grinder,6,PLN 179.00
+51290,2026/03/30,south,Air fryer,5 pcs,?
+50287,19/07/2026, NORTH,Mixer,1 pcs,"394,00"
+51023,2026/04/14,south,Blender,5,"249,00 zł"
+50136,2026/10/01,East,Blender,3 pcs,PLN 244.99
+54269,30/03/2026,south,Coffee grinder,5,"169,99"
+53529,29 Mar 2026,East,Scale,1,"54,00 zł"
+52946,2026/05/27,East,Kettle,2 pcs,n/a
+53548,18 Jan 2026,WEST,Scale,3,"49,49"
+52157,29 Apr 2026,WEST,Toaster,1,PLN 129.00
+51745,15 Oct 2026,North ,Coffee grinder,2,PLN 179.99
+52491,4 Jun 2026,WEST,Coffee grinder,5,"179,00 zł"
+52155,18/01/2026,South,Kettle,1,79.49
+54049,5 Oct 2026,SOUTH ,Blender,-1,"239,99"
+54617,14/03/2026,North ,Mixer,3,"399,49"
+51356,2026/05/25, NORTH,Kettle,2 pcs,PLN 89.99
+54772,2026-05-11,south,Air fryer,2,PLN 459.49
+51527,2026/07/22,West,Coffee grinder,4 pcs,?
+51238,17/09/2026, east,Air fryer,6,
+52899,2026/03/02,west,Scale,6,"59,99"
+50303,2026-03-25,East, blender,6 pcs,"249,99"
+52147,6 Feb 2026,SOUTH ,Air fryer,4 pcs,449.00
+52084,2026-02-08, east, scale,-1,PLN 54.49
+50053,26 Aug 2026,WEST,Air fryer,2 pcs,449.00
+52034,2026/08/02,South,Coffee grinder,4,169.49
+51144,2026-03-23,SOUTH ,Mixer,2 pcs,"399,00 zł"
+51177,2026/06/25,North,Toaster,6,"129,49 zł"
+52623,2026/01/11, east,Blender,5 pcs,239.00
+53314,18 Apr 2026, east,Kettle,4,"84,49"
+51770,18 Jun 2026,North ,Toaster,6,"129,00"
+52046,2026/02/05,South,Air fryer,4,"459,00 zł"
+51312,10/06/2026,East,Kettle,6,PLN 89.00
+53738,28 May 2026,west,Scale,3,"59,49"
+50309,9 Sep 2026,north,Scale,4,"54,49 zł"
+53613,4 Apr 2026,North, scale,2,"59,00"
+50330,12/02/2026,south,Air fryer,1,PLN 459.00
+50921,2026/04/09, east,Coffee grinder,6 pcs,"179,99"
+53880,27 Oct 2026,North ,Toaster,4 pcs,"129,49 zł"
+54516,2 Jan 2026,south,Kettle,3,PLN 89.00
+50441,15 Sep 2026, NORTH,Air fryer,5,n/a
+52139,2026/11/17,North ,Scale,4,59.49
+52824,21 Apr 2026,East,Toaster,5,PLN 129.49
+50089,18/07/2026,SOUTH ,Blender,2 pcs,"249,99 zł"
+53593,7 Apr 2026, NORTH,Scale,6,"49,99"
+50911,21 Jan 2026,WEST,Scale,1 pcs,"59,49"
+51624,25/05/2026,north, toaster,6,129.99
+52220,21/05/2026,west,Mixer,5,"389,99 zł"
+52119,17/07/2026,west,Air fryer,2 pcs,"449,99 zł"
+51687,07/02/2026,North ,Toaster,4,"129,99 zł"
+51010,2 Jul 2026,South,Air fryer,5 pcs,459.00
+52805,2026/08/27,WEST,Air fryer,3,PLN 449.00
+52083,2026-06-15, NORTH,Toaster,5,PLN 129.49
+53205,2026-10-30,West,Blender,6,"239,49 zł"
+52130,05/07/2026,north,Toaster,1,"124,99 zł"
+51911,06/06/2026, east,Scale,5,59.49
+53942,2026-11-04,west,Mixer,2,"399,49 zł"
+51094,21 Feb 2026,south,Air fryer,1 pcs,459.49
+50731,2026-07-20,SOUTH ,Mixer,6,399.49
+54155,3 Apr 2026,SOUTH ,Scale,4 pcs,59.99
+52860,09/05/2026,WEST,Scale,6 pcs,PLN 59.49
+51297,2026/07/28,north,Coffee grinder,2,"174,99"
+52581,15/09/2026,south,Coffee grinder,3,"179,49"
+54434,2026-04-13,south,Air fryer,5,"459,49 zł"
+54155,3 Apr 2026,SOUTH ,Scale,4 pcs,59.99
+52845,23 Jun 2026,South,Coffee grinder,3,174.49
+51001,2026/05/12,South,Mixer,1,399.49
+52047,31 Jan 2026,North ,Blender,5,PLN 249.99
+52532,2026-01-03,north,Scale,4,PLN 59.00
+54104,2026-02-08, east, scale,5,54.00
+54277,2026/08/05, east,Mixer,6,394.99
+54406,04/06/2026,west,Scale,6,PLN 54.00
+50252,26 Mar 2026,South,Air fryer,4 pcs,PLN 449.99
+50041,2026-01-29,north,Air fryer,6,"454,49 zł"
+52732,2026/11/21,west,Scale,5,PLN 59.99
+52731,23 Mar 2026,East,Toaster,3,"129,00"
+50702,4 Mar 2026,north,Kettle,2 pcs,"89,00 zł"
+53393,2026/05/22,North ,Scale,1,"54,00 zł"
+52519,11 Sep 2026,East,Kettle,6,"89,99"
+50517,26/08/2026,South,Air fryer,4,PLN 459.49
+53134,2026-06-03,north,Mixer,2,PLN 399.00
+50449,2026/08/11, NORTH,Mixer,3,"399,49 zł"
+53897,2026/08/21, NORTH,Mixer,4,"399,49 zł"
+54429,2026-09-03, NORTH,Air fryer,3,PLN 454.99
+53468,2026-08-25,SOUTH ,Mixer,1,"389,99"
+53779,14/03/2026, east,Mixer,3,PLN 389.49
+54685,02/11/2026, NORTH,Mixer,-1,PLN 399.49
+53337,06/11/2026,East,Scale,4,54.49
+51462,28 Jan 2026, east,Scale,2 pcs,49.00
+53917,13 Feb 2026,West,Coffee grinder,1,174.99
+51000,2026-10-21,South,Air fryer,4 pcs,449.99
+52103,25/05/2026,west,Blender,6 pcs,"239,99 zł"
+50193,13/10/2026,East,Air fryer,1,PLN 459.99
+52520,24 Apr 2026, NORTH,Coffee grinder,4 pcs,"169,99"
+54069,27/02/2026,North ,Mixer,-1,"394,99"
+50365,2026/02/02,East,Toaster,6,PLN 129.49
+52558,2026/03/19,SOUTH ,Toaster,6 pcs,"124,00"
+50263,17/07/2026,SOUTH ,Air fryer,3,PLN 459.49
+52314,28/11/2026,north,Mixer,5,"394,99 zł"
+53490,2026-01-05, east, scale,1,"59,49"
+50164,2026-11-01,West, coffee grinder,1,169.99
+52661,2026-11-05,North,Air fryer,6,"449,00 zł"
+52566,16 Oct 2026, east,Scale,6 pcs,"59,99"
+51193,2026-09-05,South, coffee grinder,3,PLN 179.49
+53822,2026/03/01,North ,Scale,3,59.49
+54167,2026-04-26,West,Scale,1,"59,49"
+54354,30 May 2026,south,Blender,2,239.99
+51057,2026/01/08,East,Toaster,2,"119,00"
+50101,12 Nov 2026,south,Kettle,4,"89,00"
+52955,24 Feb 2026, east,Toaster,1,"129,49"
+52507,2026-02-22,SOUTH ,Air fryer,2 pcs,"459,49"
+54766,6 Mar 2026,North,Scale,-1,"49,99"
+52612,04/10/2026,north,Blender,5,"249,49 zł"
+54261,28 Jan 2026,North ,Air fryer,6,"459,99"
+54371,22 Sep 2026,SOUTH ,Blender,2 pcs,244.99
+53280,2026/11/15,south,Coffee grinder,4,"179,49"
+50926,2026/09/19, east,Toaster,1,PLN 129.49
+50176,2026-06-17,North,Air fryer,1 pcs,459.49
+54740,20 Mar 2026,North,Air fryer,1,"459,49"
+54116,2026-06-26,south,Air fryer,1,"459,49"
+50516,17 Jul 2026,west,Blender,3,PLN 249.99
+54342,2026/04/15, east,Air fryer,1,459.00
+51477,2026-05-04,South,Blender,6,"249,99"
+52246,2026-01-09,north, toaster,2,"124,99"
+51420,2026-11-10,SOUTH ,Kettle,6,PLN 89.99
+50974,2026-02-27,north,Air fryer,3,"459,00"
+51034,2026-10-07,west,Blender,1 pcs,PLN 249.99
+54413,28/05/2026, east,Air fryer,3,PLN 449.00
+54390,5 Mar 2026,South,Coffee grinder,2,"169,99 zł"
+54064,6 Sep 2026, NORTH,Blender,1,"249,99"
+51719,25 Oct 2026,East,Toaster,3,PLN 119.99
+50060,12/01/2026,SOUTH ,Toaster,1,"129,99"
+50666,17 Apr 2026,North, air fryer,2 pcs,PLN 459.49
+53891,2026/01/28,south,Blender,6 pcs,249.99
+53477,2026-07-31, NORTH,Scale,5,"59,00"
+53368,18/03/2026, east,Blender,6 pcs,PLN 239.00
+50735,03/08/2026,South,Air fryer,5,"459,00 zł"
+54317,25 Jun 2026,SOUTH ,Toaster,1,"124,00"
+50470,2026/10/23,north,Scale,2,"49,49"
+51097,2026/06/22,South,Mixer,5,399.00
+54191,23 Jul 2026,North ,Blender,6,"244,49 zł"
+51520,06/10/2026,west,Kettle,1,"79,99 zł"
+51274,2026-08-10,East,Kettle,6,"84,00 zł"
+52972,2026-04-17, east,Coffee grinder,1,"169,49 zł"
+53222,7 Aug 2026,East,Mixer,2,PLN 399.49
+53990,30 Jan 2026, east,Kettle,6,89.49
+54707,2026-04-13,West,Kettle,3,79.49
+52624,12/10/2026,West,Toaster,6,124.00
+50188,28/10/2026,west,Blender,3,"244,99"
+53573,15/09/2026,west,Blender,2 pcs,239.99
+54552,7 May 2026,south,Scale,2,PLN 59.00
+52816,2026-03-18,South,Scale,4,59.99
+53414,2026/11/25,East,Kettle,4,"89,00 zł"
+50707,01/11/2026, east, scale,2,PLN 59.49
+50489,2026-07-15,East,Air fryer,6,454.49
+50209,2026/11/19,West,Scale,3,"59,49"
+52259,01/08/2026, NORTH,Toaster,2,"129,99 zł"
+50482,2026/03/07,East, scale,1,"49,00"
+51368,2026/06/12,North, air fryer,3 pcs,454.49
+51374,2026/03/11,South,Blender,6,"249,99"
+50194,14 Jan 2026,SOUTH ,Scale,2,PLN 49.00
+50304,2026/05/01,East,Mixer,3,"399,00 zł"
+53485,2026-11-21,East,Toaster,2 pcs,"124,00"
+52062,2026-10-15,East,Mixer,4,399.99
+53433,25 Jun 2026,West,Mixer,2,399.99
+51092,2026-06-16,south,Coffee grinder,2 pcs,179.00
+54748,2026/07/31,North, blender,1 pcs,PLN 249.00
+50771,16 Feb 2026,north,Scale,3,"59,99 zł"
+51257,29 Apr 2026,WEST,Coffee grinder,3,174.00
+53334,2026-09-09,SOUTH , blender,4,PLN 249.99
+51561,2026/02/25,North ,Air fryer,-2,PLN 459.49
+54020,2026/06/12,WEST,Scale,3,"49,49 zł"
+51020,2026-09-11,north,Scale,6,PLN 59.00
+50400,2026/09/13,west,Mixer,4,n/a
+53900,08/05/2026,North, mixer,2,"399,49 zł"
+50629,2026-04-17,south,Kettle,4,"84,00"
+50829,2026/04/09,west,Toaster,5,124.49
+54231,24 Feb 2026,WEST,Mixer,2,PLN 399.00
+54702,22/11/2026,East,Kettle,2 pcs,89.99
+53269,15 Nov 2026,north,Scale,3,59.00
+50894,2026/07/01,SOUTH ,Toaster,4,PLN 119.00
+52046,2026/02/05,South,Air fryer,4,"459,00 zł"
+52193,2026-01-01,SOUTH ,Kettle,1,PLN 89.99
+54400,19/01/2026,North ,Blender,5,"239,00"
+52770,10 Jun 2026,WEST,Scale,5 pcs,"59,99"
+52604,2026-03-16,North ,Scale,2 pcs,59.99
+52337,24 Sep 2026,East,Coffee grinder,5,"179,00 zł"
+53421,28/04/2026,North,Blender,-2,"249,99 zł"
+50054,2026-09-16,west,Kettle,4,PLN 89.99
+51713,17/06/2026,East,Blender,3 pcs,239.00
+53265,11 Apr 2026,South,Mixer,6 pcs,"399,00"
+51913,2026-08-18, east,Mixer,4,PLN 399.00
+52437,30/10/2026,East,Scale,4,59.99
+50026,2026/09/17,East,Blender,3 pcs,244.99
+51783,2026-07-18,East,Scale,6,PLN 59.99
+51254,2026-04-18,WEST,Mixer,4 pcs,"394,00 zł"
+54559,2026/01/03,North ,Coffee grinder,5,PLN 179.49
+51061,14 Sep 2026,West,Kettle,-1,89.99
+51968,6 Aug 2026,SOUTH ,Blender,3,249.00
+50471,2026-01-18,WEST,Kettle,2,"89,99"
+50140,2026/01/23,North , blender,5,"249,00"
+50787,2026-10-01, east,Blender,4,"239,99"
+52039,19 Aug 2026,north,Kettle,3 pcs,"89,00"
+50427,2026-05-20,west,Mixer,1,399.99
+52413,2026-04-09, NORTH,Blender,5 pcs,PLN 249.49
+52050,2026/03/07,WEST,Coffee grinder,2,174.99
+52959,2026/02/22, east, scale,3,PLN 59.00
+50228,27/02/2026,North,Blender,2 pcs,"249,99 zł"
+53362,2026/03/11,south,Toaster,4,"124,00"
+53704,2026-06-09,South,Kettle,4,"84,00 zł"
+52820,2026/03/10,south,Scale,4,"49,00"
+51979,06/01/2026,East,Air fryer,5,"454,00 zł"
+54682,2026/08/21,South,Kettle,2,PLN 89.99
+51279,30 Mar 2026,south,Mixer,5,PLN 399.00
+51904,16 Sep 2026, east,Coffee grinder,2 pcs,169.49
+50619,2026-01-20, east,Mixer,5 pcs,399.49
+50028,2026/03/05,East, toaster,3 pcs,n/a
+52075,2026-09-30,East,Blender,5 pcs,
+50415,2026/03/26,west,Blender,1,"244,99"
+52889,14 Jan 2026,north,Air fryer,3,"459,99 zł"
+50182,23 Aug 2026, NORTH, mixer,1,"399,00"
+51168,4 May 2026,East, mixer,4,PLN 394.49
+52673,10/11/2026,East,Mixer,6,"399,00"
+53995,15/06/2026, east, kettle,5,PLN 84.49
+53755,07/04/2026,SOUTH ,Kettle,5,PLN 84.00
+51821,8 Jan 2026,West,Toaster,1,119.49
+51440,2026-07-02,SOUTH ,Mixer,2,399.99
+52049,25/11/2026,East,Toaster,2,"119,99 zł"
+50346,14 Jan 2026,East,Toaster,-1,119.49
+52147,6 Feb 2026,SOUTH ,Air fryer,4 pcs,449.00
+53169,2026-05-29,East,Kettle,-2,"89,49"
+54745,2026/08/19,north,Toaster,6,PLN 129.99
+50578,8 Jan 2026,East,Air fryer,6,459.99
+53011,23/04/2026,South,Scale,6,"54,99 zł"
+51466,2026-04-10,South,Toaster,1,PLN 129.49
+52708,21 Apr 2026,WEST,Blender,4,"239,49"
+52941,2026/10/16, east,Blender,1,PLN 244.00
+51524,2026/11/16,north,Toaster,4,PLN 119.99
+54493,2026-01-01,south,Kettle,3,"89,99 zł"
+54504,2026/03/08,East,Scale,2,59.99
+51062,15/04/2026,West,Coffee grinder,6,"174,00 zł"
+52244,2026-03-26,West,Kettle,3 pcs,"89,49"
+50072,2026/03/26, NORTH,Kettle,2 pcs,"89,49"
+51066,28/07/2026,SOUTH ,Mixer,3,"389,00"
+50021,18 Mar 2026, east,Air fryer,5,n/a
+50581,2026-03-25,West,Scale,5 pcs,"59,00 zł"
+50652,2026-06-02,WEST, mixer,2,PLN 389.99
+50222,2026-01-12, east,Air fryer,-1,"459,99"
+51705,10/11/2026,SOUTH ,Air fryer,1 pcs,PLN 459.99
+50570,1 Apr 2026,north,Coffee grinder,2,"174,99"
+50705,08/11/2026, east,Coffee grinder,2,"169,99 zł"
+53743,09/06/2026,north,Blender,1,"249,99"
+54394,8 Jan 2026, east, mixer,-2,PLN 399.49
+50422,2026/06/12,SOUTH , coffee grinder,3,179.00
+52275,07/05/2026,west,Blender,5,"244,49"
+53404,13 Oct 2026,west,Scale,4 pcs,PLN 49.00
+52728,2026-04-29,East,Coffee grinder,3,"179,99 zł"
+53839,2026-06-27,WEST,Kettle,3,89.49
+53176,3 Nov 2026,SOUTH ,Toaster,2 pcs,"129,99"
+51081,2026-04-12,East,Toaster,1 pcs,PLN 124.00
+51135,07/08/2026,west,Mixer,6,"394,49"
+50482,2026/03/07,East, scale,1,"49,00"
+52895,6 May 2026,south,Toaster,4,PLN 129.49
+53974,19/08/2026,SOUTH ,Coffee grinder,3,"179,99 zł"
+51174,20 Oct 2026, east,Mixer,1 pcs,389.99
+51748,28 Feb 2026, east,Blender,1 pcs,PLN 249.49
+52481,2026/05/21,west,Air fryer,5,"454,49"
+51983,03/01/2026,SOUTH , air fryer,6 pcs,"459,00"
+51040,2026/05/30, east,Kettle,2,PLN 84.00
+52076,22/07/2026,West,Coffee grinder,5,"179,99"
+52291,2026-02-21, east,Toaster,1,PLN 124.99
+51064,2026-02-19, east,Kettle,1,"79,49 zł"
+51409,14 Sep 2026, NORTH,Kettle,1,"89,00 zł"
+51707,2026-01-17,north,Kettle,3 pcs,PLN 84.49
+53716,18 Feb 2026,South,Coffee grinder,1 pcs,"179,99 zł"
+52273,2026/08/13,North,Blender,5,"249,49"
+50401,15/02/2026,North ,Scale,2 pcs,59.00
+51505,17/02/2026,SOUTH ,Blender,1,249.49
+51005,2026/05/05,WEST,Coffee grinder,4,"179,00 zł"
+52963,12/07/2026,WEST,Air fryer,6 pcs,PLN 454.00
+53096,2026-03-09,WEST,Air fryer,2,"459,99"
+53587,01/05/2026,SOUTH ,Blender,4,"249,49 zł"
+51166,2026/06/25,West,Coffee grinder,-2,"179,99"
+54120,2026/01/14,West,Toaster,3,"129,99 zł"
+53346,2026/07/15,North ,Kettle,5,89.49
+52165,2026/03/18, east,Kettle,3,PLN 84.99
+51341,2026-05-22,west,Kettle,5 pcs,"84,99"
+51129,2026/05/04,WEST,Scale,6 pcs,49.49
+53081,2026/04/08,SOUTH ,Mixer,6,PLN 399.49
+52242,8 Feb 2026,North , kettle,6,79.00
+50183,2026-04-23,West,Mixer,3,PLN 399.49
+53208,10 Feb 2026, east,Blender,4,"249,49"
+50611,16/11/2026, east,Toaster,6 pcs,129.49
+53492,2026/04/17,SOUTH , mixer,2,"399,49 zł"
+54588,17 Apr 2026,East,Mixer,1,389.49
+51760,2026-05-22, east,Kettle,5,89.99
+50301,28 Feb 2026,WEST,Kettle,2,89.99
+51101,4 Jun 2026,west,Coffee grinder,5 pcs,179.99
+52671,2026/08/18,West,Kettle,4,PLN 79.49
+51161,29 Mar 2026,north,Coffee grinder,2 pcs,"169,00"
+53430,2026/10/07,West,Coffee grinder,1,179.99
+54352,25/11/2026,west,Coffee grinder,2 pcs,"169,99"
+53608,26 Oct 2026,SOUTH ,Scale,2 pcs,"59,99"
+52232,2026/02/02,North ,Blender,2,"249,49 zł"
+51071,2026-05-28,SOUTH ,Toaster,6 pcs,"129,49"
+54093,6 Oct 2026,SOUTH , blender,2 pcs,244.00
+51351,2026-02-27,North ,Scale,1,59.00
+53605,10/07/2026,SOUTH , mixer,2 pcs,394.99
+51058,2026/07/18,south,Blender,6,249.49
+53358,03/10/2026, NORTH,Blender,2 pcs,"244,49 zł"
+52681,26/04/2026,WEST,Kettle,3,PLN 79.00
+51068,23 Jul 2026, east,Scale,6,59.99
+52881,2026/04/13,South,Kettle,3,"79,99"
+50766,26 Aug 2026,North ,Blender,2,249.99
+51700,19 Sep 2026,south,Kettle,3 pcs,"79,00"
+50119,23/01/2026,WEST,Scale,5,"59,49 zł"
+50761,2026/03/22,south,Air fryer,6,449.49
+54704,2026-05-26,south,Kettle,4,84.00
+54599,21 Aug 2026,North, air fryer,3 pcs,454.99
+51063,23/01/2026,East,Toaster,1,"119,00"
+50527,24 Nov 2026,north,Coffee grinder,6,PLN 179.49
+52462,2026-08-09,north, scale,1,"59,00 zł"
+53666,14/05/2026,West,Mixer,1,PLN 389.49
+54602,2026/02/16,South,Coffee grinder,1,"169,00 zł"
+53539,2026-04-12,South,Scale,5,59.49
+53871,24 Nov 2026, east,Toaster,3 pcs,129.00
+54041,09/08/2026,SOUTH ,Kettle,2,84.49
+50539,2026-07-31,north, toaster,3,129.00
+53736,2026-05-19, NORTH, toaster,5,129.49
+54565,2026/04/20,North,Coffee grinder,4,169.49
+52322,2026/09/20,WEST,Scale,3,PLN 59.00
+52149,2026-03-03,North,Scale,4,PLN 59.99
+53784,2026-09-23, NORTH,Blender,-2,PLN 249.49
+50017,25 Feb 2026,North ,Air fryer,1,"454,99 zł"
+52435,2026-08-20, east,Coffee grinder,6,169.00
+52086,2026-06-04,North ,Blender,2,"239,49 zł"
+52682,2026-08-06,West,Scale,2,"49,00 zł"
+53399,24 Oct 2026,WEST,Coffee grinder,1,PLN 179.49
+52892,2026-11-14, NORTH,Kettle,1 pcs,84.99
+51985,2026/08/29,East,Kettle,1,"84,49"
+52792,08/02/2026,West, kettle,5,
+50726,9 Jan 2026,East,Kettle,1,79.99
+54762,2026/09/09,West, kettle,6,PLN 89.49
+50533,2026/01/18, east,Coffee grinder,4,"179,99 zł"
+52425,26/03/2026,South,Air fryer,6 pcs,"459,49 zł"
+50038,2026/04/09,East,Blender,1,PLN 249.49
+53057,05/01/2026,SOUTH ,Scale,4,59.00
+52985,2026/11/02,WEST,Coffee grinder,5,179.99
+51726,2026-11-15,south, kettle,4,"79,49 zł"
+54293,11 Sep 2026,SOUTH ,Scale,1,PLN 54.49
+51105,2026/05/22,South,Mixer,6,PLN 399.99
+51278,1 Mar 2026,south,Air fryer,1,PLN 454.00
+54059,18/03/2026,North,Mixer,3 pcs,"389,49"
+50997,07/02/2026,south,Scale,6,"59,00"
+52591,2026/02/13,south,Kettle,4,PLN 89.99
+53195,21/03/2026,East, blender,6,249.49
+52187,2026/01/23, east,Mixer,3,PLN 399.49
+50384,26/06/2026,west,Blender,3,"239,00"
+54179,17/08/2026,south,Kettle,3,"84,00"
+51689,31/03/2026,North,Mixer,2,399.49
+54636,2026/01/23,WEST,Coffee grinder,3,174.49
+51184,2026/08/28,West,Mixer,3,"399,00 zł"
+51827,2026/02/01,North, kettle,4,89.00
+50545,12/10/2026,West,Scale,4,59.00
+52350,2026/02/05,north,Coffee grinder,5,179.00
+51317,2026/05/22,North ,Kettle,3 pcs,"89,49"
+50140,2026/01/23,North , blender,5,"249,00"
+50877,2026/08/12,SOUTH ,Air fryer,2 pcs,"459,49 zł"
+52105,01/07/2026,North ,Coffee grinder,1,"179,99 zł"
+50006,2026-03-26,West, coffee grinder,5,"169,00"
+54664,2026-08-06,SOUTH ,Scale,1,PLN 49.99
+54727,2026/08/31,south,Blender,2,"249,99 zł"
+54459,2026/08/23,west,Toaster,6 pcs,"129,99 zł"
+50197,2 Feb 2026, east,Kettle,1,"89,00"
+51758,11 May 2026,WEST,Coffee grinder,6,179.00
+50016,22 Apr 2026, east,Kettle,4,PLN 84.99
+54543,2026/04/03,south, coffee grinder,6,174.49
+52781,2026/10/14,west,Blender,6,249.49
+52709,28 Nov 2026,north,Air fryer,1,PLN 449.49
+52418,01/01/2026, NORTH,Toaster,5,"129,00 zł"
+51690,05/05/2026,west, coffee grinder,4,169.99
+51629,2026/11/11, east,Kettle,3,"89,49"
+51492,2026-10-02,WEST,Air fryer,6 pcs,"459,49 zł"
+50395,2026/03/06,West,Coffee grinder,3,"179,00 zł"
+52207,2026-10-12,South,Toaster,5,PLN 129.99
+54755,4 Feb 2026,west,Mixer,-2,"399,49"
+51597,06/03/2026,South,Kettle,5,"89,49"
+52252,13 May 2026,North ,Toaster,6,"119,49"
+50294,2026-11-25,South,Toaster,6,"129,00 zł"
+54295,8 Aug 2026,north,Toaster,-2,119.49
+52724,2026-08-12,south,Mixer,6,"399,99"
+53024,08/08/2026,west,Toaster,3,PLN 129.00
+54348,2 Feb 2026,West,Kettle,1,"84,00"
+53680,2026-07-12,SOUTH ,Scale,3,"54,99 zł"
+50725,2026/10/17,south, scale,1,"59,00"
+54373,2026-06-13,SOUTH ,Kettle,5,"84,00"
+50808,2026-01-25,South,Scale,6,"59,99 zł"
+54775,2026/07/09,south,Air fryer,3 pcs,"449,99 zł"
+52738,2026-09-18,WEST,Kettle,4,"89,49 zł"
+50127,2026-06-17, east,Scale,-1,PLN 59.99
+52523,22/01/2026,west,Coffee grinder,2 pcs,PLN 169.99
+53785,2026-08-24,SOUTH ,Kettle,-1,89.00
+52642,2026-09-10,WEST,Toaster,5,129.99
+54206,7 Jul 2026,west,Mixer,6,"399,99 zł"
+54234,19 Aug 2026, NORTH,Air fryer,6,PLN 459.00
+53179,24 Jun 2026, east,Blender,1,249.49
+52886,26 Oct 2026,WEST,Scale,-1,"54,49 zł"
+54343,2026/03/01,West,Mixer,5,389.49
+53633,6 Sep 2026, NORTH,Mixer,6,PLN 399.49
+54305,2026/10/31,west,Mixer,1,"399,49 zł"
+50889,4 Aug 2026,West, air fryer,6,449.49
+53251,2026-11-27,West,Kettle,2,PLN 89.99
+52930,16 Jan 2026, east,Scale,6,PLN 59.99
+51554,2026-09-13,East, scale,1,49.49
+52082,31 Oct 2026,WEST,Kettle,4,89.49
+51193,2026-09-05,South, coffee grinder,3,PLN 179.49
+51435,24 Aug 2026,WEST,Blender,4,PLN 244.99
+53616,7 Nov 2026, east,Toaster,4,"129,49 zł"
+50193,13/10/2026,East,Air fryer,1,PLN 459.99
+51411,2026/07/29,south,Blender,2,239.00
+53755,07/04/2026,SOUTH ,Kettle,5,PLN 84.00
+50937,2026-02-10,west,Kettle,5,PLN 89.99
+54515,14 Mar 2026,East,Scale,2,"59,49 zł"
+50353,4 Aug 2026,west,Mixer,6,PLN 389.00
+50236,8 Jan 2026,East,Mixer,1,399.99
+53155,11/10/2026,West,Scale,6,"54,99 zł"
+52902,2026-09-28, east,Air fryer,4 pcs,PLN 454.99
+53631,17/05/2026,south,Coffee grinder,1,"174,49 zł"
+51353,2026-07-18,north,Mixer,5,"394,99 zł"
+52793,2026/01/13,North ,Coffee grinder,1,"169,00 zł"
+54800,2026-02-18,South,Mixer,1,"389,00"
+51684,2026-04-15,west,Toaster,3,129.00
+54760,13 Apr 2026, NORTH,Toaster,3,PLN 129.00
+52510,2026/05/29,South, toaster,1,PLN 129.00
+50957,2026-07-18,North,Kettle,4 pcs,PLN 89.00
+54729,2026/09/23,WEST,Scale,2,PLN 59.49
+52199,2026-03-07,North ,Toaster,5,PLN 129.00
+50721,2026/09/28,north,Mixer,1,"399,99 zł"
+50332,2026/01/29, NORTH,Scale,6,"49,00 zł"
+50848,2026-04-04,west, blender,2,249.00
+52028,2026-08-27,North,Toaster,6,"129,99"
+50088,2026-02-24, NORTH,Kettle,5,"79,99"
+53991,15/03/2026, NORTH,Mixer,1 pcs,"394,00"
+52330,03/04/2026,North,Coffee grinder,6,"179,99 zł"
+53652,2026-04-14,South,Toaster,1 pcs,129.00
+51804,2026/04/24,north,Mixer,5,"399,49"
+52121,2026/07/11,West,Blender,5,PLN 249.49
+54489,2026-07-07,North ,Air fryer,2,PLN 459.49
+50289,2026/04/07,SOUTH ,Coffee grinder,4,"179,00 zł"
+54346,2026-08-16,South,Kettle,5 pcs,PLN 84.49
+53150,2026-06-16,north,Scale,3 pcs,"54,00"
+53390,2026-08-12,south,Scale,4,"49,00"
+50131,20/05/2026, east,Blender,1,"249,99"
+52998,2026-05-24, east, air fryer,2,PLN 459.00
+53871,24 Nov 2026, east,Toaster,3 pcs,129.00
+54143,06/04/2026,South,Air fryer,4,"459,00"
+54111,08/03/2026,South,Blender,4,"239,49"
+54195,07/10/2026,south,Air fryer,1,PLN 454.00
+52572,2026-04-11,West,Toaster,1,PLN 124.49
+54715,26/01/2026,South,Scale,3,"54,49 zł"
+50298,2026-08-08,South,Mixer,5,"399,49"
+50321,2026-08-19,SOUTH , coffee grinder,4,"174,00"
+51716,2026-02-28,South,Scale,4 pcs,PLN 59.00
+51054,2026-01-02,West,Scale,3 pcs,PLN 59.49
+52281,19 Jan 2026,south, blender,3,"244,49"
+50850,18 Jan 2026, east,Air fryer,4,PLN 454.00
+54332,16 Jan 2026,south,Toaster,1,PLN 124.00
+52153,22 Aug 2026,East,Toaster,5,"129,49"
+50171,22/05/2026, NORTH,Mixer,3 pcs,PLN 399.49
+51536,11 Oct 2026,North , blender,1,PLN 249.99
+50049,17 Sep 2026,west,Coffee grinder,3 pcs,"179,99 zł"
+52938,2026-07-04,WEST,Toaster,5,"124,99"
+51426,20/11/2026,north,Blender,1 pcs,"249,49"
+52533,6 Sep 2026,West,Coffee grinder,2,"174,49"
+50552,2026/05/31,south,Scale,4,59.99
+50437,21/10/2026,North,Blender,2,"249,99"
+53343,2026-08-15,South,Blender,6 pcs,"249,00 zł"
+53567,2026-01-12,WEST,Toaster,1,PLN 129.99
+50011,2026/05/18, east,Kettle,-2,?
+50775,31/01/2026,North, blender,4,"249,99 zł"
+51035,2026/11/05,north,Blender,4,249.99
+52286,2026-11-10, NORTH,Mixer,5,389.99
+51402,20 Mar 2026, east, mixer,5,PLN 399.49
+50487,2026-05-13, east,Toaster,2,PLN 119.99
+52950,2026-01-27,north,Mixer,6,394.49
+54597,2026/01/23,South,Mixer,4 pcs,"399,49"
+51376,2026-06-19, NORTH,Toaster,5,PLN 129.00
+53648,10 Jul 2026, east,Scale,2 pcs,
+50150,2026-10-28, NORTH,Scale,2,"54,49 zł"
+50334,2026/03/08,South,Coffee grinder,6,"169,49"
+51285,2026-10-30,West,Scale,3,"59,49 zł"
+50710,27/02/2026,south,Scale,1,"59,99"
+50406,3 May 2026, east,Blender,6,"249,49"
+52395,25/02/2026,WEST,Mixer,-2,"394,99"
+53669,2026/07/16,South, air fryer,1,"459,49 zł"
+52172,2026/02/10, east,Scale,4,59.49
+53814,2026/05/07,west,Scale,6,59.49
+51394,1 Jan 2026,north,Air fryer,4 pcs,"449,49"
+54221,2026-05-04,North ,Kettle,3,PLN 89.49
+50311,2026-11-16,west,Kettle,5,PLN 84.49
+54304,2026-05-28,SOUTH ,Kettle,1,"84,99"
+54780,1 Jan 2026,East,Scale,5,"59,49"
+50645,9 Apr 2026,West,Air fryer,1,"459,99 zł"
+53446,2026/10/10, NORTH,Toaster,5 pcs,PLN 129.99
+51617,2026/10/24,north,Scale,6 pcs,49.99
+53882,2026/07/09,East,Toaster,4,"119,49"
+54185,5 May 2026,West,Toaster,5,129.99
+52618,25/05/2026, east,Air fryer,4,PLN 449.00
+51678,2026-02-05, NORTH,Scale,1,59.00
+51370,06/01/2026,SOUTH , blender,-1,"249,99"
+50744,9 Apr 2026,West,Kettle,1,"84,00"
+50032,11/08/2026,North,Mixer,5,"399,49"
+52401,23 Nov 2026,west,Mixer,6 pcs,"389,99"
+50715,21/03/2026,SOUTH ,Air fryer,2,"459,49 zł"
+50931,04/03/2026,South,Mixer,3,n/a
+50148,2026-01-19,SOUTH ,Toaster,6,129.49
+53294,2026-10-20,North,Scale,2,n/a
+53140,29 Oct 2026,SOUTH ,Scale,6,PLN 49.00
+54415,2026/07/10,WEST, air fryer,2,"449,00"
+52564,27 Aug 2026,North ,Blender,1,"249,00"
+50069,2026-09-27,East,Mixer,2,"399,00"
+54211,2026/06/26,WEST,Air fryer,5,PLN 449.49
+51986,28 Feb 2026,west, kettle,4 pcs,89.00
+50956,14 Feb 2026,West,Coffee grinder,3,"179,99"
+53342,7 Feb 2026,SOUTH ,Coffee grinder,6 pcs,"179,49"
+54268,2026-10-03, east,Kettle,2 pcs,n/a
+54736,26 Feb 2026,south,Air fryer,5,"459,99 zł"
+50642,10 Aug 2026,south,Toaster,3,"124,99"
+53770,8 Jun 2026,West, blender,4,PLN 239.00
+50727,29 Jan 2026,north,Mixer,3,PLN 399.49
+52915,13 Jul 2026,North,Scale,6,PLN 59.99
+53547,20 Nov 2026,south,Scale,2,"54,49"
+52630,05/05/2026,north,Toaster,5,"119,99 zł"
+53454,9 Jul 2026,North ,Scale,3,"59,00"
+50460,2026-02-02, NORTH,Toaster,4,PLN 129.00
+50868,2026-05-13,north, blender,5,PLN 249.00
+52416,13 Sep 2026,South,Coffee grinder,4,"179,99 zł"
+51751,2026/08/10,North, scale,2,"59,00"
+52476,3 Jun 2026,East, blender,2,PLN 239.00
+53972,16 Jun 2026,South,Blender,6,249.49
+51453,17 Oct 2026,SOUTH ,Blender,3,249.00
+53504,06/08/2026,East,Toaster,3,119.99
+50343,13 Jul 2026,East,Mixer,2,"394,00"
+54668,14 Feb 2026,south, mixer,3,"389,00 zł"
+52470,2026/01/25,South,Coffee grinder,1,169.49
+53408,2026-02-21,north,Kettle,1,"89,00"
+54498,21 Sep 2026,North,Mixer,2,
+53552,28/10/2026,south,Coffee grinder,4 pcs,179.99
+51786,06/11/2026,North,Toaster,1,124.00
+52962,2026/03/27,south,Mixer,3,PLN 399.00
+53429,2026-02-12,West,Kettle,5 pcs,79.99
+53112,2026-02-01,West,Mixer,2,"394,99 zł"
+52925,2026/09/24,East,Coffee grinder,5,PLN 174.49
+53815,15 Mar 2026, NORTH,Air fryer,5,459.49
+50643,03/10/2026,South, kettle,4,"79,00 zł"
+53866,30/08/2026,North, scale,5,PLN 59.49
+53038,01/11/2026, east,Coffee grinder,2 pcs,179.00
+53913,13 Feb 2026, NORTH,Coffee grinder,6 pcs,PLN 179.49
+51236,2026-08-24,North ,Coffee grinder,6,PLN 179.99
+51246,24 Feb 2026, NORTH,Blender,1,"244,49"
+50464,11 Aug 2026,South,Scale,1,"59,49"
+50065,27/02/2026,South, air fryer,5,PLN 459.99
+54757,05/07/2026,North ,Scale,5 pcs,PLN 59.00
+50302,23 Feb 2026, NORTH,Scale,3,
+50608,2 Aug 2026,WEST,Scale,2,"59,00"
+53994,26 Oct 2026,South,Kettle,2,"84,00 zł"
+51590,2026/02/12,SOUTH ,Scale,3,PLN 59.00
+53374,3 Jun 2026, east,Toaster,3,"129,49 zł"
+53676,2026-05-17,west,Toaster,6,"129,49 zł"
+52196,4 Sep 2026,East,Blender,2,PLN 239.00
+53667,03/07/2026,East,Scale,2 pcs,PLN 49.49
+54335,14/03/2026,West,Mixer,2,"399,99"
+53137,13/02/2026,East,Mixer,2,
+54506,2026/02/16,South,Mixer,3,"394,99"
+54245,02/04/2026,East,Kettle,1,79.00
+52088,6 Aug 2026,WEST,Blender,5,PLN 249.49
+54520,23/06/2026,West,Kettle,6,"84,00"
+51861,2026-06-13,West,Kettle,-2,"79,49 zł"
+50912,2026-03-05,South,Air fryer,4,459.00
+52653,2026-01-30,West,Coffee grinder,6 pcs,PLN 179.49
+54009,03/05/2026,West,Scale,1,"54,99"
+52567,2026/10/16, east,Toaster,6,"129,49"
+50143,03/10/2026,north,Mixer,-1,"399,00 zł"
+54695,7 May 2026,west,Coffee grinder,6,PLN 169.99
+53520,2026-06-04,South,Scale,5,PLN 59.99
+51982,12 Nov 2026, east,Kettle,1,"89,49"
+54500,2026/11/03,SOUTH ,Air fryer,4,"449,99 zł"
+54424,2026/05/24,West,Blender,1,"249,00"
+51932,2026-10-29,north,Mixer,4,"399,49"
+52969,1 May 2026,south,Mixer,6,399.99
+53901,11 Feb 2026, east,Air fryer,2 pcs,PLN 449.00
+54031,2026-03-06,North, mixer,3,PLN 399.49
+52538,19/05/2026,west,Blender,1,"249,99"
+53211,2026/09/01,north,Kettle,4,"89,99 zł"
+52763,2026-06-27,North ,Air fryer,6,PLN 459.49
+51432,2026-09-01,west,Toaster,2,
+53098,07/01/2026, east,Blender,4,"249,99"
+54356,14/01/2026,west,Toaster,5 pcs,"129,99"
+52648,27/09/2026,west,Scale,4,"59,00"
+51089,2026/05/17,North,Kettle,3,89.00
+53731,9 Apr 2026,East,Blender,1,249.00
+54684,31 Oct 2026,WEST,Air fryer,5,"459,99 zł"
+51626,12 Aug 2026,West,Kettle,-2,PLN 89.99
+53296,2026/02/06,WEST,Kettle,1 pcs,"79,99 zł"
+53707,2026-02-11,South, air fryer,3,PLN 459.99
+52422,15 Jan 2026,West,Blender,2,"249,00"
+53757,18/02/2026,North ,Coffee grinder,2,PLN 179.49
+51828,11/06/2026,south,Kettle,6,79.99
+51436,23 Oct 2026, east,Air fryer,2,"459,00 zł"
+52934,2026/09/01, east, kettle,6,89.99
+50118,11 Nov 2026,west,Toaster,3 pcs,"119,00 zł"
+53316,5 Nov 2026,North,Blender,6,249.00
+50850,18 Jan 2026, east,Air fryer,4,PLN 454.00
+54696,9 Feb 2026,West,Kettle,2 pcs,"79,49"
+50175,17 Jan 2026,WEST,Air fryer,2,459.99
+52461,2026-06-06,west,Blender,3,"249,00"
+51494,7 Apr 2026,South,Toaster,-2,"129,00"
+52823,2026-07-23,WEST,Blender,5 pcs,"239,99 zł"
+51702,2026-11-23,South,Toaster,6,"129,49 zł"
+53045,6 Jul 2026,South,Scale,2,"59,00 zł"
+52473,2026-03-05,North,Air fryer,3 pcs,PLN 459.00
+52211,03/04/2026, NORTH,Scale,-1,59.49
+51288,26/11/2026,East, coffee grinder,4,174.49
+50992,8 Mar 2026,North,Blender,6 pcs,239.49
+52223,2026/08/31,East,Kettle,5 pcs,PLN 89.99
+51487,2026-04-30,East, scale,1,PLN 59.00
+53830,09/01/2026,East,Scale,3,49.49
+51988,17/02/2026,North,Air fryer,-2,"459,99 zł"
+53252,23/05/2026,South,Toaster,5,"129,00 zł"
+51049,01/01/2026,North ,Mixer,1,PLN 399.00
+51277,2026/06/09,SOUTH ,Air fryer,5,PLN 459.99
+53808,2026-04-22, NORTH,Coffee grinder,1 pcs,"174,49"
+51793,4 Sep 2026,SOUTH ,Air fryer,-1,"459,00"
+52602,2026-04-08,WEST, coffee grinder,6 pcs,PLN 179.00
+54017,2026-11-24,west,Air fryer,4,459.49
+53970,2026-01-27,North ,Kettle,3 pcs,"89,00 zł"
+53619,2026-04-09, NORTH, coffee grinder,5,"179,49 zł"
+51310,2026/02/21,SOUTH ,Coffee grinder,1,PLN 174.49
+54134,7 Feb 2026,north,Air fryer,6,PLN 459.99
+52377,8 Jul 2026,South,Air fryer,5,"459,00"
+53896,20 Mar 2026, NORTH,Kettle,1,89.49
+52755,2026/10/29, NORTH, scale,1,PLN 59.00
+51849,2026-07-11,West,Toaster,5 pcs,"129,49 zł"
+50856,2026/08/25,South,Toaster,1,"124,99"
+51533,28/02/2026,West, toaster,1,"119,49"
+52995,22 Apr 2026, NORTH,Air fryer,-1,"454,00 zł"
+52225,24/07/2026,North,Blender,5,"249,99"
+53908,2026/11/19,East,Blender,3,249.00
+51900,2026/05/12, east,Toaster,2,"119,99"
+50562,2026-06-13,South,Mixer,1 pcs,"399,49 zł"
+52319,27 May 2026,SOUTH , kettle,4,"89,00"
+51559,03/07/2026,WEST,Blender,-1,"239,00"
+54700,27 Oct 2026,North,Toaster,6 pcs,"129,49"
+54241,2026-08-05,West,Toaster,2,"119,99 zł"
+52465,2026-01-08,WEST,Air fryer,2,"459,49"
+53257,2026-01-29,South,Scale,5 pcs,"54,00"
+54323,2026-06-03, east,Kettle,2 pcs,"89,00"
+50219,2026-09-29,South,Air fryer,3,PLN 454.00
+50749,16/01/2026,East, mixer,6,389.49
+51343,2026-11-02, east,Blender,1,239.99
+50961,18/03/2026,WEST,Mixer,4 pcs,"399,00 zł"
+50114,2026-05-31,WEST, coffee grinder,6,179.49
+53701,17/07/2026,East, air fryer,5 pcs,PLN 449.99
+54225,19/09/2026,South, blender,6 pcs,"249,00 zł"
+53926,22/05/2026,East,Blender,2,249.00
+50574,31/07/2026, NORTH, mixer,6,PLN 389.99
+50566,29/08/2026, east,Scale,4,59.49
+50507,10 Nov 2026, NORTH,Mixer,3 pcs,399.99
+51961,2026-03-28,north,Coffee grinder,5,"179,49 zł"
+51810,2026/06/13,SOUTH ,Blender,6,"249,99 zł"
+52687,2026-05-11,West,Kettle,1,89.00
+53363,2026/01/23,North ,Coffee grinder,5 pcs,"179,49 zł"
+54562,2026/02/21,North,Toaster,6,PLN 129.00
+53349,23/09/2026, NORTH,Blender,5,"249,00"
+53647,29/05/2026,SOUTH ,Blender,1,"239,99 zł"
+51891,20 Jan 2026,West,Coffee grinder,6 pcs,179.99
+51392,11/08/2026,East,Blender,3,"249,00"
+53796,04/08/2026, east,Coffee grinder,5,PLN 179.49

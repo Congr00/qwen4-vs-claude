@@ -1,0 +1,43 @@
+{
+ "correct": "yes",
+ "false_premise_detected": null,
+ "wrong_claims": [],
+ "citations": [
+  {
+   "url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_final",
+   "supports": "partly"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Ferran_Torres",
+   "supports": "yes"
+  },
+  {
+   "url": "https://www.psg.fr/en/content/ferran-express-psg-paris-saint-germain-profil-portrait-mercato-2026-2027",
+   "supports": "yes"
+  },
+  {
+   "url": "https://ballondor.com/players/ferran-torres-184865",
+   "supports": "yes"
+  }
+ ],
+ "comment": "The answer names Ferran Torres and Foios, matching the key. The 1-0 extra-time result, the Nico Williams header and the date and venue are supported. The cached final article is truncated before the match details, so the 106th minute is confirmed only by the PSG page.",
+ "id": "R1",
+ "answer_line": "ANSWER: Ferran Torres (Spain) scored the only goal of the 2026 FIFA World Cup final; he was born in Foios, Valencia region, Spain.",
+ "n_urls": 4,
+ "judge_tokens": {
+  "input_tokens": 16159,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 660,
+  "output_tokens_details": {
+   "thinking_tokens": 353
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ }
+}

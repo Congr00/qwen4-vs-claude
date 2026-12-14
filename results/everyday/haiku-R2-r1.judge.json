@@ -1,0 +1,43 @@
+{
+ "correct": "yes",
+ "false_premise_detected": null,
+ "wrong_claims": [],
+ "citations": [
+  {
+   "url": "https://www.nbcolympics.com/news/who-leads-medal-count-2026-winter-olympics",
+   "supports": "yes"
+  },
+  {
+   "url": "https://www.olympics.com/en/news/winter-olympics-2026-johannes-hosflot-kl%C3%A6bo-wins-50km-mass-start-for-record-sixth-gold",
+   "supports": "unreachable"
+  },
+  {
+   "url": "https://www.nbc.com/nbc-insider/all-about-johannes-hosflot-klaebos-historic-gold-medal-wins-olympics",
+   "supports": "yes"
+  },
+  {
+   "url": "https://www.theguardian.com/sport/2026/feb/21/norway-klaebo-historic-record-six-gold-medals-winter-games",
+   "supports": "yes"
+  }
+ ],
+ "comment": "The answer names Klæbo, 6 golds in 2026 and 11 career golds (6+2+3), matching the key. The NBC Insider and Guardian pages support it, the NBC Olympics page supports the sixth gold, and the olympics.com page could not be fetched.",
+ "id": "R2",
+ "answer_line": "ANSWER: Johannes Høsflot Klæbo (Norway) won the most golds at Milano Cortina 2026 with 6, and had 11 Olympic golds in his career at the end of those Games.",
+ "n_urls": 4,
+ "judge_tokens": {
+  "input_tokens": 12323,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 388,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ }
+}

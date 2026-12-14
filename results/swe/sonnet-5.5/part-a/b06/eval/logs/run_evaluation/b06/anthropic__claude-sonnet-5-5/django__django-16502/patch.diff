@@ -1,0 +1,26 @@
+diff --git a/django/core/servers/basehttp.py b/django/core/servers/basehttp.py
+index fef5532e58..2a0f7a3b40 100644
+--- a/django/core/servers/basehttp.py
++++ b/django/core/servers/basehttp.py
+@@ -143,6 +143,21 @@ class ServerHandler(simple_server.ServerHandler):
+         if self.headers.get("Connection") == "close":
+             self.request_handler.close_connection = True
+ 
++    def finish_response(self):
++        if self.environ["REQUEST_METHOD"] == "HEAD":
++            # Response bodies must not be sent for HEAD requests (RFC 9110,
++            # section 9.3.2). Send only the headers.
++            try:
++                if hasattr(self.result, "close"):
++                    self.result.close()
++                self.result = []
++                if not self.headers_sent:
++                    self.send_headers()
++            finally:
++                self.close()
++        else:
++            super().finish_response()
++
+     def close(self):
+         self.get_stdin().read()
+         super().close()

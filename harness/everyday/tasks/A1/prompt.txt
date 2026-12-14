@@ -1,0 +1,4 @@
+CI is red on our invoicing package (log in ci.log). A customer complained that the printed total on order 1182 is 1 grosz lower than in the shop. Find the real cause and fix it properly, so that every invoice is right, not only this one. Rules: amounts are rounded half-up to 1 grosz per line, then line totals are summed. Do not change the tests.
+
+Run the tests with exactly this command from the task directory: $HOME/llm/agent-test/venv/bin/python -m pytest -q
+When done, reply with a short summary of the cause and the fix.

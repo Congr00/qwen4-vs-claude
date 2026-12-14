@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Realistic 3D Horse · three.js</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #1d2330; font-family: system-ui, sans-serif; color: #eee; }
+  canvas { display: block; }
+  #ui { position: absolute; top: 12px; left: 12px; background: rgba(0, 0, 0, 0.5); padding: 12px 14px; border-radius: 10px; font-size: 13px; user-select: none; }
+  #ui h1 { font-size: 15px; margin: 0 0 8px; font-weight: 600; }
+  #ui button { margin: 2px 4px 2px 0; padding: 5px 12px; border: 1px solid #666; background: #2b2f38; color: #eee; border-radius: 6px; cursor: pointer; }
+  #ui button:hover { border-color: #999; }
+  #ui button.active { background: #8a4f22; border-color: #c07a40; }
+  #ui small { display: block; opacity: 0.7; margin-top: 8px; }
+</style>
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+  }
+}
+</script>
+</head>
+<body>
+<div id="ui">
+  <h1>Horse · procedural three.js model</h1>
+  <button data-gait="stand">Stand</button>
+  <button data-gait="walk" class="active">Walk</button>
+  <button data-gait="trot">Trot</button>
+  <small>Drag to orbit · scroll to zoom · right-drag to pan</small>
+</div>
+
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+import { mergeVertices, mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
+
+/* ------------------------------------------------------------------ *
+ *  Helpers
+ * ------------------------------------------------------------------ */
+const UP = new THREE.Vector3(0, 1, 0);
+const X_AXIS = new THREE.Vector3(1, 0, 0);
+const Z_AXIS = new THREE.Vector3(0, 0, 1);
+const V = (x, y, z) => new THREE.Vector3(x, y, z);
+
+// Deterministic PRNG so the hair is the same on every load.
+function mulberry32(seed) {
+  return function () {
+    seed |= 0; seed = (seed + 0x6d2b79f5) | 0;
+    let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+// Smooth (Hermite / Catmull-style) interpolation of keyed values, t in [0,1].
+// keys = [[t0, v0], [t1, v1], ...] with strictly increasing t.
+function profile(keys, t) {
+  const n = keys.length;
+  if (t <= keys[0][0]) return keys[0][1];
+  if (t >= keys[n - 1][0]) return keys[n - 1][1];
+  let i = 1;
+  while (t > keys[i][0]) i++;
+  const [t1, v1] = keys[i - 1];
+  const [t2, v2] = keys[i];
+  const [t0, v0] = keys[Math.max(i - 2, 0)];
+  const [t3, v3] = keys[Math.min(i + 1, n - 1)];
+  const h = t2 - t1;
+  const m1 = ((v2 - v0) / (t2 - t0)) * h;
+  const m2 = ((v3 - v1) / (t3 - t1)) * h;
+  const u = (t - t1) / h, u2 = u * u, u3 = u2 * u;
+  return (2 * u3 - 3 * u2 + 1) * v1 + (u3 - 2 * u2 + u) * m1 +
+         (-2 * u3 + 3 * u2) * v2 + (u3 - u2) * m2;
+}
+
+// Frame at arc-length parameter t: centre c, tangent T, and orthonormal N, B.
+// N is `ref` projected perpendicular to the tangent; B = N x T so that the
+// triangle winding in sweep() produces outward-facing normals.
+function frameAt(curve, t, ref) {
+  const c = curve.getPointAt(t);
+  const T = curve.getTangentAt(t).normalize();
+  const N = ref.clone().addScaledVector(T, -ref.dot(T)).normalize();
+  const B = new THREE.Vector3().crossVectors(N, T).normalize();
+  return { c, T, N, B };
+}
+
+/**
+ * Sweep an elliptical cross-section along a smooth spline.
+ *   points : control points [[x,y,z], ...] of the spine
+ *   A      : keys for the radius along N (the `ref` direction)
+ *   B      : keys for the radius along B (perpendicular to N)
+ *   ref    : direction that defines the cross-section's first axis
+ * Both ends are capped, seam vertices are merged, and normals are smooth.
+ */
+function sweep({ points, A, B, ref = UP, rings = 40, segs = 18 }) {
+  const curve = new THREE.CatmullRomCurve3(points.map(p => V(p[0], p[1], p[2])), false, 'centripetal');
+  const ring = segs + 1;
+  const pos = [];
+
+  for (let i = 0; i <= rings; i++) {
+    const t = i / rings;
+    const { c, N, B: Bv } = frameAt(curve, t, ref);
+    const a = Math.max(profile(A, t), 0.002);
+    const b = Math.max(profile(B, t), 0.002);
+    for (let j = 0; j <= segs; j++) {
+      const th = (j / segs) * Math.PI * 2;
+      const ca = Math.cos(th) * a, sb = Math.sin(th) * b;
+      pos.push(
+        c.x + N.x * ca + Bv.x * sb,
+        c.y + N.y * ca + Bv.y * sb,
+        c.z + N.z * ca + Bv.z * sb
+      );
+    }
+  }
+
+  const idx = [];
+  for (let i = 0; i < rings; i++) {
+    for (let j = 0; j < segs; j++) {
+      const a0 = i * ring + j, b0 = a0 + ring;
+      idx.push(a0, b0, a0 + 1, b0, b0 + 1, a0 + 1);
+    }
+  }
+
+  // End caps (fans around the spine end points).
+  const c0 = curve.getPointAt(0), c1 = curve.getPointAt(1);
+  const k0 = pos.length / 3;
+  pos.push(c0.x, c0.y, c0.z);
+  const k1 = k0 + 1;
+  pos.push(c1.x, c1.y, c1.z);
+  const last = rings * ring;
+  for (let j = 0; j < segs; j++) {
+    idx.push(k0, j, j + 1);
+    idx.push(k1, last + j + 1, last + j);
+  }
+
+  let g = new THREE.BufferGeometry();
+  g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
+  g.setIndex(idx);
+  g = mergeVertices(g, 1e-6);
+  g.computeVertexNormals();
+  return g;
+}
+
+/* ------------------------------------------------------------------ *
+ *  Renderer / scene / camera
+ * ------------------------------------------------------------------ */
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+renderer.setSize(window.innerWidth, window.innerHeight);
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.0;
+document.body.appendChild(renderer.domElement);
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x1d2330);
+scene.fog = new THREE.Fog(0x1d2330, 14, 34);
+
+const pmrem = new THREE.PMREMGenerator(renderer);
+scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+
+const camera = new THREE.PerspectiveCamera(35, window.innerWidth / window.innerHeight, 0.1, 100);
+const RADIUS = 4;                       // circle the horse walks on
+camera.position.set(RADIUS + 3.4, 2.0, 4.6);
+
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.target.set(RADIUS, 1.0, 0);
+controls.enableDamping = true;
+controls.minDistance = 2;
+controls.maxDistance = 14;
+controls.maxPolarAngle = Math.PI * 0.495;
+
+// Lights
+const sun = new THREE.DirectionalLight(0xfff1dc, 2.2);
+sun.position.set(5, 8, 4);
+sun.castShadow = true;
+sun.shadow.mapSize.set(2048, 2048);
+Object.assign(sun.shadow.camera, { left: -5, right: 5, top: 5, bottom: -5, near: 0.5, far: 30 });
+sun.shadow.bias = -0.0005;
+sun.shadow.normalBias = 0.02;
+scene.add(sun);
+scene.add(new THREE.HemisphereLight(0xcfe3ff, 0x3a2d22, 0.6));
+
+// Ground
+const ground = new THREE.Mesh(
+  new THREE.CircleGeometry(40, 96),
+  new THREE.MeshStandardMaterial({ color: 0x6f6040, roughness: 0.95 })
+);
+ground.rotation.x = -Math.PI / 2;
+ground.receiveShadow = true;
+scene.add(ground);
+
+/* ------------------------------------------------------------------ *
+ *  Materials
+ * ------------------------------------------------------------------ */
+const mat = {
+  coat: new THREE.MeshPhysicalMaterial({
+    color: 0x7a4422, roughness: 0.5,
+    sheen: 0.35, sheenRoughness: 0.45, sheenColor: new THREE.Color(0xb07a4a),
+    clearcoat: 0.15, clearcoatRoughness: 0.4,
+  }),
+  points: new THREE.MeshStandardMaterial({ color: 0x120c09, roughness: 0.65 }),
+  hoof: new THREE.MeshPhysicalMaterial({ color: 0x2b211a, roughness: 0.35, clearcoat: 0.5, clearcoatRoughness: 0.25 }),
+  muzzle: new THREE.MeshStandardMaterial({ color: 0x6e4b36, roughness: 0.8 }),
+  eye: new THREE.MeshPhysicalMaterial({ color: 0x050302, roughness: 0.08, clearcoat: 1 }),
+  highlight: new THREE.MeshBasicMaterial({ color: 0xffffff }),
+  nostril: new THREE.MeshStandardMaterial({ color: 0x3a2420, roughness: 0.7 }),
+};
+
+const unitSphere = new THREE.SphereGeometry(1, 40, 28);
+function add(parent, geo, material) {
+  const m = new THREE.Mesh(geo, material);
+  m.castShadow = true;
+  m.receiveShadow = true;
+  parent.add(m);
+  return m;
+}
+function blob(parent, material, [x, y, z], [rx, ry, rz]) {
+  const m = new THREE.Mesh(unitSphere, material);
+  m.position.set(x, y, z);
+  m.scale.set(rx, ry, rz);
+  m.castShadow = true;
+  m.receiveShadow = true;
+  parent.add(m);
+  return m;
+}
+
+/* ------------------------------------------------------------------ *
+ *  Horse anatomy (metres; horse faces +X, up is +Y, ground is y = 0)
+ * ------------------------------------------------------------------ */
+const horse = new THREE.Group();
+scene.add(horse);
+
+const LEG_TOP = 1.05; // shoulder / hip pivot height
+
+// Barrel: spine runs rump -> chest; A = half-height, B = half-width.
+const TORSO = {
+  points: [[-0.95, 1.22, 0], [-0.45, 1.22, 0], [0.05, 1.2, 0], [0.55, 1.17, 0], [0.9, 1.17, 0]],
+  A: [[0, 0.08], [0.08, 0.24], [0.3, 0.34], [0.55, 0.37], [0.78, 0.36], [0.92, 0.3], [1, 0.12]],
+  B: [[0, 0.06], [0.1, 0.2], [0.35, 0.24], [0.6, 0.22], [0.85, 0.2], [1, 0.1]],
+};
+add(horse, sweep({ points: TORSO.points, ref: UP, A: TORSO.A, B: TORSO.B, rings: 60, segs: 32 }), mat.coat);
+
+// Muscle masses: chest, shoulders, gaskin/haunch.
+blob(horse, mat.coat, [0.7, 1.1, 0], [0.24, 0.32, 0.22]);
+blob(horse, mat.coat, [0.5, 1.24, 0.15], [0.24, 0.26, 0.1]);
+blob(horse, mat.coat, [0.5, 1.24, -0.15], [0.24, 0.26, 0.1]);
+blob(horse, mat.coat, [-0.6, 1.22, 0.16], [0.26, 0.28, 0.11]);
+blob(horse, mat.coat, [-0.6, 1.22, -0.16], [0.26, 0.28, 0.11]);
+
+/* ---- Head group: neck + head + ears + mane pivot at the base of the neck ---- */
+const HEAD_PIVOT = V(0.5, 1.36, 0);
+const headGroup = new THREE.Group();
+headGroup.position.copy(HEAD_PIVOT);
+horse.add(headGroup);
+// Children use world (horse-space) coordinates; shift them back by the pivot.
+const head = new THREE.Group();
+head.position.copy(HEAD_PIVOT).negate();
+headGroup.add(head);
+
+const NECK = {
+  points: [[0.5, 1.36, 0], [0.7, 1.58, 0], [0.9, 1.8, 0], [1.05, 1.97, 0], [1.13, 2.03, 0]],
+  A: [[0, 0.2], [0.3, 0.16], [0.7, 0.13], [1, 0.1]],   // lateral
+  B: [[0, 0.34], [0.3, 0.21], [0.7, 0.15], [1, 0.12]], // vertical (crest side)
+};
+add(head, sweep({ points: NECK.points, ref: Z_AXIS, A: NECK.A, B: NECK.B, rings: 50, segs: 26 }), mat.coat);
+
+const HEAD = {
+  points: [[1.13, 2.03, 0], [1.25, 1.95, 0], [1.39, 1.8, 0], [1.5, 1.68, 0], [1.6, 1.6, 0]],
+  A: [[0, 0.07], [0.2, 0.09], [0.5, 0.085], [0.8, 0.062], [1, 0.045]],
+  B: [[0, 0.085], [0.2, 0.105], [0.5, 0.085], [0.8, 0.065], [1, 0.045]],
+};
+add(head, sweep({ points: HEAD.points, ref: Z_AXIS, A: HEAD.A, B: HEAD.B, rings: 44, segs: 24 }), mat.coat);
+
+// Mealy muzzle (lighter, slightly proud of the head surface).
+add(head, sweep({
+  points: [[1.4, 1.79, 0], [1.5, 1.68, 0], [1.6, 1.6, 0]],
+  ref: Z_AXIS,
+  A: [[0, 0.02], [0.3, 0.075], [0.6, 0.066], [1, 0.046]],
+  B: [[0, 0.02], [0.3, 0.085], [0.6, 0.07], [1, 0.046]],
+  rings: 24, segs: 20,
+}), mat.muzzle);
+
+// Jowl / cheek bulk.
+blob(head, mat.coat, [1.3, 1.84, 0], [0.13, 0.11, 0.1]);
+
+// Eyes (set into the upper side of the head) with a small specular highlight.
+for (const s of [-1, 1]) {
+  blob(head, mat.eye, [1.25, 1.97, 0.07 * s], [0.024, 0.024, 0.024]);
+  blob(head, mat.highlight, [1.258, 1.98, 0.09 * s], [0.006, 0.006, 0.006]);
+  blob(head, mat.nostril, [1.585, 1.61, 0.025 * s], [0.018, 0.024, 0.02]);
+}
+
+// Ears: small tapered sweeps that point up and slightly forward.
+for (const s of [-1, 1]) {
+  add(head, sweep({
+    points: [[1.1, 2.1, 0.05 * s], [1.09, 2.19, 0.06 * s], [1.08, 2.25, 0.068 * s]],
+    ref: X_AXIS,
+    A: [[0, 0.03], [0.6, 0.026], [1, 0.004]],
+    B: [[0, 0.035], [0.6, 0.022], [1, 0.003]],
+    rings: 20, segs: 14,
+  }), mat.coat);
+}
+
+// Mane: many thin black strands lying along the crest of the neck.
+function buildMane() {
+  const rnd = mulberry32(7);
+  const neckCurve = new THREE.CatmullRomCurve3(NECK.points.map(p => V(p[0], p[1], p[2])), false, 'centripetal');
+  const strands = [];
+  const NS = 26;
+  for (let s = 0; s < NS; s++) {
+    const side = s / (NS - 1) - 0.5;
+    const jitter = (rnd() - 0.5) * 0.012;
+    const pts = [];
+    const steps = 10;
+    for (let k = 0; k <= steps; k++) {
+      const u = 0.02 + 0.96 * (k / steps);
+      const { c, N, B: Bv } = frameAt(neckCurve, u, Z_AXIS);
+      const h = profile(NECK.B, u) + 0.012 + jitter * 0.5;
+      const lat = side * 0.1 + jitter * 0.3;
+      pts.push([
+        c.x + Bv.x * h + N.x * lat,
+        c.y + Bv.y * h + N.y * lat,
+        c.z + Bv.z * h + N.z * lat,
+      ]);
+    }
+    strands.push(sweep({
+      points: pts, ref: Z_AXIS,
+      A: [[0, 0.011], [1, 0.006]], B: [[0, 0.011], [1, 0.004]],
+      rings: 18, segs: 8,
+    }));
+  }
+  const merged = mergeGeometries(strands, false);
+  add(head, merged, mat.points);
+}
+buildMane();
+
+/* ---- Tail group: pivot at the dock ---- */
+const TAIL_PIVOT = V(-0.99, 1.3, 0);
+const tailGroup = new THREE.Group();
+tailGroup.position.copy(TAIL_PIVOT);
+horse.add(tailGroup);
+const tail = new THREE.Group();
+tail.position.copy(TAIL_PIVOT).negate();
+tailGroup.add(tail);
+
+blob(tail, mat.coat, [-0.97, 1.3, 0], [0.08, 0.075, 0.07]); // dock root (coat colour)
+
+function buildTail() {
+  const rnd = mulberry32(11);
+  const spine = [[-0.99, 1.3, 0], [-1.05, 1.12, 0], [-1.1, 0.9, 0], [-1.13, 0.62, 0], [-1.15, 0.38, 0], [-1.16, 0.22, 0]];
+  const strands = [];
+  const NT = 26;
+  for (let i = 0; i < NT; i++) {
+    const f = i / (NT - 1) - 0.5;                  // -0.5 .. 0.5 across the tail
+    const jitter = (rnd() - 0.5) * 0.012;
+    const pts = spine.map((p, k) => {
+      const s = k / (spine.length - 1);
+      return [
+        p[0] - 0.02 * s + jitter * s,                 // hair falls slightly back
+        p[1],
+        p[2] + f * (0.06 + 0.12 * s) + jitter * s,    // fans out toward the bottom
+      ];
+    });
+    strands.push(sweep({
+      points: pts, ref: Z_AXIS,
+      A: [[0, 0.03], [0.5, 0.036], [1, 0.016]],      // lateral thickness of each hair bundle
+      B: [[0, 0.024], [0.5, 0.024], [1, 0.01]],
+      rings: 24, segs: 10,
+    }));
+  }
+  add(tail, mergeGeometries(strands, false), mat.points);
+}
+buildTail();
+
+/* ---- Legs: pivot (hip/shoulder) -> joint (knee/hock) -> hoof ---- */
+const FRONT_LEG = {
+  flexSign: -1,
+  upper: {
+    pts: [[0, 0.02, 0], [0, -0.2, 0], [0, -0.4, 0], [0, -0.52, 0]],
+    A: [[0, 0.15], [0.4, 0.1], [0.85, 0.07], [1, 0.065]],
+    B: [[0, 0.11], [0.4, 0.09], [0.85, 0.065], [1, 0.06]],
+  },
+  joint: [0, -0.52, 0],
+  lower: {
+    pts: [[0, -0.52, 0], [0, -0.66, 0], [0, -0.8, 0], [0, -0.9, 0]],
+    A: [[0, 0.068], [0.35, 0.05], [0.7, 0.062], [1, 0.05]],
+    B: [[0, 0.06], [0.35, 0.045], [0.7, 0.058], [1, 0.048]],
+  },
+  hoof: {
+    pts: [[0, -0.88, 0], [0, -0.96, 0], [0.012, -1.03, 0], [0.02, -1.05, 0]],
+    A: [[0, 0.052], [0.45, 0.06], [1, 0.068]],
+    B: [[0, 0.05], [0.5, 0.058], [1, 0.062]],
+  },
+};
+
+const HIND_LEG = {
+  flexSign: 1,
+  upper: {
+    pts: [[0, 0.02, 0], [0.03, -0.22, 0], [0, -0.4, 0], [-0.06, -0.55, 0]],
+    A: [[0, 0.17], [0.35, 0.11], [0.8, 0.065], [1, 0.065]],
+    B: [[0, 0.12], [0.35, 0.09], [0.8, 0.055], [1, 0.055]],
+  },
+  joint: [-0.06, -0.55, 0],
+  lower: {
+    pts: [[-0.06, -0.55, 0], [-0.03, -0.66, 0], [0, -0.8, 0], [0, -0.9, 0]],
+    A: [[0, 0.07], [0.3, 0.05], [0.65, 0.062], [1, 0.05]],
+    B: [[0, 0.06], [0.3, 0.045], [0.65, 0.055], [1, 0.045]],
+  },
+  hoof: {
+    pts: [[0, -0.88, 0], [0, -0.96, 0], [0.012, -1.03, 0], [0.02, -1.05, 0]],
+    A: [[0, 0.052], [0.45, 0.06], [1, 0.068]],
+    B: [[0, 0.05], [0.5, 0.058], [1, 0.062]],
+  },
+};
+
+function makeLeg(spec, name, x, z) {
+  const pivot = new THREE.Group();
+  pivot.position.set(x, LEG_TOP, z);
+  horse.add(pivot);
+
+  add(pivot, sweep({ points: spec.upper.pts, ref: X_AXIS, A: spec.upper.A, B: spec.upper.B, rings: 30, segs: 18 }), mat.coat);
+
+  const joint = new THREE.Group();
+  joint.position.set(...spec.joint);
+  pivot.add(joint);
+
+  const rel = pts => pts.map(p => [p[0] - spec.joint[0], p[1] - spec.joint[1], p[2] - spec.joint[2]]);
+  add(joint, sweep({ points: rel(spec.lower.pts), ref: X_AXIS, A: spec.lower.A, B: spec.lower.B, rings: 24, segs: 16 }), mat.points);
+  add(joint, sweep({ points: rel(spec.hoof.pts), ref: X_AXIS, A: spec.hoof.A, B: spec.hoof.B, rings: 16, segs: 16 }), mat.hoof);
+
+  return { name, pivot, joint, flexSign: spec.flexSign, off: 0 };
+}
+
+const legs = [
+  makeLeg(FRONT_LEG, 'LF', 0.62, -0.14),
+  makeLeg(FRONT_LEG, 'RF', 0.62, 0.14),
+  makeLeg(HIND_LEG, 'LH', -0.62, -0.14),
+  makeLeg(HIND_LEG, 'RH', -0.62, 0.14),
+];
+
+/* ------------------------------------------------------------------ *
+ *  Gaits and animation
+ *  Stride frequency is chosen so stance-phase foot speed ≈ body speed:
+ *  freq ≈ speed / (4 * amp * legLength), legLength ≈ 1.0 m.
+ * ------------------------------------------------------------------ */
+const GAITS = {
+  stand: { speed: 0,   freq: 0,   amp: 0,    flex: 0,   offs: { LH: 0, LF: 0,    RH: 0,   RF: 0 } },
+  walk:  { speed: 1.2, freq: 1.0, amp: 0.3,  flex: 0.6, offs: { LH: 0, LF: 0.25, RH: 0.5, RF: 0.75 } },
+  trot:  { speed: 2.6, freq: 1.8, amp: 0.36, flex: 0.7, offs: { LH: 0, RF: 0,    RH: 0.5, LF: 0.5 } },
+};
+
+let gait = 'walk';
+const state = { speed: 0, freq: 0, amp: 0, flex: 0 };
+let cycle = 0;
+let theta = 0;
+const clock = new THREE.Clock();
+
+function step(dt, time) {
+  const g = GAITS[gait];
+  const k = 1 - Math.exp(-dt * 3);
+  for (const key of Object.keys(state)) state[key] += (g[key] - state[key]) * k;
+
+  cycle += state.freq * dt;
+  theta += (state.speed / RADIUS) * dt;
+  horse.position.set(RADIUS * Math.cos(theta), 0, RADIUS * Math.sin(theta));
+  horse.rotation.y = -(theta + Math.PI / 2); // +X faces the direction of travel
+
+  for (const leg of legs) {
+    // Shortest-path blend of the leg's phase offset when the gait changes.
+    let d = g.offs[leg.name] - leg.off;
+    d -= Math.round(d);
+    leg.off += d * k;
+
+    const ang = 2 * Math.PI * (cycle + leg.off);
+    leg.pivot.rotation.z = state.amp * Math.sin(ang);                                  // swing fore/aft
+    leg.joint.rotation.z = leg.flexSign * state.flex * Math.max(0, Math.cos(ang));    // lift the foot
+  }
+
+  // Head nods with the stride; ears and tail have an idle sway.
+  headGroup.rotation.z = 0.035 * Math.sin(2 * Math.PI * cycle) * (state.amp / 0.3) + 0.02 * Math.sin(time * 0.9);
+  tailGroup.rotation.x = 0.08 * Math.sin(time * 1.3);
+  tailGroup.rotation.z = -0.06 + 0.03 * Math.sin(time * 0.7);
+
+  // Keep the orbit target and camera following the horse.
+  const want = V(horse.position.x, 1.0, horse.position.z);
+  const delta = want.sub(controls.target).multiplyScalar(1 - Math.exp(-dt * 2));
+  controls.target.add(delta);
+  camera.position.add(delta);
+}
+
+function animate() {
+  const dt = Math.min(clock.getDelta(), 0.05);
+  step(dt, clock.elapsedTime);
+  controls.update();
+  renderer.render(scene, camera);
+  requestAnimationFrame(animate);
+}
+
+/* ------------------------------------------------------------------ *
+ *  UI + resize
+ * ------------------------------------------------------------------ */
+const buttons = document.querySelectorAll('#ui button');
+buttons.forEach(btn => btn.addEventListener('click', () => {
+  gait = btn.dataset.gait;
+  buttons.forEach(b => b.classList.toggle('active', b === btn));
+}));
+
+window.addEventListener('resize', () => {
+  camera.aspect = window.innerWidth / window.innerHeight;
+  camera.updateProjectionMatrix();
+  renderer.setSize(window.innerWidth, window.innerHeight);
+});
+
+animate();
+</script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+diff --git a/django/db/migrations/serializer.py b/django/db/migrations/serializer.py
+index d88cda6e20..349471272f 100755
+--- a/django/db/migrations/serializer.py
++++ b/django/db/migrations/serializer.py
+@@ -168,7 +168,11 @@ class FunctionTypeSerializer(BaseSerializer):
+         ):
+             klass = self.value.__self__
+             module = klass.__module__
+-            return "%s.%s.%s" % (module, klass.__name__, self.value.__name__), {
++            return "%s.%s.%s" % (
++                module,
++                klass.__qualname__,
++                self.value.__name__,
++            ), {
+                 "import %s" % module
+             }
+         # Further error checking
+diff --git a/docs/releases/5.0.txt b/docs/releases/5.0.txt
+index e4c1eac1d9..1f19f9b200 100755
+--- a/docs/releases/5.0.txt
++++ b/docs/releases/5.0.txt
+@@ -333,6 +333,9 @@ Management Commands
+ Migrations
+ ~~~~~~~~~~
+ 
++* Fixed serialization of classmethods of nested classes used as field defaults
++  in migrations.
++
+ * ...
+ 
+ Models

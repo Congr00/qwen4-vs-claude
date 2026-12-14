@@ -1,0 +1,19 @@
+diff --git a/django/core/validators.py b/django/core/validators.py
+index a385819510..9ded68c2d7 100644
+--- a/django/core/validators.py
++++ b/django/core/validators.py
+@@ -98,9 +98,14 @@ class URLValidator(RegexValidator):
+         if schemes is not None:
+             self.schemes = schemes
+ 
++    unsafe_chars = frozenset('\t\r\n')
++
+     def __call__(self, value):
+         if not isinstance(value, str):
+             raise ValidationError(self.message, code=self.code, params={'value': value})
++        # Reject unsafe characters that urlsplit() may silently strip.
++        if self.unsafe_chars.intersection(value):
++            raise ValidationError(self.message, code=self.code, params={'value': value})
+         # Check if the scheme is valid.
+         scheme = value.split('://')[0].lower()
+         if scheme not in self.schemes:

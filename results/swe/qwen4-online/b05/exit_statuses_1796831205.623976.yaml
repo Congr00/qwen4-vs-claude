@@ -1,0 +1,12 @@
+instances_by_exit_status:
+    Submitted:
+    - django__django-15814
+    - django__django-15851
+    - django__django-15563
+    - django__django-16136
+    - django__django-16255
+    - django__django-16333
+    - django__django-15957
+    - django__django-16527
+    - django__django-16642
+    - django__django-16502

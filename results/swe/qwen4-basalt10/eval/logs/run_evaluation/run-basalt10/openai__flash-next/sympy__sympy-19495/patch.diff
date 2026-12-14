@@ -1,0 +1,19 @@
+diff --git a/sympy/sets/conditionset.py b/sympy/sets/conditionset.py
+index 118eda6f77..b0c0c38afb 100644
+--- a/sympy/sets/conditionset.py
++++ b/sympy/sets/conditionset.py
+@@ -243,7 +243,13 @@ def _eval_subs(self, old, new):
+         cond = self.condition.subs(old, new)
+         base = self.base_set.subs(old, new)
+         if cond is S.true:
+-            return ConditionSet(new, Contains(new, base), base)
++            if isinstance(new, Symbol):
++                return ConditionSet(new, Contains(new, base), base)
++            # the dummy symbol can only be replaced by a
++            # symbol; otherwise keep the original dummy
++            # symbol and let the true condition simplify
++            # the set to its base set
++            return self.func(self.sym, cond, base)
+         return self.func(self.sym, cond, base)
+ 
+     def dummy_eq(self, other, symbol=None):

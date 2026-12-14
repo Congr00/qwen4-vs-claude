@@ -1,0 +1,56 @@
+diff --git a/django/db/models/sql/subqueries.py b/django/db/models/sql/subqueries.py
+index 04063f73bc..a0dc47c4ba 100644
+--- a/django/db/models/sql/subqueries.py
++++ b/django/db/models/sql/subqueries.py
+@@ -130,14 +130,50 @@ class UpdateQuery(Query):
+         if not self.related_updates:
+             return []
+         result = []
++        meta = self.get_meta()
+         for model, values in self.related_updates.items():
+             query = UpdateQuery(model)
+             query.values = values
+             if self.related_ids is not None:
+-                query.add_filter("pk__in", self.related_ids)
++                query.add_filter(
++                    self._get_related_update_filter(model, meta), self.related_ids
++                )
+             result.append(query)
+         return result
+ 
++    def _get_related_update_filter(self, model, meta):
++        """
++        Return the name of the filter used to select the rows of an ancestor
++        model to update.
++
++        The primary keys collected for the descendant model (related_ids) are
++        only valid for the ancestor model when they're the same primary key,
++        e.g. when the descendant's primary key is a parent link to the
++        ancestor. Otherwise (e.g. with multiple inheritance), the ancestor
++        rows are reached through the parent link field instead.
++        """
++        pk = meta.pk
++        if (
++            pk.remote_field is not None
++            and pk.remote_field.parent_link
++            and pk.remote_field.model is model
++        ):
++            return "pk__in"
++        parent_link = next(
++            (
++                field
++                for field in meta.get_fields()
++                if field.one_to_one
++                and field.remote_field is not None
++                and getattr(field.remote_field, "parent_link", False)
++                and field.remote_field.model is model
++            ),
++            None,
++        )
++        if parent_link is None:
++            return "pk__in"
++        return "%s__pk__in" % parent_link.related_query_name()
++
+ 
+ class InsertQuery(Query):
+     compiler = "SQLInsertCompiler"

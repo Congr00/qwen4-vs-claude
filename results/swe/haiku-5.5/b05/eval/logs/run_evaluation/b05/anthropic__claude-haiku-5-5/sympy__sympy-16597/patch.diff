@@ -1,0 +1,12 @@
+diff --git a/sympy/core/assumptions.py b/sympy/core/assumptions.py
+index ce4dd30f2..a40203333 100644
+--- a/sympy/core/assumptions.py
++++ b/sympy/core/assumptions.py
+@@ -185,6 +185,7 @@
+     'nonpositive    ==  real & !positive',
+     'nonnegative    ==  real & !negative',
+ 
++    'even           ->  finite',
+     'zero           ->  even & finite',
+ 
+     'prime          ->  integer & positive',

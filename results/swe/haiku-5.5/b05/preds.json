@@ -1,0 +1,102 @@
+{
+  "sphinx-doc__sphinx-8475": {
+    "model_name_or_path": "anthropic/claude-haiku-5-5",
+    "instance_id": "sphinx-doc__sphinx-8475",
+    "model_patch": "diff --git a/sphinx/builders/linkcheck.py b/sphinx/builders/linkcheck.py\nindex 1dc0337c3..f3e1786a7 100644\n--- a/sphinx/builders/linkcheck.py\n+++ b/sphinx/builders/linkcheck.py\n@@ -20,7 +20,7 @@ from urllib.parse import unquote, urlparse\n \n from docutils import nodes\n from docutils.nodes import Node\n-from requests.exceptions import HTTPError\n+from requests.exceptions import HTTPError, TooManyRedirects\n \n from sphinx.application import Sphinx\n from sphinx.builders import Builder\n@@ -172,9 +172,9 @@ class CheckExternalLinksBuilder(Builder):\n                                                  config=self.app.config, auth=auth_info,\n                                                  **kwargs)\n                         response.raise_for_status()\n-                    except HTTPError:\n+                    except (HTTPError, TooManyRedirects):\n                         # retry with GET request if that fails, some servers\n-                        # don't like HEAD requests.\n+                        # don't like HEAD requests and may loop on redirects.\n                         response = requests.get(req_url, stream=True, config=self.app.config,\n                                                 auth=auth_info, **kwargs)\n                         response.raise_for_status()\n"
+  },
+  "sphinx-doc__sphinx-9658": {
+    "model_name_or_path": "anthropic/claude-haiku-5-5",
+    "instance_id": "sphinx-doc__sphinx-9658",
+    "model_patch": "diff --git a/sphinx/ext/autodoc/__init__.py b/sphinx/ext/autodoc/__init__.py\nindex a255c0691..8f0394f2b 100644\n--- a/sphinx/ext/autodoc/__init__.py\n+++ b/sphinx/ext/autodoc/__init__.py\n@@ -1654,7 +1654,7 @@ class ClassDocumenter(DocstringSignatureMixin, ModuleLevelDocumenter):  # type:\n             if hasattr(self.object, '__orig_bases__') and len(self.object.__orig_bases__):\n                 # A subclass of generic types\n                 # refs: PEP-560 <https://www.python.org/dev/peps/pep-0560/>\n-                bases = list(self.object.__orig_bases__)\n+                bases = [b.__class__ if ismock(b) else b for b in self.object.__orig_bases__]\n             elif hasattr(self.object, '__bases__') and len(self.object.__bases__):\n                 # A normal class\n                 bases = list(self.object.__bases__)\n"
+  },
+  "sympy__sympy-11618": {
+    "model_name_or_path": "anthropic/claude-haiku-5-5",
+    "instance_id": "sympy__sympy-11618",
+    "model_patch": "diff --git a/sympy/geometry/point.py b/sympy/geometry/point.py\nindex 593048464..e5abb3e6a 100644\n--- a/sympy/geometry/point.py\n+++ b/sympy/geometry/point.py\n@@ -234,6 +234,15 @@ def ambient_dimension(self):\n         will be n\"\"\"\n         return len(self)\n \n+    def _pad_coordinates(self, p):\n+        \"\"\"Return the coordinates of self and p, padded with zeros so that\n+        both have the same number of coordinates.\"\"\"\n+        a, b = self.args, p.args\n+        n = max(len(a), len(b))\n+        a = tuple(a) + (S.Zero,)*(n - len(a))\n+        b = tuple(b) + (S.Zero,)*(n - len(b))\n+        return a, b\n+\n     def distance(self, p):\n         \"\"\"The Euclidean distance from self to point p.\n \n@@ -266,8 +275,9 @@ def distance(self, p):\n         sqrt(x**2 + y**2)\n \n         \"\"\"\n-        return sqrt(sum([(a - b)**2 for a, b in zip(\n-            self.args, p.args if isinstance(p, Point) else p)]))\n+        p = Point(p) if not isinstance(p, Point) else p\n+        s, p = self._pad_coordinates(p)\n+        return sqrt(sum([(a - b)**2 for a, b in zip(s, p)]))\n \n     def taxicab_distance(self, p):\n         \"\"\"The Taxicab Distance from self to point p.\n@@ -300,7 +310,8 @@ def taxicab_distance(self, p):\n \n         \"\"\"\n         p = Point(p)\n-        return sum(abs(a - b) for a, b in zip(self.args, p.args))\n+        s, p = self._pad_coordinates(p)\n+        return sum(abs(a - b) for a, b in zip(s, p))\n \n     def midpoint(self, p):\n         \"\"\"The midpoint between self and point p.\n"
+  },
+  "sphinx-doc__sphinx-8120": {
+    "model_name_or_path": "anthropic/claude-haiku-5-5",
+    "instance_id": "sphinx-doc__sphinx-8120",
+    "model_patch": "diff --git a/sphinx/application.py b/sphinx/application.py\nindex 385b74d8a..95d1848ae 100644\n--- a/sphinx/application.py\n+++ b/sphinx/application.py\n@@ -293,7 +293,7 @@ class Sphinx:\n                 if catalog.domain == 'sphinx' and catalog.is_outdated():\n                     catalog.write_mo(self.config.language)\n \n-            locale_dirs = [None, path.join(package_dir, 'locale')] + list(repo.locale_dirs)\n+            locale_dirs = list(repo.locale_dirs) + [None, path.join(package_dir, 'locale')]\n             self.translator, has_translation = locale.init(locale_dirs, self.config.language)\n             if has_translation or self.config.language == 'en':\n                 # \"en\" never needs to be translated\n"
+  },
+  "sympy__sympy-13852": {
+    "model_name_or_path": "anthropic/claude-haiku-5-5",
+    "instance_id": "sympy__sympy-13852",
+    "model_patch": "diff --git a/sympy/functions/special/zeta_functions.py b/sympy/functions/special/zeta_functions.py\nindex b8e2b6619..797c4cd79 100644\n--- a/sympy/functions/special/zeta_functions.py\n+++ b/sympy/functions/special/zeta_functions.py\n@@ -253,7 +253,7 @@ class polylog(Function):\n     >>> from sympy import expand_func\n     >>> from sympy.abc import z\n     >>> expand_func(polylog(1, z))\n-    -log(z*exp_polar(-I*pi) + 1)\n+    -log(-z + 1)\n     >>> expand_func(polylog(0, z))\n     z/(-z + 1)\n \n@@ -288,10 +288,12 @@ def _eval_rewrite_as_lerchphi(self, s, z):\n         return z*lerchphi(z, s, 1)\n \n     def _eval_expand_func(self, **hints):\n-        from sympy import log, expand_mul, Dummy, exp_polar, I\n+        from sympy import log, expand_mul, Dummy, pi\n         s, z = self.args\n         if s == 1:\n-            return -log(1 + exp_polar(-I*pi)*z)\n+            return -log(1 - z)\n+        if s == 2 and z == S.Half:\n+            return pi**2/12 - log(2)**2/2\n         if s.is_Integer and s <= 0:\n             u = Dummy('u')\n             start = u/(1 - u)\n"
+  },
+  "sympy__sympy-13647": {
+    "model_name_or_path": "anthropic/claude-haiku-5-5",
+    "instance_id": "sympy__sympy-13647",
+    "model_patch": "diff --git a/sympy/matrices/common.py b/sympy/matrices/common.py\nindex 056d9bc49..4aa75e4d7 100755\n--- a/sympy/matrices/common.py\n+++ b/sympy/matrices/common.py\n@@ -86,7 +86,7 @@ def entry(i, j):\n                 return self[i, j]\n             elif pos <= j < pos + other.cols:\n                 return other[i, j - pos]\n-            return self[i, j - pos - other.cols]\n+            return self[i, j - other.cols]\n \n         return self._new(self.rows, self.cols + other.cols,\n                          lambda i, j: entry(i, j))\n"
+  },
+  "sympy__sympy-13757": {
+    "model_name_or_path": "anthropic/claude-haiku-5-5",
+    "instance_id": "sympy__sympy-13757",
+    "model_patch": "diff --git a/sympy/polys/polytools.py b/sympy/polys/polytools.py\nindex d5ac051f6..db6b221ff 100644\n--- a/sympy/polys/polytools.py\n+++ b/sympy/polys/polytools.py\n@@ -105,6 +105,8 @@ class Poly(Expr):\n     __slots__ = ['rep', 'gens']\n \n     is_commutative = True\n+\n+    _op_priority = 11.0\n     is_Poly = True\n \n     def __new__(cls, rep, *gens, **args):\n"
+  },
+  "sympy__sympy-15345": {
+    "model_name_or_path": "anthropic/claude-haiku-5-5",
+    "instance_id": "sympy__sympy-15345",
+    "model_patch": "diff --git a/sympy/printing/mathematica.py b/sympy/printing/mathematica.py\nindex ea7e3a2d9..5f248c3aa 100755\n--- a/sympy/printing/mathematica.py\n+++ b/sympy/printing/mathematica.py\n@@ -101,6 +101,12 @@ def _print_Function(self, expr):\n                     return \"%s[%s]\" % (mfunc, self.stringify(expr.args, \", \"))\n         return expr.func.__name__ + \"[%s]\" % self.stringify(expr.args, \", \")\n \n+    def _print_Max(self, expr):\n+        return \"Max[%s]\" % self.stringify(expr.args, \", \")\n+\n+    def _print_Min(self, expr):\n+        return \"Min[%s]\" % self.stringify(expr.args, \", \")\n+\n     def _print_Integral(self, expr):\n         if len(expr.variables) == 1 and not expr.limits[0][1:]:\n             args = [expr.args[0], expr.variables[0]]\n"
+  },
+  "sympy__sympy-16766": {
+    "model_name_or_path": "anthropic/claude-haiku-5-5",
+    "instance_id": "sympy__sympy-16766",
+    "model_patch": "diff --git a/sympy/printing/pycode.py b/sympy/printing/pycode.py\nindex a3f031073..658979763 100644\n--- a/sympy/printing/pycode.py\n+++ b/sympy/printing/pycode.py\n@@ -357,6 +357,11 @@ def _print_Not(self, expr):\n         PREC = precedence(expr)\n         return self._operators['not'] + self.parenthesize(expr.args[0], PREC)\n \n+    def _print_Indexed(self, expr):\n+        base = self._print(expr.base.label)\n+        indices = \", \".join(self._print(ind) for ind in expr.indices)\n+        return \"{}[{}]\".format(base, indices)\n+\n \n for k in PythonCodePrinter._kf:\n     setattr(PythonCodePrinter, '_print_%s' % k, _print_known_func)\n"
+  },
+  "sympy__sympy-18199": {
+    "model_name_or_path": "anthropic/claude-haiku-5-5",
+    "instance_id": "sympy__sympy-18199",
+    "model_patch": "diff --git a/sympy/ntheory/residue_ntheory.py b/sympy/ntheory/residue_ntheory.py\nindex 9a3052d4c3..645283afb6 100755\n--- a/sympy/ntheory/residue_ntheory.py\n+++ b/sympy/ntheory/residue_ntheory.py\n@@ -776,6 +776,10 @@ def nthroot_mod(a, n, p, all_roots=False):\n     if not isprime(p):\n         raise NotImplementedError(\"Not implemented for composite p\")\n \n+    if a % p == 0:\n+        # x**n = 0 (mod p) has the single root x = 0 for prime p\n+        return [0] if all_roots else 0\n+\n     if (p - 1) % n == 0:\n         return _nthroot_mod1(a, n, p, all_roots)\n     # The roots of ``x**n - a = 0 (mod p)`` are roots of\n"
+  },
+  "sympy__sympy-16597": {
+    "model_name_or_path": "anthropic/claude-haiku-5-5",
+    "instance_id": "sympy__sympy-16597",
+    "model_patch": "diff --git a/sympy/core/assumptions.py b/sympy/core/assumptions.py\nindex ce4dd30f2..a40203333 100644\n--- a/sympy/core/assumptions.py\n+++ b/sympy/core/assumptions.py\n@@ -185,6 +185,7 @@\n     'nonpositive    ==  real & !positive',\n     'nonnegative    ==  real & !negative',\n \n+    'even           ->  finite',\n     'zero           ->  even & finite',\n \n     'prime          ->  integer & positive',\n"
+  },
+  "sympy__sympy-18211": {
+    "model_name_or_path": "anthropic/claude-haiku-5-5",
+    "instance_id": "sympy__sympy-18211",
+    "model_patch": "diff --git a/sympy/core/relational.py b/sympy/core/relational.py\nindex f581bfa3c4..7e5f6ed73e 100644\n--- a/sympy/core/relational.py\n+++ b/sympy/core/relational.py\n@@ -389,10 +389,19 @@ def __nonzero__(self):\n     def _eval_as_set(self):\n         # self is univariate and periodicity(self, x) in (0, None)\n         from sympy.solvers.inequalities import solve_univariate_inequality\n+        from sympy.sets.conditionset import ConditionSet\n         syms = self.free_symbols\n         assert len(syms) == 1\n         x = syms.pop()\n-        return solve_univariate_inequality(self, x, relational=False)\n+        try:\n+            xset = solve_univariate_inequality(\n+                self, x, relational=False)\n+        except NotImplementedError:\n+            # solve_univariate_inequality raises NotImplementedError\n+            # for relationals it cannot solve; return an unevaluated\n+            # ConditionSet instead\n+            xset = ConditionSet(x, self, S.Reals)\n+        return xset\n \n     @property\n     def binary_symbols(self):\n"
+  },
+  "sympy__sympy-13877": {
+    "model_name_or_path": "anthropic/claude-haiku-5-5",
+    "instance_id": "sympy__sympy-13877",
+    "model_patch": "diff --git a/sympy/matrices/matrices.py b/sympy/matrices/matrices.py\nindex 97cde62e2..215e68f7f 100644\n--- a/sympy/matrices/matrices.py\n+++ b/sympy/matrices/matrices.py\n@@ -208,7 +208,7 @@ def bareiss(mat, cumm=1):\n             def entry(i, j):\n                 ret = (pivot_val*tmp_mat[i, j + 1] - mat[pivot_pos, j + 1]*tmp_mat[i, 0]) / cumm\n                 if not ret.is_Atom:\n-                    cancel(ret)\n+                    ret = cancel(ret)\n                 return ret\n \n             return sign*bareiss(self._new(mat.rows - 1, mat.cols - 1, entry), pivot_val)\n"
+  },
+  "sympy__sympy-19637": {
+    "model_name_or_path": "anthropic/claude-haiku-5-5",
+    "instance_id": "sympy__sympy-19637",
+    "model_patch": "diff --git a/sympy/core/sympify.py b/sympy/core/sympify.py\nindex a3f1ce2851..73434cb727 100644\n--- a/sympy/core/sympify.py\n+++ b/sympy/core/sympify.py\n@@ -507,13 +507,14 @@ def kernS(s):\n                     break\n             s = s[:j] + \")\" + s[j:]\n             i = j + 2  # the first char after 2nd )\n+        hit = False\n         if ' ' in s:\n             # get a unique kern\n             kern = '_'\n             while kern in s:\n                 kern += choice(string.ascii_letters + string.digits)\n             s = s.replace(' ', kern)\n-        hit = kern in s\n+            hit = kern in s\n \n     for i in range(2):\n         try:\n"
+  },
+  "sympy__sympy-20801": {
+    "model_name_or_path": "anthropic/claude-haiku-5-5",
+    "instance_id": "sympy__sympy-20801",
+    "model_patch": "diff --git a/sympy/core/numbers.py b/sympy/core/numbers.py\nindex 79f6a7d165..a2557d5251 100644\n--- a/sympy/core/numbers.py\n+++ b/sympy/core/numbers.py\n@@ -1386,10 +1386,10 @@ def __eq__(self, other):\n             other = _sympify(other)\n         except SympifyError:\n             return NotImplemented\n-        if not self:\n-            return not other\n         if isinstance(other, Boolean):\n             return False\n+        if not self:\n+            return not other\n         if other.is_NumberSymbol:\n             if other.is_irrational:\n                 return False\n"
+  },
+  "sympy__sympy-19495": {
+    "model_name_or_path": "anthropic/claude-haiku-5-5",
+    "instance_id": "sympy__sympy-19495",
+    "model_patch": "diff --git a/sympy/sets/conditionset.py b/sympy/sets/conditionset.py\nindex 118eda6f77..24b213c0f8 100644\n--- a/sympy/sets/conditionset.py\n+++ b/sympy/sets/conditionset.py\n@@ -242,8 +242,6 @@ def _eval_subs(self, old, new):\n             return self.func(sym, cond, base)\n         cond = self.condition.subs(old, new)\n         base = self.base_set.subs(old, new)\n-        if cond is S.true:\n-            return ConditionSet(new, Contains(new, base), base)\n         return self.func(self.sym, cond, base)\n \n     def dummy_eq(self, other, symbol=None):\n"
+  },
+  "sympy__sympy-19040": {
+    "model_name_or_path": "anthropic/claude-haiku-5-5",
+    "instance_id": "sympy__sympy-19040",
+    "model_patch": "diff --git a/sympy/polys/factortools.py b/sympy/polys/factortools.py\nindex c6a5f9f063..ecb75d4335 100644\n--- a/sympy/polys/factortools.py\n+++ b/sympy/polys/factortools.py\n@@ -52,13 +52,14 @@\n     dup_monic, dmp_ground_monic,\n     dup_primitive, dmp_ground_primitive,\n     dmp_eval_tail,\n-    dmp_eval_in, dmp_diff_eval_in,\n+    dmp_eval_in, dmp_diff_eval_in, dmp_diff_in,\n     dmp_compose,\n     dup_shift, dup_mirror)\n \n from sympy.polys.euclidtools import (\n     dmp_primitive,\n-    dup_inner_gcd, dmp_inner_gcd)\n+    dup_inner_gcd, dmp_inner_gcd,\n+    dmp_gcd)\n \n from sympy.polys.sqfreetools import (\n     dup_sqf_p,\n@@ -1135,6 +1136,27 @@ def dup_ext_factor(f, K):\n     return lc, factors\n \n \n+def dmp_radical(f, u, K):\n+    \"\"\"\n+    Return the radical of ``f`` in ``K[X]``, i.e. ``f`` divided by the\n+    gcd of ``f`` and all its partial derivatives.\n+\n+    Unlike ``dmp_sqf_part``, which only differentiates with respect to the\n+    main variable, this removes repeated factors in every variable.\n+    \"\"\"\n+    G = f\n+\n+    for j in range(u + 1):\n+        G = dmp_gcd(G, dmp_diff_in(f, 1, j, u, K), u, K)\n+\n+    f = dmp_quo(f, G, u, K)\n+\n+    if K.is_Field:\n+        return dmp_ground_monic(f, u, K)\n+    else:\n+        return dmp_ground_primitive(f, u, K)[1]\n+\n+\n def dmp_ext_factor(f, u, K):\n     \"\"\"Factor multivariate polynomials over algebraic number fields. \"\"\"\n     if not u:\n@@ -1146,7 +1168,7 @@ def dmp_ext_factor(f, u, K):\n     if all(d <= 0 for d in dmp_degree_list(f, u)):\n         return lc, []\n \n-    f, F = dmp_sqf_part(f, u, K), f\n+    f, F = dmp_radical(f, u, K), f\n     s, g, r = dmp_sqf_norm(f, u, K)\n \n     factors = dmp_factor_list_include(r, u, K.dom)\n"
+  },
+  "sympy__sympy-23534": {
+    "model_name_or_path": "anthropic/claude-haiku-5-5",
+    "instance_id": "sympy__sympy-23534",
+    "model_patch": "diff --git a/sympy/core/symbol.py b/sympy/core/symbol.py\nindex f4a555c13f..2aca8bab27 100644\n--- a/sympy/core/symbol.py\n+++ b/sympy/core/symbol.py\n@@ -791,7 +791,7 @@ def literal(s):\n         return tuple(result)\n     else:\n         for name in names:\n-            result.append(symbols(name, **args))\n+            result.append(symbols(name, cls=cls, **args))\n \n         return type(names)(result)\n \n"
+  },
+  "sympy__sympy-22714": {
+    "model_name_or_path": "anthropic/claude-haiku-5-5",
+    "instance_id": "sympy__sympy-22714",
+    "model_patch": "diff --git a/sympy/geometry/point.py b/sympy/geometry/point.py\nindex 73c20334d0..11bad7ff9c 100755\n--- a/sympy/geometry/point.py\n+++ b/sympy/geometry/point.py\n@@ -152,7 +152,7 @@ def __new__(cls, *args, **kwargs):\n                         'warn' or 'ignore'.'''))\n         if any(coords[dim:]):\n             raise ValueError('Nonzero coordinates cannot be removed.')\n-        if any(a.is_number and im(a) for a in coords):\n+        if any(a.is_number and im(a).is_zero is False for a in coords):\n             raise ValueError('Imaginary coordinates are not permitted.')\n         if not all(isinstance(a, Expr) for a in coords):\n             raise TypeError('Coordinates must be valid SymPy expressions.')\n"
+  },
+  "sympy__sympy-24661": {
+    "model_name_or_path": "anthropic/claude-haiku-5-5",
+    "instance_id": "sympy__sympy-24661",
+    "model_patch": "diff --git a/sympy/parsing/sympy_parser.py b/sympy/parsing/sympy_parser.py\nindex 52711d1324..3d9a58360c 100644\n--- a/sympy/parsing/sympy_parser.py\n+++ b/sympy/parsing/sympy_parser.py\n@@ -1192,6 +1192,31 @@ def visit_Call(self, node):\n             new_node.keywords.append(ast.keyword(arg='evaluate', value=ast.NameConstant(value=False, ctx=ast.Load())))\n         return new_node\n \n+    relational_operators = {\n+        ast.Eq: 'Eq',\n+        ast.NotEq: 'Ne',\n+        ast.Lt: 'Lt',\n+        ast.LtE: 'Le',\n+        ast.Gt: 'Gt',\n+        ast.GtE: 'Ge',\n+    }\n+\n+    def visit_Compare(self, node):\n+        # Only single comparisons (e.g. ``a < b``) are rewritten; chained\n+        # comparisons are left as they are.\n+        if len(node.ops) == 1 and node.ops[0].__class__ in self.relational_operators:\n+            sympy_class = self.relational_operators[node.ops[0].__class__]\n+            left = self.visit(node.left)\n+            right = self.visit(node.comparators[0])\n+            return ast.Call(\n+                func=ast.Name(id=sympy_class, ctx=ast.Load()),\n+                args=[left, right],\n+                keywords=[ast.keyword(arg='evaluate', value=ast.NameConstant(value=False, ctx=ast.Load()))],\n+                starargs=None,\n+                kwargs=None\n+            )\n+        return self.generic_visit(node)\n+\n \n _transformation = {  # items can be added but never re-ordered\n 0: lambda_notation,\n"
+  }
+}

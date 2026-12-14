@@ -1,0 +1,1 @@
+{"task": "A5", "checks": {"customers_identical": true, "customers_under_2s": true, "_customers_s": 0.05, "hidden_small_identical": true, "_small_s": 0.03, "hidden_60k_identical": true, "hidden_60k_under_5s": true, "_big_s": 0.35}, "score": 1.0}

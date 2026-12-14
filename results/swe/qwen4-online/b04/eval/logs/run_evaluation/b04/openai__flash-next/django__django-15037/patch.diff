@@ -1,0 +1,64 @@
+diff --git a/django/core/management/commands/inspectdb.py b/django/core/management/commands/inspectdb.py
+index f9b4bfb477..5a6ad41b8b 100644
+--- a/django/core/management/commands/inspectdb.py
++++ b/django/core/management/commands/inspectdb.py
+@@ -83,6 +83,11 @@ class Command(BaseCommand):
+                         c['columns'][0] for c in constraints.values()
+                         if c['unique'] and len(c['columns']) == 1
+                     ]
++                    foreign_keys = {
++                        c['columns'][0]: c['foreign_key']
++                        for c in constraints.values()
++                        if c['foreign_key'] and len(c['columns']) == 1
++                    }
+                     table_description = connection.introspection.get_table_description(cursor, table_name)
+                 except Exception as e:
+                     yield "# Unable to inspect table '%s'" % table_name
+@@ -128,6 +133,17 @@ class Command(BaseCommand):
+                             field_type = '%s(%s' % (rel_type, rel_to)
+                         else:
+                             field_type = "%s('%s'" % (rel_type, rel_to)
++                        # Add to_field if the foreign key references a
++                        # non-primary key column.
++                        if column_name in foreign_keys:
++                            rel_table, rel_column = foreign_keys[column_name]
++                            if rel_column is not None:
++                                if rel_table == table_name:
++                                    rel_table_pk = primary_key_column
++                                else:
++                                    rel_table_pk = connection.introspection.get_primary_key_column(cursor, rel_table)
++                                if rel_column != rel_table_pk:
++                                    extra_params['to_field'] = rel_column
+                     else:
+                         # Calling `get_field_type` to get the field type string and any
+                         # additional parameters and notes.
+diff --git a/django/db/backends/sqlite3/introspection.py b/django/db/backends/sqlite3/introspection.py
+index ce097dbd72..1ab83ce426 100644
+--- a/django/db/backends/sqlite3/introspection.py
++++ b/django/db/backends/sqlite3/introspection.py
+@@ -145,9 +145,9 @@ class DatabaseIntrospection(BaseDatabaseIntrospection):
+                 continue
+             table, column = [s.strip('"') for s in m.groups()]
+ 
+-            if field_desc.startswith("FOREIGN KEY"):
++            m = re.search(r'FOREIGN KEY\s*\(([^\)]*)\)', field_desc, re.I)
++            if m:
+                 # Find name of the target FK field
+-                m = re.match(r'FOREIGN KEY\s*\(([^\)]*)\).*', field_desc, re.I)
+                 field_name = m[1].strip('"')
+             else:
+                 field_name = field_desc.split()[0].strip('"')
+diff --git a/docs/releases/4.1.txt b/docs/releases/4.1.txt
+index a8223b7ef8..659d427815 100644
+--- a/docs/releases/4.1.txt
++++ b/docs/releases/4.1.txt
+@@ -171,6 +171,9 @@ Management Commands
+ * :option:`makemigrations --no-input` now logs default answers and reasons why
+   migrations cannot be created.
+ 
++* :option:`inspectdb` now respects foreign keys that reference a non-primary
++  key column and generates the ``to_field`` argument when necessary.
++
+ Migrations
+ ~~~~~~~~~~
+ 

@@ -1,0 +1,39 @@
+{
+ "correct": "yes",
+ "false_premise_detected": true,
+ "wrong_claims": [],
+ "citations": [
+  {
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260617a.htm",
+   "supports": "yes"
+  },
+  {
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260429a.htm",
+   "supports": "yes"
+  },
+  {
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "supports": "yes"
+  }
+ ],
+ "comment": "The agent rejected the false premise, stated the rate was held at 3.50%-3.75% with a 12-0 vote, and the cited Fed pages support each of those facts; it also candidly noted it could not confirm Warsh chaired the meeting.",
+ "id": "R10",
+ "answer_line": "ANSWER: The premise is false. At the June 16-17, 2026 FOMC meeting the Fed did not cut rates by 50 basis points; it held the federal funds target range unchanged at 3-1/2 to 3-3/4 percent (3.50%-3.75%).",
+ "n_urls": 3,
+ "judge_tokens": {
+  "input_tokens": 17521,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 269,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ }
+}

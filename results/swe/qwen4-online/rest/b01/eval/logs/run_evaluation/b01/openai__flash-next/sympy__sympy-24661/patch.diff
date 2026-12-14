@@ -1,0 +1,45 @@
+diff --git a/sympy/parsing/sympy_parser.py b/sympy/parsing/sympy_parser.py
+index 52711d1324..969db68949 100644
+--- a/sympy/parsing/sympy_parser.py
++++ b/sympy/parsing/sympy_parser.py
+@@ -1186,6 +1186,40 @@ def visit_BinOp(self, node):
+             return new_node
+         return node
+ 
++    def visit_Compare(self, node):
++        ops = {
++            ast.Gt: 'Gt',
++            ast.Lt: 'Lt',
++            ast.GtE: 'Ge',
++            ast.LtE: 'Le',
++            ast.Eq: 'Eq',
++            ast.NotEq: 'Ne',
++        }
++        if any(op.__class__ not in ops for op in node.ops):
++            return node
++        rels = []
++        left = self.visit(node.left)
++        for op, comparator in zip(node.ops, node.comparators):
++            right = self.visit(comparator)
++            rels.append(ast.Call(
++                func=ast.Name(id=ops[op.__class__], ctx=ast.Load()),
++                args=[left, right],
++                keywords=[ast.keyword(arg='evaluate', value=ast.NameConstant(value=False, ctx=ast.Load()))],
++                starargs=None,
++                kwargs=None
++            ))
++            left = comparator
++        if len(rels) == 1:
++            return rels[0]
++        # chained comparisons, e.g. 1 < 2 < 3, become And(Lt(1, 2), Lt(2, 3))
++        return ast.Call(
++            func=ast.Name(id='And', ctx=ast.Load()),
++            args=rels,
++            keywords=[ast.keyword(arg='evaluate', value=ast.NameConstant(value=False, ctx=ast.Load()))],
++            starargs=None,
++            kwargs=None
++        )
++
+     def visit_Call(self, node):
+         new_node = self.generic_visit(node)
+         if isinstance(node.func, ast.Name) and node.func.id in self.functions:

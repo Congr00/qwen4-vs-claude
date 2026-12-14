@@ -1,0 +1,13 @@
+{
+  "name": "horse-haiku-r1",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Procedural realistic horse in three.js",
+  "scripts": {
+    "start": "python3 -m http.server 8080"
+  },
+  "dependencies": {
+    "three": "^0.160.0"
+  }
+}

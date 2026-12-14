@@ -1,0 +1,13 @@
+# Sonnet 5.5 over the Anthropic API, same task set and limits as the Haiku run (2026-12-09); 2 USD safety cap per task.
+agent:
+  step_limit: 150
+  cost_limit: 2.0
+  wall_time_limit_seconds: 1800
+model:
+  model_name: "anthropic/claude-sonnet-5-5"
+  model_kwargs:
+    drop_params: true
+    parallel_tool_calls: false
+    max_tokens: 32768
+environment:
+  pull_timeout: 1800   # big matplotlib/xarray images took >120 s (10 infra failures in the first pass)

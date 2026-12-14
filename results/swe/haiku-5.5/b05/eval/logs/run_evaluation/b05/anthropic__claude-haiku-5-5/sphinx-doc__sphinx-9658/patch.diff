@@ -1,0 +1,13 @@
+diff --git a/sphinx/ext/autodoc/__init__.py b/sphinx/ext/autodoc/__init__.py
+index a255c0691..8f0394f2b 100644
+--- a/sphinx/ext/autodoc/__init__.py
++++ b/sphinx/ext/autodoc/__init__.py
+@@ -1654,7 +1654,7 @@ class ClassDocumenter(DocstringSignatureMixin, ModuleLevelDocumenter):  # type:
+             if hasattr(self.object, '__orig_bases__') and len(self.object.__orig_bases__):
+                 # A subclass of generic types
+                 # refs: PEP-560 <https://www.python.org/dev/peps/pep-0560/>
+-                bases = list(self.object.__orig_bases__)
++                bases = [b.__class__ if ismock(b) else b for b in self.object.__orig_bases__]
+             elif hasattr(self.object, '__bases__') and len(self.object.__bases__):
+                 # A normal class
+                 bases = list(self.object.__bases__)

@@ -1,0 +1,18 @@
+# Local llama-server (duel.py serve, alias flash-next) for mini-SWE-agent on SWE-bench Verified Mini (pilot long-form, 2026-12-02).
+# Differences from the official swebench.yaml: no cost limit, step_limit 150 (official 250), 60 min wall-clock per task.
+agent:
+  step_limit: 150
+  cost_limit: 0
+  wall_time_limit_seconds: 3600
+model:
+  model_name: "openai/flash-next"
+  cost_tracking: "ignore_errors"
+  model_kwargs:
+    api_base: "http://127.0.0.1:8080/v1"
+    api_key: "none"
+    drop_params: true
+    parallel_tool_calls: false
+    temperature: 0.6
+    max_tokens: 32768
+environment:
+  pull_timeout: 1800

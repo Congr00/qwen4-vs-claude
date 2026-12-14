@@ -1,0 +1,32 @@
+diff --git a/django/urls/resolvers.py b/django/urls/resolvers.py
+index 6ea18dd22f..7be692bdf6 100644
+--- a/django/urls/resolvers.py
++++ b/django/urls/resolvers.py
+@@ -322,7 +322,9 @@ class LocalePrefixPattern:
+ 
+     def match(self, path):
+         language_prefix = self.language_prefix
+-        if path.startswith(language_prefix):
++        # Language tags are case-insensitive (RFC 5646), e.g. 'en-Latn-US'
++        # and 'en-latn-us' refer to the same language.
++        if path.lower().startswith(language_prefix.lower()):
+             return path[len(language_prefix):], (), {}
+         return None
+ 
+diff --git a/django/utils/translation/trans_real.py b/django/utils/translation/trans_real.py
+index 7dcc77b46c..d1a0e2b29d 100644
+--- a/django/utils/translation/trans_real.py
++++ b/django/utils/translation/trans_real.py
+@@ -43,7 +43,11 @@ language_code_re = _lazy_re_compile(
+     re.IGNORECASE
+ )
+ 
+-language_code_prefix_re = _lazy_re_compile(r'^/(\w+([@-]\w+)?)(/|$)')
++# Matches a language code (optionally with a script and region, as in
++# 'en-latn-us', per RFC 5646) at the start of a path.
++language_code_prefix_re = _lazy_re_compile(
++    r'^/(\w+(?:-[a-zA-Z]{4}-(?:[a-zA-Z]{2}|\d{3})|[@-]\w+)?)(/|$)'
++)
+ 
+ 
+ @receiver(setting_changed)

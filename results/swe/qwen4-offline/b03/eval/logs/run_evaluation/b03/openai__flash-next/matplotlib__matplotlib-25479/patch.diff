@@ -1,0 +1,26 @@
+diff --git a/lib/matplotlib/cm.py b/lib/matplotlib/cm.py
+index 38158db956..4050f150df 100644
+--- a/lib/matplotlib/cm.py
++++ b/lib/matplotlib/cm.py
+@@ -112,6 +112,10 @@ class ColormapRegistry(Mapping):
+         registered colormap. Think of this as the registry taking a snapshot
+         of the colormap at registration.
+ 
++        If the *name* differs from the colormap's own name, the registered
++        copy is renamed, so that its `.Colormap.name` attribute matches the
++        name it is registered under in the registry.
++
+         Parameters
+         ----------
+         cmap : matplotlib.colors.Colormap
+@@ -146,6 +150,10 @@ class ColormapRegistry(Mapping):
+                                "that was already in the registry.")
+ 
+         self._cmaps[name] = cmap.copy()
++        # If the colormap is registered under a different name than its own,
++        # rename the copy so that the name in the registry and the colormap's
++        # name attribute are consistent.
++        self._cmaps[name].name = name
+ 
+     def unregister(self, name):
+         """

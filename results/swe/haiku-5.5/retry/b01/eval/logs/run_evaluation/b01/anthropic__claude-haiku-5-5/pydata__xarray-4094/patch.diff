@@ -1,0 +1,20 @@
+diff --git a/xarray/core/dataarray.py b/xarray/core/dataarray.py
+index b0df8749..757a8119 100755
+--- a/xarray/core/dataarray.py
++++ b/xarray/core/dataarray.py
+@@ -1961,7 +1961,14 @@ class DataArray(AbstractArray, DataWithCoords):
+         # pull variables out of datarray
+         data_dict = {}
+         for k in variables:
+-            data_dict[k] = self.sel({variable_dim: k}).squeeze(drop=True)
++            # drop the stacked coordinate and the MultiIndex level coordinates,
++            # which would otherwise conflict when merging the variables
++            drop_coords = [c for c in [dim, *idx.names] if c in self.coords]
++            data_dict[k] = (
++                self.sel({variable_dim: k})
++                .squeeze(drop=True)
++                .drop_vars(drop_coords, errors="ignore")
++            )
+ 
+         # unstacked dataset
+         return Dataset(data_dict)

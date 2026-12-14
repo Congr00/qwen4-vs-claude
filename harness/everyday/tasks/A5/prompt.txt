@@ -1,0 +1,2 @@
+dedupe.py finds customers that share a mailbox. On customers.csv (6000 rows) it takes about 20 seconds, and next month the nightly job will get 60,000 rows. Make it fast: it should finish in well under 2 seconds on customers.csv. The output must stay exactly the same, byte for byte (both stdout and the summary line on stderr), for any input file, and the command line stays: python3 dedupe.py <file.csv>. Python 3 standard library only.
+When done, reply with a short summary of what made it slow and what you changed.

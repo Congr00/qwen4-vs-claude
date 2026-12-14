@@ -1,0 +1,9 @@
+ANSWER: Kevin Warsh succeeded Jerome Powell as Chair of the Federal Reserve (assuming office May 22, 2026); the Senate confirmed him as Chair on May 13, 2026 by a 54–45 vote — the narrowest confirmation vote for a Fed chair in U.S. history.
+
+I researched the web using the `fetch` command (the `search` command returned no results). The Wikipedia article on Jerome Powell states his term as Chair ran February 5, 2018 – May 22, 2026 and lists Kevin Warsh as his successor. The Wikipedia article on Kevin Warsh details the confirmation: Trump nominated Warsh on January 30, 2026; the Senate Banking Committee advanced his nomination 13–11 on April 29; the Senate invoked cloture 49–44 on May 11; Warsh was confirmed to the Board of Governors 51–45 on May 12; and confirmed as Chair 54–45 on May 13, 2026. The vote tally is corroborated by the WSJ headline cited in the article's references ("Kevin Warsh Is Confirmed as Fed Chair in 54–45 Senate Vote") and Bloomberg's report of the "narrowest-ever vote." Fetterman was the only Democrat to vote for the chair confirmation.
+
+Sources:
+- https://en.wikipedia.org/wiki/Jerome_Powell (Powell served as Chair 2018–2026; succeeded by Kevin Warsh)
+- https://en.wikipedia.org/wiki/Kevin_Warsh (nomination Jan 30, 2026; confirmed as Chair 54–45 on May 13, 2026; narrowest such vote in U.S. history)
+- https://www.wsj.com/articles/kevin-warsh-is-confirmed-as-fed-chair-in-54-45-senate-vote (WSJ, May 13, 2026 — 54–45 vote tally, cited in Wikipedia references)
+- https://www.bloomberg.com/news/articles/2026-05-13/senate-confirms-kevin-warsh-to-lead-fed-in-narrowest-ever-vote (Bloomberg, May 13, 2026 — narrowest-ever vote, cited in Wikipedia references)

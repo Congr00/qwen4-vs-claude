@@ -1,0 +1,1 @@
+{"title": "Same job (A1: find the real cause of a CI failure) in Claude Code, same prompt", "names": {"L": "Sonnet 5.5 · API", "R": "Qwen4 35B · local, RTX 4070 Ti"}, "subs": {"L": "Anthropic cloud", "R": "llama.cpp, 12 GB VRAM"}, "rt": 20, "speed": 16, "hold": 4}

@@ -1,0 +1,35 @@
+{
+ "correct": "yes",
+ "false_premise_detected": null,
+ "wrong_claims": [],
+ "citations": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Johannes_H%C3%B8sflot_Kl%C3%A6bo",
+   "supports": "yes"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2026_Winter_Olympics",
+   "supports": "no"
+  }
+ ],
+ "comment": "The answer names Klæbo, 6 golds in 2026, and 11 career golds, which matches the key; the Klæbo page confirms this. The 2026 Winter Olympics page text in the cache doesn't support any of the specific claims, but the answer is correct.",
+ "id": "R2",
+ "answer_line": "ANSWER: Johannes Høsflot Klæbo (Norway, cross-country skiing) won the most golds at Milano Cortina 2026 (6), and finished the Games with 11 career Olympic gold medals.",
+ "n_urls": 2,
+ "judge_tokens": {
+  "input_tokens": 12618,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 225,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ }
+}

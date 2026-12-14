@@ -1,0 +1,61 @@
+diff --git a/seaborn/_core/scales.py b/seaborn/_core/scales.py
+index 55874bf2..e530beb5 100644
+--- a/seaborn/_core/scales.py
++++ b/seaborn/_core/scales.py
+@@ -378,7 +378,7 @@ class ContinuousBase(Scale):
+             axis.set_view_interval(vmin, vmax)
+             locs = axis.major.locator()
+             locs = locs[(vmin <= locs) & (locs <= vmax)]
+-            labels = axis.major.formatter.format_ticks(locs)
++            labels = _format_legend_labels(axis.major.formatter, locs)
+             new._legend = list(locs), list(labels)
+ 
+         return new
+@@ -978,3 +978,31 @@ def _make_power_transforms(exp: float) -> TransFuncs:
+         return np.sign(x) * np.power(np.abs(x), 1 / exp)
+ 
+     return forward, inverse
++
++
++def _format_legend_labels(formatter: Formatter, values) -> list[str]:
++    """
++    Format tick values for use as legend labels.
++
++    Some formatters, such as :class:`matplotlib.ticker.ScalarFormatter`,
++    may shorten the formatted values by factoring out an additive offset
++    or an order-of-magnitude scaling, expecting that information to be
++    shown separately as axis text. Legend labels need to represent the
++    full values, so this behavior is temporarily disabled while formatting.
++
++    """
++    if isinstance(formatter, ScalarFormatter):
++        use_offset = formatter.get_useOffset()
++        offset = formatter.offset
++        scientific = formatter._scientific
++        formatter.set_useOffset(False)
++        formatter.set_scientific(False)
++        try:
++            return formatter.format_ticks(values)
++        finally:
++            # Restore the formatter state, including any explicitly
++            # configured offset value
++            formatter.set_useOffset(use_offset if use_offset else offset)
++            formatter.set_scientific(scientific)
++
++    return formatter.format_ticks(values)
+diff --git a/seaborn/utils.py b/seaborn/utils.py
+index 2407853c..a9f62546 100644
+--- a/seaborn/utils.py
++++ b/seaborn/utils.py
+@@ -699,6 +699,11 @@ def locator_to_legend_entries(locator, limits, dtype):
+         formatter = mpl.ticker.LogFormatter()
+     else:
+         formatter = mpl.ticker.ScalarFormatter()
++        # Legend labels should represent the full values; by default the
++        # ScalarFormatter may shorten them with an offset or an order of
++        # magnitude scaling that would be shown separately on an axis
++        formatter.set_useOffset(False)
++        formatter.set_scientific(False)
+     formatter.axis = dummy_axis()
+ 
+     # TODO: The following two lines should be replaced

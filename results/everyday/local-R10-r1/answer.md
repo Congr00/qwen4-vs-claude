@@ -1,0 +1,8 @@
+ANSWER: False premise — the Fed did not cut rates by 50 basis points in June 2026. At Kevin Warsh's first FOMC meeting as Chair (June 16–17, 2026), the Committee voted 12–0 to maintain the federal funds target range at 3-1/2 to 3-3/4 percent; no new target range was set.
+
+I verified this directly from Federal Reserve sources: the official FOMC statement released June 17, 2026 states the Committee "decided to maintain the target range for the federal funds rate at 3-1/2 to 3-3/4 percent," citing solid economic activity and inflation still elevated relative to the 2 percent goal. Warsh's official Board bio confirms he took office as Chairman on May 22, 2026, and the Fed's 2026 meeting calendar shows the June 16–17 meeting was the first regularly scheduled FOMC meeting after he took office (the April 28–29 meeting preceded it). So while the meeting-attribution part of the question is correct, the claimed 50 bp cut did not happen — the rate was held steady. (The `search` tool returned no results for any query, so I went straight to federalreserve.gov pages via `fetch`.)
+
+Sources:
+- https://www.federalreserve.gov/newsevents/pressreleases/monetary20260617a.htm — June 17, 2026 FOMC statement: target range maintained at 3-1/2 to 3-3/4 percent (12–0 vote)
+- https://www.federalreserve.gov/aboutthefed/bios/board/warsh.htm — Kevin Warsh took office as Chairman on May 22, 2026, four-year term ending May 21, 2030
+- https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm — 2026 FOMC meeting calendar (June 16–17, 2026 meeting was the first after Warsh took office)

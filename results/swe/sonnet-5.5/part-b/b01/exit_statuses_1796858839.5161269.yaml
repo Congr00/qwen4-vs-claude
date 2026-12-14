@@ -1,0 +1,12 @@
+instances_by_exit_status:
+    Submitted:
+    - psf__requests-6028
+    - pydata__xarray-4094
+    - matplotlib__matplotlib-25775
+    - pytest-dev__pytest-5840
+    - pydata__xarray-4966
+    - mwaskom__seaborn-3187
+    - pytest-dev__pytest-7205
+    - pytest-dev__pytest-7571
+    - pydata__xarray-7393
+    - scikit-learn__scikit-learn-10908

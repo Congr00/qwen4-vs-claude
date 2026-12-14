@@ -1,0 +1,22 @@
+diff --git a/django/db/models/sql/query.py b/django/db/models/sql/query.py
+index d69c24419b..b5b50b87e7 100644
+--- a/django/db/models/sql/query.py
++++ b/django/db/models/sql/query.py
+@@ -1666,7 +1666,17 @@ class Query(BaseExpression):
+             filter_expr = (filter_lhs, OuterRef(filter_rhs.name))
+         # Generate the inner query.
+         query = Query(self.model)
++        query._filtered_relations = self._filtered_relations
+         query.add_filter(filter_expr)
++        # Move the FilteredRelation's condition from the join's ON clause to
++        # the inner query's WHERE clause since trim_start() discards the
++        # join (and thus its ON clause) when building the subquery.
++        for join in list(query.alias_map.values()):
++            filtered_relation = getattr(join, 'filtered_relation', None)
++            if filtered_relation is not None:
++                condition = query.build_filtered_relation_q(
++                    filtered_relation.condition, reuse=set(filtered_relation.path))
++                query.where.add(condition, AND)
+         query.clear_ordering(True)
+         # Try to have as simple as possible subquery -> trim leading joins from
+         # the subquery.

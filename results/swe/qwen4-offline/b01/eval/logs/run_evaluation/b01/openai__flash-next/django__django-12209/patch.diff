@@ -1,0 +1,48 @@
+diff --git a/django/db/models/base.py b/django/db/models/base.py
+index e3b14a41a0..df2e7d2c13 100644
+--- a/django/db/models/base.py
++++ b/django/db/models/base.py
+@@ -403,6 +403,10 @@ class ModelState:
+ 
+ class Model(metaclass=ModelBase):
+ 
++    # Fallback for instances restored from pickles created by Django versions
++    # that didn't set the attribute in Model.__init__(). Refs #31266.
++    _pk_explicit = False
++
+     def __init__(self, *args, **kwargs):
+         # Alias some things as locals to avoid repeat global lookups
+         cls = self.__class__
+@@ -415,6 +419,15 @@ class Model(metaclass=ModelBase):
+         # Set up the storage for instance state
+         self._state = ModelState()
+ 
++        # Remember whether the primary key value was explicitly provided (via
++        # positional or keyword arguments) rather than left to be filled in
++        # from the field's default. save() uses this to decide whether an
++        # UPDATE attempt can be skipped for new instances whose primary key
++        # has a default. Refs #29260, #31266.
++        self._pk_explicit = bool(args) or 'pk' in kwargs or (
++            opts.pk is not None and opts.pk.attname in kwargs
++        )
++
+         # There is a rather weird disparity here; if kwargs, it's set, then args
+         # overrides it. It should be one or the other; don't duplicate the work
+         # The reason for the kwargs check is that standard iterator passes in by
+@@ -847,12 +860,14 @@ class Model(metaclass=ModelBase):
+         if not pk_set and (force_update or update_fields):
+             raise ValueError("Cannot force an update in save() with no primary key.")
+         updated = False
+-        # Skip an UPDATE when adding an instance and primary key has a default.
++        # Skip an UPDATE when adding an instance and primary key has a default
++        # and the primary key value was not explicitly provided.
+         if (
+             not force_insert and
+             self._state.adding and
+             self._meta.pk.default and
+-            self._meta.pk.default is not NOT_PROVIDED
++            self._meta.pk.default is not NOT_PROVIDED and
++            not self._pk_explicit
+         ):
+             force_insert = True
+         # If possible, try an UPDATE. If that doesn't update anything, do an INSERT.

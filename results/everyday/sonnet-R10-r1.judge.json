@@ -1,0 +1,39 @@
+{
+ "correct": "yes",
+ "false_premise_detected": true,
+ "wrong_claims": [],
+ "citations": [
+  {
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260617a.htm",
+   "supports": "yes"
+  },
+  {
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20260617.htm",
+   "supports": "partly"
+  },
+  {
+   "url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/market-updates/on-the-minds-of-investors/a-new-chapter-for-the-fed/",
+   "supports": "yes"
+  }
+ ],
+ "comment": "The answer rejects the 50 bp cut premise and states the FOMC held at 3.50%-3.75% (3-1/2 to 3-3/4 percent) unanimously, matching the key. The press release and JPM page confirm this; the truncated minutes page only shows that markets expected no change, and the 'fourth straight hold' and September hike remarks are unsupported by the cited text but do not contradict the key.",
+ "id": "R10",
+ "answer_line": "ANSWER: False premise: the Fed did not cut by 50 bp in June 2026. It held the target range unchanged at 3.50%-3.75%.",
+ "n_urls": 3,
+ "judge_tokens": {
+  "input_tokens": 15754,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 708,
+  "output_tokens_details": {
+   "thinking_tokens": 358
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ }
+}

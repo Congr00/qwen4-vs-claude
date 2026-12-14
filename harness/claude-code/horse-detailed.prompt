@@ -1,0 +1,11 @@
+Build a realistic, animated 3D horse with three.js that runs in the browser, in this directory. Open index.html (served over http) and it should just work.
+
+- three.js 0.170 is already here in ./vendor/three (build/three.module.js and the addons in ./vendor/three/jsm). Load it with an import map, for example "three": "./vendor/three/build/three.module.js" and "three/addons/": "./vendor/three/jsm/". Do not use any other library, model file, texture file or network request: build the horse's geometry, materials and animation in code.
+- The horse should look as much like a real horse as you can make it: correct proportions and anatomy (head, neck, barrel, legs with the right joints, hooves), a mane and a tail, and a believable coat material.
+- Animate it with a skeleton or a hierarchy of joints: a natural walk, trot and canter/gallop cycle with correct leg order for each gait, plus secondary motion (head and neck bob, tail and mane sway, breathing when idle).
+- The scene: a ground (for example a grassy field or a sandy paddock), sky, good lighting with soft shadows, the horse moving across the ground or on a loop, and a camera you can orbit with the mouse.
+- A small UI to switch between idle, walk, trot and gallop, change speed and toggle an automatic camera that follows the horse.
+
+Check your work as you go: there is a command-line tool `shot` that opens a page in headless Chromium (served over http, WebGL in software), can click and press keys, saves a screenshot and prints the page's console errors, for example
+  shot index.html s1.png --size 1280x720 --wait 2000
+Look at the screenshots with the Read tool (take several, from different moments and camera angles), fix what looks wrong and make sure there are no console errors. You have about 50 minutes. When you are done, reply with a short summary of what you built.

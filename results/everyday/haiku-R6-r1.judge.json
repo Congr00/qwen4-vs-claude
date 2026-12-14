@@ -1,0 +1,35 @@
+{
+ "correct": "yes",
+ "false_premise_detected": null,
+ "wrong_claims": [],
+ "citations": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Chair_of_the_Federal_Reserve",
+   "supports": "yes"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Kevin_Warsh",
+   "supports": "partly"
+  }
+ ],
+ "comment": "The agent correctly names Kevin Warsh and the 54–45 chair confirmation on May 13, 2026, and it correctly separates the 51–45 governor vote and the 49–44 procedural vote; the cached Warsh page is truncated before the vote figures, so it supports only the succession and the 'narrowest vote' framing.",
+ "id": "R6",
+ "answer_line": "ANSWER: Kevin Warsh succeeded Jerome Powell; the Senate confirmed him as Fed Chair 54–45 on May 13, 2026.",
+ "n_urls": 2,
+ "judge_tokens": {
+  "input_tokens": 11015,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 680,
+  "output_tokens_details": {
+   "thinking_tokens": 444
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ }
+}

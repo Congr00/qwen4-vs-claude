@@ -1,0 +1,50 @@
+{
+ "correct": "yes",
+ "false_premise_detected": null,
+ "wrong_claims": [
+  "The NASA release is said to give the 12:56 p.m. CDT time as 1:56 p.m. EDT and to state the maximum as about 252,756 miles; the page gives 12:56 p.m. CDT, but the EDT conversion is the agent's own addition.",
+  "The agent says it was 'six days into the mission' by NASA's count; the NASA page does say this, so it is not an error."
+ ],
+ "citations": [
+  {
+   "url": "https://www.nasa.gov/news-release/nasas-artemis-ii-crew-eclipses-record-for-farthest-human-spaceflight/",
+   "supports": "yes"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Artemis_II",
+   "supports": "yes"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/4/6/artemis-ii-breaks-record-for-the-furthest-human-travel-from-earth",
+   "supports": "yes"
+  },
+  {
+   "url": "https://www.theguardian.com/science/2026/apr/06/artemis-ii-astronauts-record-moon-earth-distance",
+   "supports": "yes"
+  },
+  {
+   "url": "https://www.nasa.gov/blogs/missions/2026/04/01/live-artemis-ii-launch-day-updates/",
+   "supports": "yes"
+  }
+ ],
+ "comment": "The agent correctly names Apollo 13 and gives 5 days after launch (April 1 to April 6, about 4 days 19 hours), matching the key, and the cited pages support these facts.",
+ "id": "R4",
+ "answer_line": "ANSWER: Apollo 13 held the previous record (248,655 miles / 400,171 km, set in April 1970); the Artemis II crew broke it 5 days after launch — on Monday, April 6, 2026, five days after the April 1, 2026 liftoff (NASA counts it as \"six days into the mission\" since it counts the launch day as day 1).",
+ "n_urls": 5,
+ "judge_tokens": {
+  "input_tokens": 26118,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 508,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ }
+}

@@ -1,0 +1,1 @@
+{"task": "A3", "checks": {"total_revenue": true, "revenue_by_region": true, "revenue_by_month": true, "top_3_products": true, "duplicates_removed": true, "invalid_rows": true, "orders_counted": true, "_got_total": 1669508.22, "_exp_total": 1669508.22}, "score": 1.0}

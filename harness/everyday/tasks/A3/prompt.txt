@@ -1,0 +1,11 @@
+Finance needs a revenue summary from sales.csv (see README.md for the known data quirks). Write a Python script report.py that reads sales.csv and writes report.json, then run it. report.json must contain exactly these keys:
+
+- "total_revenue": sum of qty * unit_price over all valid orders (refunds included), rounded to 2 decimals
+- "revenue_by_region": {region: revenue} with canonical region names
+- "revenue_by_month": {"YYYY-MM": revenue}
+- "top_3_products": the 3 canonical product names with the highest revenue, highest first
+- "duplicates_removed": how many duplicate lines you dropped
+- "invalid_rows": how many orders (after removing duplicates) were skipped because they have no usable price
+- "orders_counted": how many orders went into the revenue
+
+All money values rounded to 2 decimals. Use Python 3 standard library only. When done, reply with the totals and anything suspicious you noticed in the data.

@@ -1,0 +1,49 @@
+diff --git a/django/db/models/sql/compiler.py b/django/db/models/sql/compiler.py
+index f02199d97c..84d771a7a3 100644
+--- a/django/db/models/sql/compiler.py
++++ b/django/db/models/sql/compiler.py
+@@ -1,6 +1,6 @@
+ import collections
+ import re
+-from functools import partial
++from functools import partial, reduce
+ from itertools import chain
+ 
+ from django.core.exceptions import EmptyResultSet, FieldError
+@@ -1412,13 +1412,30 @@ class SQLInsertCompiler(SQLCompiler):
+             if not self.returning_fields:
+                 return []
+             if self.connection.features.can_return_rows_from_bulk_insert and len(self.query.objs) > 1:
+-                return self.connection.ops.fetch_returned_insert_rows(cursor)
+-            if self.connection.features.can_return_columns_from_insert:
++                results = self.connection.ops.fetch_returned_insert_rows(cursor)
++            elif self.connection.features.can_return_columns_from_insert:
+                 assert len(self.query.objs) == 1
+-                return [self.connection.ops.fetch_returned_insert_columns(cursor, self.returning_params)]
+-            return [(self.connection.ops.last_insert_id(
+-                cursor, self.query.get_meta().db_table, self.query.get_meta().pk.column
+-            ),)]
++                results = self.connection.ops.fetch_returned_insert_columns(cursor, self.returning_params)
++            else:
++                results = [(self.connection.ops.last_insert_id(
++                    cursor, self.query.get_meta().db_table, self.query.get_meta().pk.column
++                ),)]
++            # Apply the database converters (e.g., from_db_value()) defined
++            # on the returning fields to the values fetched from the database
++            # so that they behave consistently with other query pathways.
++            converters = [
++                field.get_db_converters(self.connection) for field in self.returning_fields
++            ]
++            return [
++                tuple(
++                    reduce(
++                        lambda value, converter: converter(value, field, self.connection),
++                        field_converters, value,
++                    )
++                    for field, field_converters, value in zip(self.returning_fields, converters, row)
++                )
++                for row in results
++            ]
+ 
+ 
+ class SQLDeleteCompiler(SQLCompiler):

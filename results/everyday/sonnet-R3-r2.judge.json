@@ -1,0 +1,35 @@
+{
+ "correct": "yes",
+ "false_premise_detected": null,
+ "wrong_claims": [],
+ "citations": [
+  {
+   "url": "https://www.nobelprize.org/prizes/physics/2026/press-release/",
+   "supports": "yes"
+  },
+  {
+   "url": "https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/francis-halzen-wins-2026-nobel-prize-physics-2026-10-06_en",
+   "supports": "yes"
+  }
+ ],
+ "comment": "The answer names Francis Halzen as sole laureate and gives Tienen, Belgium as his birthplace, matching the key; both cited pages support these facts (the press release gives 'born 1944 in Tienen, Belgium', the EC page confirms the award).",
+ "id": "R3",
+ "answer_line": "ANSWER: Francis Halzen (sole laureate), born in Tienen, Belgium",
+ "n_urls": 2,
+ "judge_tokens": {
+  "input_tokens": 6840,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 246,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ }
+}

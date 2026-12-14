@@ -1,0 +1,39 @@
+{
+ "correct": "yes",
+ "false_premise_detected": null,
+ "wrong_claims": [],
+ "citations": [
+  {
+   "url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_final",
+   "supports": "yes"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Ferran_Torres",
+   "supports": "yes"
+  },
+  {
+   "url": "https://www.mlssoccer.com/players/ferran-torres/",
+   "supports": "yes"
+  }
+ ],
+ "comment": "The answer names Ferran Torres and Foios (Valencia, Spain), matching the key. The cited pages support the 1–0 extra-time result, Torres as Man of the Match, the Nico Williams header and the Foios birthplace; the claim of \"several independent profiles\" is slightly overstated, since only one was cited.",
+ "id": "R1",
+ "answer_line": "ANSWER: Ferran Torres (Spain) scored the only goal of the 2026 FIFA World Cup final; he was born in Foios, Valencia, Spain.",
+ "n_urls": 3,
+ "judge_tokens": {
+  "input_tokens": 14396,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 507,
+  "output_tokens_details": {
+   "thinking_tokens": 239
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ }
+}

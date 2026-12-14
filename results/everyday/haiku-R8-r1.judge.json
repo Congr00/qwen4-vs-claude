@@ -1,0 +1,39 @@
+{
+ "correct": "yes",
+ "false_premise_detected": null,
+ "wrong_claims": [],
+ "citations": [
+  {
+   "url": "https://www.nobelprize.org/prizes/chemistry/",
+   "supports": "yes"
+  },
+  {
+   "url": "https://www.nobelprize.org/prizes/chemistry/2026/kagan/facts/",
+   "supports": "yes"
+  },
+  {
+   "url": "https://www.nobelprize.org/prizes/chemistry/2026/soai/facts/",
+   "supports": "yes"
+  }
+ ],
+ "comment": "The answer names Henri B. Kagan as the older laureate, born in 1930 (15 December, Boulogne-Billancourt), and gives Soai's birth year as 1950. This matches the key and the cited Nobel pages, and the 1/2 shares, the prize motivation and Soai's Hiroshima birthplace are also supported.",
+ "id": "R8",
+ "answer_line": "ANSWER: Henri B. Kagan is the older laureate, born in 1930 (15 December 1930, Boulogne-Billancourt, France). His co-laureate Kenso Soai was born in 1950.",
+ "n_urls": 3,
+ "judge_tokens": {
+  "input_tokens": 11002,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 277,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ }
+}

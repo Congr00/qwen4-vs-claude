@@ -1,0 +1,26 @@
+diff --git a/lib/matplotlib/cbook.py b/lib/matplotlib/cbook.py
+index c9699b2e21..fbb09066ff 100755
+--- a/lib/matplotlib/cbook.py
++++ b/lib/matplotlib/cbook.py
+@@ -788,6 +788,21 @@ class Grouper:
+     def __init__(self, init=()):
+         self._mapping = {weakref.ref(x): [weakref.ref(x)] for x in init}
+ 
++    def __getstate__(self):
++        # weakref.ref objects cannot be pickled, so store the groups as
++        # strong references and rebuild the weakref mapping on unpickling.
++        self.clean()
++        unique_groups = {id(group): group for group in self._mapping.values()}
++        return {'groups': [[x() for x in group]
++                            for group in unique_groups.values()]}
++
++    def __setstate__(self, state):
++        self._mapping = {}
++        for objs in state['groups']:
++            group = [weakref.ref(x) for x in objs]
++            for ref in group:
++                self._mapping[ref] = group
++
+     def __contains__(self, item):
+         return weakref.ref(item) in self._mapping
+ 

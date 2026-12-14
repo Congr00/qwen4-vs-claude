@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Procedural Horse · three.js</title>
+  <style>
+    html, body { margin: 0; height: 100%; overflow: hidden; background: #15171c; font-family: system-ui, sans-serif; }
+    #app { position: fixed; inset: 0; }
+    #app canvas { display: block; }
+    #hud {
+      position: fixed; left: 16px; top: 14px; color: #d9d4cc; pointer-events: none;
+      text-shadow: 0 1px 3px rgba(0,0,0,.6);
+    }
+    #hud h1 { font-size: 18px; margin: 0 0 4px; font-weight: 600; }
+    #hud p { font-size: 13px; margin: 0; opacity: .75; }
+    #auto {
+      position: fixed; right: 16px; top: 14px; padding: 8px 12px; font: 13px system-ui, sans-serif;
+      color: #efe9e0; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.2);
+      border-radius: 6px; cursor: pointer;
+    }
+    #auto:hover { background: rgba(255,255,255,.16); }
+  </style>
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "./node_modules/three/build/three.module.js",
+      "three/addons/": "./node_modules/three/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div id="app"></div>
+  <div id="hud">
+    <h1>Bay horse</h1>
+    <p>Drag to orbit · scroll to zoom · right-drag to pan</p>
+  </div>
+  <button id="auto" type="button">Auto-rotate</button>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

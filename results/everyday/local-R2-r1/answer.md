@@ -1,0 +1,8 @@
+ANSWER: Johannes Høsflot Klæbo (Norway, cross-country skiing) won the most gold medals at the 2026 Milan-Cortina Winter Olympics with 6, and his career Olympic gold total stood at 11 at the end of those Games.
+
+I found this by searching for the top gold medalist of the 2026 Winter Olympics and fetching the Wikipedia "2026 Winter Olympics medal table" article, which states that Norwegian cross-country skier Johannes Høsflot Klæbo won the most gold and overall medals among individual participants, with six medals (all gold), setting the record for most golds at a single Winter Olympics and most career Winter Olympic golds (11 total). I confirmed this on Klæbo's own Wikipedia page, whose medal record lists his six 2026 Milano Cortina golds (10 km freestyle, 20 km skiathlon, 50 km classical, individual sprint, 4 × 7.5 km relay, team sprint) on top of his three 2018 PyeongChang and two 2022 Beijing golds, and describes him as a 13-time Olympic medalist with eleven golds. The question's premise is accurate — no athlete won more than his six golds in Milan-Cortina.
+
+Sources:
+- https://en.wikipedia.org/wiki/2026_Winter_Olympics_medal_table (Klæbo won the most golds/medals at the 2026 Games with six, all gold; record 11 career Olympic golds)
+- https://en.wikipedia.org/wiki/Johannes_H%C3%B8sflot_Kl%C3%A6bo (medal record: 11 Olympic golds total — 3 in 2018, 2 in 2022, 6 in 2026; "13-time Olympic medalist, with eleven gold")
+- https://www.nbcolympics.com/news/who-leads-medal-count-2026-winter-olympics (contemporary report of Klæbo's record-breaking sixth gold of the 2026 Games)

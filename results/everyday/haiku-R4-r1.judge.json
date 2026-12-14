@@ -1,0 +1,45 @@
+{
+ "correct": "yes",
+ "false_premise_detected": null,
+ "wrong_claims": [
+  "Record time given as ~17:57 UTC vs the key's ~17:56 UTC (trivial; Space.com says 1757 GMT)"
+ ],
+ "citations": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Artemis_II",
+   "supports": "yes"
+  },
+  {
+   "url": "https://www.nasa.gov/news-release/nasas-artemis-ii-crew-eclipses-record-for-farthest-human-spaceflight/",
+   "supports": "yes"
+  },
+  {
+   "url": "https://www.facebook.com/CanadianSpaceAgency/posts/the-artemis-ii-crew-has-officially-broken-the-distance-record-set-by-apollo-13-i/1378163077681256/",
+   "supports": "unreachable"
+  },
+  {
+   "url": "https://www.space.com/space-exploration/artemis/artemis-2-breaks-humanitys-all-time-distance-record-during-historic-loop-around-the-moon",
+   "supports": "yes"
+  }
+ ],
+ "comment": "The answer correctly names Apollo 13 and gives 5 calendar days (April 1 to April 6), with the ~4.8 elapsed-day alternative, which matches the key and the accepted variants; the cited pages support these facts, except the Facebook page, which could not be fetched.",
+ "id": "R4",
+ "answer_line": "ANSWER: Apollo 13 (April 1970) held the record; Artemis II broke it on April 6, 2026, 5 calendar days after its April 1 launch (about 4.8 elapsed days, since launch was 22:35 UTC on April 1 and the record was passed about 17:57 UTC on April 6).",
+ "n_urls": 4,
+ "judge_tokens": {
+  "input_tokens": 19455,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 438,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ }
+}

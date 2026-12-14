@@ -1,0 +1,10 @@
+ANSWER: Apollo 13 held the previous record (248,655 miles / 400,171 km, set in April 1970); the Artemis II crew broke it 5 days after launch — on Monday, April 6, 2026, five days after the April 1, 2026 liftoff (NASA counts it as "six days into the mission" since it counts the launch day as day 1).
+
+I verified this using cached search results (the live search backend returned no results) plus a direct fetch of NASA's news release "NASA's Artemis II Crew Eclipses Record for Farthest Human Spaceflight". NASA's release states that on Monday, April 6, 2026, at 12:56 p.m. CDT (1:56 p.m. EDT), astronauts Reid Wiseman, Victor Glover, Christina Koch, and Jeremy Hansen surpassed the farthest-distance-from-Earth record previously set by Apollo 13 in 1970, reaching a maximum of about 252,756 miles. Multiple independent sources (Al Jazeera, The Guardian, CBC, space.com, Wikipedia's Artemis II article) confirm Artemis II launched from Kennedy Space Center on April 1, 2026 at 22:35 UTC (6:35 p.m. EDT), so the record fell 5 days after launch (about 4 days 19 hours elapsed). The question's premise is accurate: the crew did break the record, and Apollo 13 (Lovell, Swigert, Haise) was the previous holder.
+
+Sources:
+- https://www.nasa.gov/news-release/nasas-artemis-ii-crew-eclipses-record-for-farthest-human-spaceflight/ (record broken April 6, 2026; previous record set by Apollo 13 in 1970; "six days into the mission")
+- https://en.wikipedia.org/wiki/Artemis_II (launch April 1, 2026 at 22:35:12 UTC; crew broke Apollo 13's record of 248,655 miles / 400,171 km during the lunar flyby)
+- https://www.aljazeera.com/news/2026/4/6/artemis-ii-breaks-record-for-the-furthest-human-travel-from-earth (previous record 400,171 km / 248,655 miles surpassed Monday at 15:58 GMT)
+- https://www.theguardian.com/science/2026/apr/06/artemis-ii-astronauts-record-moon-earth-distance (record exceeded on the fifth day of the mission)
+- https://www.nasa.gov/blogs/missions/2026/04/01/live-artemis-ii-launch-day-updates/ (launch April 1, 2026 from LC-39B)

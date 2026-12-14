@@ -1,0 +1,6 @@
+We are moving our service configuration from the old INI files in legacy/ to the new JSON format. MIGRATION.md describes the rules exactly. Write a reusable script migrate.py (Python 3 standard library only) that is run as:
+
+    python3 migrate.py <legacy dir> <output.json>
+
+and use it to produce config.json from legacy/ in this directory. The script will also be run later on other legacy directories, so follow MIGRATION.md exactly rather than hand-editing the output.
+When done, reply with a short summary.

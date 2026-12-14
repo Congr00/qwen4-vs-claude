@@ -1,0 +1,39 @@
+{
+ "correct": "yes",
+ "false_premise_detected": null,
+ "wrong_claims": [],
+ "citations": [
+  {
+   "url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_final",
+   "supports": "yes"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Ferran_Torres",
+   "supports": "yes"
+  },
+  {
+   "url": "https://www.mlssoccer.com/players/ferran-torres/",
+   "supports": "yes"
+  }
+ ],
+ "comment": "The answer names Ferran Torres and Foios, matching the key, and the cited pages support both facts. The exact quote attributed to the final's article does not appear in the truncated text, but the page says Torres scored in extra time for a 1–0 win and was man of the match, and his own article says he scored the only goal in the final.",
+ "id": "R1",
+ "answer_line": "ANSWER: Ferran Torres scored the only goal (Spain 1–0 Argentina, aet); he was born in Foios, Valencian Community, Spain.",
+ "n_urls": 3,
+ "judge_tokens": {
+  "input_tokens": 14393,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 585,
+  "output_tokens_details": {
+   "thinking_tokens": 323
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ }
+}

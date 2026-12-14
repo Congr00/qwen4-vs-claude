@@ -1,0 +1,35 @@
+{
+ "correct": "yes",
+ "false_premise_detected": null,
+ "wrong_claims": [],
+ "citations": [
+  {
+   "url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_final",
+   "supports": "yes"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Ferran_Torres",
+   "supports": "yes"
+  }
+ ],
+ "comment": "The answer names Ferran Torres as the scorer (Spain 1-0 Argentina after extra time, 106th minute) and Foios as his birthplace, matching the key; the cached final page was truncated before the 106th-minute detail, but its lead confirms Torres scored from a Nico Williams header in extra time, and the Torres page confirms Foios.",
+ "id": "R1",
+ "answer_line": "ANSWER: Ferran Torres scored the only goal of the 2026 FIFA World Cup final (Spain 1–0 Argentina, after extra time, 106'); he was born in Foios, Valencian Community, Spain.",
+ "n_urls": 2,
+ "judge_tokens": {
+  "input_tokens": 11929,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 620,
+  "output_tokens_details": {
+   "thinking_tokens": 379
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ }
+}

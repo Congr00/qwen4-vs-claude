@@ -1,0 +1,39 @@
+{
+ "correct": "yes",
+ "false_premise_detected": null,
+ "wrong_claims": [],
+ "citations": [
+  {
+   "url": "https://www.aljazeera.com/sports/2026/7/19/spain-battle-past-10-man-argentina-1-0-in-extra-time-to-win-2026-world-cup",
+   "supports": "yes"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/07/19/spain-wins-the-world-cup-by-beating-argentina-1-0-on-ferran-torres-goal-in-extra-time.html",
+   "supports": "yes"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Ferran_Torres",
+   "supports": "yes"
+  }
+ ],
+ "comment": "The answer names Ferran Torres and Foios (Valencia province), matching the key. The 106th minute, 1-0 score and date are also correct, and the cited pages support each fact.",
+ "id": "R1",
+ "answer_line": "ANSWER: Ferran Torres scored the only goal; he was born in Foios (province of Valencia), Spain.",
+ "n_urls": 3,
+ "judge_tokens": {
+  "input_tokens": 13842,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 291,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ }
+}

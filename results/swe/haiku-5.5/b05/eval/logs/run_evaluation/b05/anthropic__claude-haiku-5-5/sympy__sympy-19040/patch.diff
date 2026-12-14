@@ -1,0 +1,58 @@
+diff --git a/sympy/polys/factortools.py b/sympy/polys/factortools.py
+index c6a5f9f063..ecb75d4335 100644
+--- a/sympy/polys/factortools.py
++++ b/sympy/polys/factortools.py
+@@ -52,13 +52,14 @@
+     dup_monic, dmp_ground_monic,
+     dup_primitive, dmp_ground_primitive,
+     dmp_eval_tail,
+-    dmp_eval_in, dmp_diff_eval_in,
++    dmp_eval_in, dmp_diff_eval_in, dmp_diff_in,
+     dmp_compose,
+     dup_shift, dup_mirror)
+ 
+ from sympy.polys.euclidtools import (
+     dmp_primitive,
+-    dup_inner_gcd, dmp_inner_gcd)
++    dup_inner_gcd, dmp_inner_gcd,
++    dmp_gcd)
+ 
+ from sympy.polys.sqfreetools import (
+     dup_sqf_p,
+@@ -1135,6 +1136,27 @@ def dup_ext_factor(f, K):
+     return lc, factors
+ 
+ 
++def dmp_radical(f, u, K):
++    """
++    Return the radical of ``f`` in ``K[X]``, i.e. ``f`` divided by the
++    gcd of ``f`` and all its partial derivatives.
++
++    Unlike ``dmp_sqf_part``, which only differentiates with respect to the
++    main variable, this removes repeated factors in every variable.
++    """
++    G = f
++
++    for j in range(u + 1):
++        G = dmp_gcd(G, dmp_diff_in(f, 1, j, u, K), u, K)
++
++    f = dmp_quo(f, G, u, K)
++
++    if K.is_Field:
++        return dmp_ground_monic(f, u, K)
++    else:
++        return dmp_ground_primitive(f, u, K)[1]
++
++
+ def dmp_ext_factor(f, u, K):
+     """Factor multivariate polynomials over algebraic number fields. """
+     if not u:
+@@ -1146,7 +1168,7 @@ def dmp_ext_factor(f, u, K):
+     if all(d <= 0 for d in dmp_degree_list(f, u)):
+         return lc, []
+ 
+-    f, F = dmp_sqf_part(f, u, K), f
++    f, F = dmp_radical(f, u, K), f
+     s, g, r = dmp_sqf_norm(f, u, K)
+ 
+     factors = dmp_factor_list_include(r, u, K.dom)

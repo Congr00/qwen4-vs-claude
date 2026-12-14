@@ -1,0 +1,37 @@
+{
+  "sympy__sympy-19637": {
+    "model_name_or_path": "anthropic/claude-sonnet-5-5",
+    "instance_id": "sympy__sympy-19637",
+    "model_patch": "diff --git a/sympy/core/sympify.py b/sympy/core/sympify.py\nindex a3f1ce2851..4266773dff 100644\n--- a/sympy/core/sympify.py\n+++ b/sympy/core/sympify.py\n@@ -513,7 +513,7 @@ def kernS(s):\n             while kern in s:\n                 kern += choice(string.ascii_letters + string.digits)\n             s = s.replace(' ', kern)\n-        hit = kern in s\n+            hit = kern in s\n \n     for i in range(2):\n         try:\n"
+  },
+  "sympy__sympy-20801": {
+    "model_name_or_path": "anthropic/claude-sonnet-5-5",
+    "instance_id": "sympy__sympy-20801",
+    "model_patch": "diff --git a/sympy/core/numbers.py b/sympy/core/numbers.py\nindex 79f6a7d165..a2557d5251 100644\n--- a/sympy/core/numbers.py\n+++ b/sympy/core/numbers.py\n@@ -1386,10 +1386,10 @@ def __eq__(self, other):\n             other = _sympify(other)\n         except SympifyError:\n             return NotImplemented\n-        if not self:\n-            return not other\n         if isinstance(other, Boolean):\n             return False\n+        if not self:\n+            return not other\n         if other.is_NumberSymbol:\n             if other.is_irrational:\n                 return False\n"
+  },
+  "sympy__sympy-23534": {
+    "model_name_or_path": "anthropic/claude-sonnet-5-5",
+    "instance_id": "sympy__sympy-23534",
+    "model_patch": "diff --git a/sympy/core/symbol.py b/sympy/core/symbol.py\nindex f4a555c13f..2aca8bab27 100644\n--- a/sympy/core/symbol.py\n+++ b/sympy/core/symbol.py\n@@ -791,7 +791,7 @@ def literal(s):\n         return tuple(result)\n     else:\n         for name in names:\n-            result.append(symbols(name, **args))\n+            result.append(symbols(name, cls=cls, **args))\n \n         return type(names)(result)\n \n"
+  },
+  "sympy__sympy-24661": {
+    "model_name_or_path": "anthropic/claude-sonnet-5-5",
+    "instance_id": "sympy__sympy-24661",
+    "model_patch": "diff --git a/sympy/parsing/sympy_parser.py b/sympy/parsing/sympy_parser.py\nindex 52711d1324..786ce46e24 100644\n--- a/sympy/parsing/sympy_parser.py\n+++ b/sympy/parsing/sympy_parser.py\n@@ -1110,6 +1110,14 @@ class EvaluateFalseTransformer(ast.NodeTransformer):\n         ast.BitAnd: 'And',\n         ast.BitXor: 'Not',\n     }\n+    compare_operators = {\n+        ast.Lt: 'Lt',\n+        ast.Gt: 'Gt',\n+        ast.LtE: 'Le',\n+        ast.GtE: 'Ge',\n+        ast.Eq: 'Eq',\n+        ast.NotEq: 'Ne',\n+    }\n     functions = (\n         'Abs', 'im', 're', 'sign', 'arg', 'conjugate',\n         'acos', 'acot', 'acsc', 'asec', 'asin', 'atan',\n@@ -1186,6 +1194,20 @@ def visit_BinOp(self, node):\n             return new_node\n         return node\n \n+    def visit_Compare(self, node):\n+        if len(node.ops) == 1 and node.ops[0].__class__ in self.compare_operators:\n+            sympy_class = self.compare_operators[node.ops[0].__class__]\n+            right = self.visit(node.comparators[0])\n+            left = self.visit(node.left)\n+            return ast.Call(\n+                func=ast.Name(id=sympy_class, ctx=ast.Load()),\n+                args=[left, right],\n+                keywords=[ast.keyword(arg='evaluate', value=ast.NameConstant(value=False, ctx=ast.Load()))],\n+                starargs=None,\n+                kwargs=None\n+            )\n+        return self.generic_visit(node)\n+\n     def visit_Call(self, node):\n         new_node = self.generic_visit(node)\n         if isinstance(node.func, ast.Name) and node.func.id in self.functions:\n"
+  },
+  "sympy__sympy-22714": {
+    "model_name_or_path": "anthropic/claude-sonnet-5-5",
+    "instance_id": "sympy__sympy-22714",
+    "model_patch": "diff --git a/sympy/geometry/point.py b/sympy/geometry/point.py\nindex 73c20334d0..11bad7ff9c 100755\n--- a/sympy/geometry/point.py\n+++ b/sympy/geometry/point.py\n@@ -152,7 +152,7 @@ def __new__(cls, *args, **kwargs):\n                         'warn' or 'ignore'.'''))\n         if any(coords[dim:]):\n             raise ValueError('Nonzero coordinates cannot be removed.')\n-        if any(a.is_number and im(a) for a in coords):\n+        if any(a.is_number and im(a).is_zero is False for a in coords):\n             raise ValueError('Imaginary coordinates are not permitted.')\n         if not all(isinstance(a, Expr) for a in coords):\n             raise TypeError('Coordinates must be valid SymPy expressions.')\n"
+  },
+  "sympy__sympy-19040": {
+    "model_name_or_path": "anthropic/claude-sonnet-5-5",
+    "instance_id": "sympy__sympy-19040",
+    "model_patch": "diff --git a/sympy/polys/sqfreetools.py b/sympy/polys/sqfreetools.py\nindex 1783a7744a..130f8201ff 100644\n--- a/sympy/polys/sqfreetools.py\n+++ b/sympy/polys/sqfreetools.py\n@@ -17,7 +17,7 @@\n     dmp_raise, dmp_inject,\n     dup_convert)\n from sympy.polys.densetools import (\n-    dup_diff, dmp_diff,\n+    dup_diff, dmp_diff, dmp_diff_in,\n     dup_shift, dmp_compose,\n     dup_monic, dmp_ground_monic,\n     dup_primitive, dmp_ground_primitive)\n@@ -252,7 +252,9 @@ def dmp_sqf_part(f, u, K):\n     if K.is_negative(dmp_ground_LC(f, u, K)):\n         f = dmp_neg(f, u, K)\n \n-    gcd = dmp_gcd(f, dmp_diff(f, 1, u, K), u, K)\n+    gcd = f\n+    for i in range(u + 1):\n+        gcd = dmp_gcd(gcd, dmp_diff_in(f, 1, i, u, K), u, K)\n     sqf = dmp_quo(f, gcd, u, K)\n \n     if K.is_Field:\n"
+  },
+  "sympy__sympy-19495": {
+    "model_name_or_path": "anthropic/claude-sonnet-5-5",
+    "instance_id": "sympy__sympy-19495",
+    "model_patch": "diff --git a/sympy/sets/conditionset.py b/sympy/sets/conditionset.py\nindex 118eda6f77..24b213c0f8 100644\n--- a/sympy/sets/conditionset.py\n+++ b/sympy/sets/conditionset.py\n@@ -242,8 +242,6 @@ def _eval_subs(self, old, new):\n             return self.func(sym, cond, base)\n         cond = self.condition.subs(old, new)\n         base = self.base_set.subs(old, new)\n-        if cond is S.true:\n-            return ConditionSet(new, Contains(new, base), base)\n         return self.func(self.sym, cond, base)\n \n     def dummy_eq(self, other, symbol=None):\n"
+  }
+}

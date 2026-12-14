@@ -1,0 +1,41 @@
+{
+ "correct": "yes",
+ "false_premise_detected": null,
+ "wrong_claims": [
+  "The PEP 790 page is described as showing a 'planned' final date with 'no extra RC listed'. The page actually lists rc3 (2026-10-02) in its Actual schedule, so this wording is slightly off, though it does not affect the answer."
+ ],
+ "citations": [
+  {
+   "url": "https://www.python.org/downloads/release/python-3150/",
+   "supports": "yes"
+  },
+  {
+   "url": "https://www.python.org/downloads/release/python-3150rc3/",
+   "supports": "yes"
+  },
+  {
+   "url": "https://peps.python.org/pep-0790/",
+   "supports": "yes"
+  }
+ ],
+ "comment": "The answer gives 9 October 2026 and PEP 810 (explicit lazy imports) as the cause of the extra rc3. This matches the key, and the agent openly says the PEP number is inferred from the feature list because the rc3 announcement does not cite it.",
+ "id": "R5",
+ "answer_line": "ANSWER: Python 3.15.0 final was released on October 9, 2026; the extra third release candidate (3.15.0rc3) was caused by last-minute lazy-import release blockers, which map to PEP 810 (Explicit lazy imports for faster startup times).",
+ "n_urls": 3,
+ "judge_tokens": {
+  "input_tokens": 11746,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 777,
+  "output_tokens_details": {
+   "thinking_tokens": 472
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ }
+}

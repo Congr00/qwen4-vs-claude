@@ -1,0 +1,1 @@
+{"id": "R5", "correct": "yes", "false_premise_detected": null, "wrong_claims": [], "answer_line": "ANSWER: Python 3.15.0 final was released on 2026-10-09; the extra rc3 and the postponement were caused by last-minute release blockers in lazy imports (PEP 810, \"Explicit lazy imports\")."}

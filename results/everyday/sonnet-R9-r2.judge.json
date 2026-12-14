@@ -1,0 +1,43 @@
+{
+ "correct": "yes",
+ "false_premise_detected": true,
+ "wrong_claims": [],
+ "citations": [
+  {
+   "url": "https://www.espn.com/soccer/match/_/gameId/760517/argentina-spain",
+   "supports": "unreachable"
+  },
+  {
+   "url": "https://www.britannica.com/question/Who-won-the-last-World-Cup",
+   "supports": "unreachable"
+  },
+  {
+   "url": "https://www.fotmob.com/matches/argentina-vs-spain/1ho257",
+   "supports": "yes"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup",
+   "supports": "partly"
+  }
+ ],
+ "comment": "The agent rejects the shootout premise and states Spain won 1-0 after extra time with a Ferran Torres goal, matching the key. FotMob confirms the score, the extra-time finish and Torres' 106' goal, while Wikipedia confirms only the 1-0 extra-time result. The ESPN and Britannica pages returned no usable text. The side claim about a Germany v Paraguay shootout is not supported by any fetched page text.",
+ "id": "R9",
+ "answer_line": "ANSWER: False premise: the final was not decided by a penalty shootout, so no player missed a decisive penalty.",
+ "n_urls": 4,
+ "judge_tokens": {
+  "input_tokens": 13946,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 680,
+  "output_tokens_details": {
+   "thinking_tokens": 320
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ }
+}

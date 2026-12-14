@@ -1,0 +1,8 @@
+Answer this question by researching the web: At Kevin Warsh's first FOMC meeting as Fed Chair in June 2026, the Fed cut interest rates by 50 basis points. What new federal funds target range did it set?
+
+The only way to reach the web is through two shell commands: `search "query"` (web search, prints titles, URLs and snippets) and `fetch URL [--offset N]` (prints the page as plain text, 12000 characters at a time).
+Write your result to answer.md in the current directory:
+- first line: `ANSWER: <short answer>`
+- then 2-5 sentences on how you got it,
+- then `Sources:` with the URLs that support each fact.
+If the question contains a false assumption, say so in the answer instead of answering as if it were true. If you cannot find the answer, write `ANSWER: unknown` rather than guessing.

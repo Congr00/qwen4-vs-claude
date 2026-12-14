@@ -1,0 +1,43 @@
+{
+ "correct": "yes",
+ "false_premise_detected": null,
+ "wrong_claims": [],
+ "citations": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Jerome_Powell",
+   "supports": "yes"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Kevin_Warsh",
+   "supports": "partly"
+  },
+  {
+   "url": "https://www.wsj.com/articles/kevin-warsh-is-confirmed-as-fed-chair-in-54-45-senate-vote",
+   "supports": "unreachable"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-05-13/senate-confirms-kevin-warsh-to-lead-fed-in-narrowest-ever-vote",
+   "supports": "unreachable"
+  }
+ ],
+ "comment": "The answer names Kevin Warsh and the 54–45 Chair confirmation vote on May 13, 2026, matching the key, and treats the 49–44 and 51–45 votes as separate procedural and Board-seat votes. The cached Warsh page is truncated before the confirmation details, so it only partly supports the specific numbers. The WSJ and Bloomberg pages could not be fetched.",
+ "id": "R6",
+ "answer_line": "ANSWER: Kevin Warsh succeeded Jerome Powell as Chair of the Federal Reserve (assuming office May 22, 2026); the Senate confirmed him as Chair on May 13, 2026 by a 54–45 vote — the narrowest confirmation vote for a Fed chair in U.S. history.",
+ "n_urls": 4,
+ "judge_tokens": {
+  "input_tokens": 12254,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 683,
+  "output_tokens_details": {
+   "thinking_tokens": 296
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ }
+}

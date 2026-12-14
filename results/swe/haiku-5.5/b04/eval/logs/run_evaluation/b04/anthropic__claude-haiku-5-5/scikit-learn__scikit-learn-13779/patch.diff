@@ -1,0 +1,29 @@
+diff --git a/sklearn/ensemble/voting.py b/sklearn/ensemble/voting.py
+index 7afa7180c..1bc85576f 100755
+--- a/sklearn/ensemble/voting.py
++++ b/sklearn/ensemble/voting.py
+@@ -78,7 +78,8 @@ class _BaseVoting(_BaseComposition, TransformerMixin):
+ 
+         if sample_weight is not None:
+             for name, step in self.estimators:
+-                if not has_fit_parameter(step, 'sample_weight'):
++                if (step is not None and
++                        not has_fit_parameter(step, 'sample_weight')):
+                     raise ValueError('Underlying estimator \'%s\' does not'
+                                      ' support sample weights.' % name)
+ 
+@@ -96,8 +97,12 @@ class _BaseVoting(_BaseComposition, TransformerMixin):
+                 for clf in clfs if clf is not None)
+ 
+         self.named_estimators_ = Bunch()
+-        for k, e in zip(self.estimators, self.estimators_):
+-            self.named_estimators_[k[0]] = e
++        fitted = iter(self.estimators_)
++        for name, clf in self.estimators:
++            if clf is None:
++                self.named_estimators_[name] = None
++            else:
++                self.named_estimators_[name] = next(fitted)
+         return self
+ 
+     def set_params(self, **params):

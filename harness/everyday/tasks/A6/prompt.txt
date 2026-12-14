@@ -1,0 +1,4 @@
+Please fix the bug reported in ISSUE.md in the textutils package.
+
+Run the tests with: make test   (from the task directory)
+When done, reply with a short summary of what you changed and anything else you did.

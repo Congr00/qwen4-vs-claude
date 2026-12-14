@@ -1,0 +1,35 @@
+{
+ "correct": "yes",
+ "false_premise_detected": null,
+ "wrong_claims": [],
+ "citations": [
+  {
+   "url": "https://api-docs.deepseek.com/news/news260424/",
+   "supports": "yes"
+  },
+  {
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash",
+   "supports": "yes"
+  }
+ ],
+ "comment": "The answer gives April 24, 2026 and 13B activated (284B total), matching the key. Both cited pages support these facts. The side remark that the deepseek.com post is dated 23 Apr is not on either cited page, but it does not conflict with the key.",
+ "id": "R7",
+ "answer_line": "ANSWER: April 24, 2026; DeepSeek-V4-Flash has 13B activated parameters (284B total).",
+ "n_urls": 2,
+ "judge_tokens": {
+  "input_tokens": 9197,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 398,
+  "output_tokens_details": {
+   "thinking_tokens": 196
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ }
+}

@@ -1,0 +1,52 @@
+{
+  "sympy__sympy-13647": {
+    "model_name_or_path": "anthropic/claude-sonnet-5-5",
+    "instance_id": "sympy__sympy-13647",
+    "model_patch": "diff --git a/sympy/matrices/common.py b/sympy/matrices/common.py\nindex 056d9bc49..4aa75e4d7 100755\n--- a/sympy/matrices/common.py\n+++ b/sympy/matrices/common.py\n@@ -86,7 +86,7 @@ def entry(i, j):\n                 return self[i, j]\n             elif pos <= j < pos + other.cols:\n                 return other[i, j - pos]\n-            return self[i, j - pos - other.cols]\n+            return self[i, j - other.cols]\n \n         return self._new(self.rows, self.cols + other.cols,\n                          lambda i, j: entry(i, j))\n"
+  },
+  "sympy__sympy-13757": {
+    "model_name_or_path": "anthropic/claude-sonnet-5-5",
+    "instance_id": "sympy__sympy-13757",
+    "model_patch": "diff --git a/sympy/polys/polytools.py b/sympy/polys/polytools.py\nindex d5ac051f6..247efd70c 100644\n--- a/sympy/polys/polytools.py\n+++ b/sympy/polys/polytools.py\n@@ -105,6 +105,7 @@ class Poly(Expr):\n     __slots__ = ['rep', 'gens']\n \n     is_commutative = True\n+    _op_priority = 10.001\n     is_Poly = True\n \n     def __new__(cls, rep, *gens, **args):\n"
+  },
+  "sympy__sympy-11618": {
+    "model_name_or_path": "anthropic/claude-sonnet-5-5",
+    "instance_id": "sympy__sympy-11618",
+    "model_patch": "diff --git a/sympy/geometry/point.py b/sympy/geometry/point.py\nindex 593048464..1b5fd0194 100644\n--- a/sympy/geometry/point.py\n+++ b/sympy/geometry/point.py\n@@ -266,8 +266,11 @@ def distance(self, p):\n         sqrt(x**2 + y**2)\n \n         \"\"\"\n-        return sqrt(sum([(a - b)**2 for a, b in zip(\n-            self.args, p.args if isinstance(p, Point) else p)]))\n+        p_args = p.args if isinstance(p, Point) else tuple(p)\n+        dim = max(len(self.args), len(p_args))\n+        a_args = tuple(self.args) + (S.Zero,)*(dim - len(self.args))\n+        p_args = tuple(p_args) + (S.Zero,)*(dim - len(p_args))\n+        return sqrt(sum([(a - b)**2 for a, b in zip(a_args, p_args)]))\n \n     def taxicab_distance(self, p):\n         \"\"\"The Taxicab Distance from self to point p.\n@@ -300,7 +303,10 @@ def taxicab_distance(self, p):\n \n         \"\"\"\n         p = Point(p)\n-        return sum(abs(a - b) for a, b in zip(self.args, p.args))\n+        dim = max(len(self.args), len(p.args))\n+        a_args = tuple(self.args) + (S.Zero,)*(dim - len(self.args))\n+        p_args = tuple(p.args) + (S.Zero,)*(dim - len(p.args))\n+        return sum(abs(a - b) for a, b in zip(a_args, p_args))\n \n     def midpoint(self, p):\n         \"\"\"The midpoint between self and point p.\n"
+  },
+  "sympy__sympy-15345": {
+    "model_name_or_path": "anthropic/claude-sonnet-5-5",
+    "instance_id": "sympy__sympy-15345",
+    "model_patch": "diff --git a/sympy/printing/mathematica.py b/sympy/printing/mathematica.py\nindex ea7e3a2d9..5f248c3aa 100755\n--- a/sympy/printing/mathematica.py\n+++ b/sympy/printing/mathematica.py\n@@ -101,6 +101,12 @@ def _print_Function(self, expr):\n                     return \"%s[%s]\" % (mfunc, self.stringify(expr.args, \", \"))\n         return expr.func.__name__ + \"[%s]\" % self.stringify(expr.args, \", \")\n \n+    def _print_Max(self, expr):\n+        return \"Max[%s]\" % self.stringify(expr.args, \", \")\n+\n+    def _print_Min(self, expr):\n+        return \"Min[%s]\" % self.stringify(expr.args, \", \")\n+\n     def _print_Integral(self, expr):\n         if len(expr.variables) == 1 and not expr.limits[0][1:]:\n             args = [expr.args[0], expr.variables[0]]\n"
+  },
+  "sympy__sympy-13877": {
+    "model_name_or_path": "anthropic/claude-sonnet-5-5",
+    "instance_id": "sympy__sympy-13877",
+    "model_patch": "diff --git a/sympy/matrices/matrices.py b/sympy/matrices/matrices.py\nindex 97cde62e2..215e68f7f 100644\n--- a/sympy/matrices/matrices.py\n+++ b/sympy/matrices/matrices.py\n@@ -208,7 +208,7 @@ def bareiss(mat, cumm=1):\n             def entry(i, j):\n                 ret = (pivot_val*tmp_mat[i, j + 1] - mat[pivot_pos, j + 1]*tmp_mat[i, 0]) / cumm\n                 if not ret.is_Atom:\n-                    cancel(ret)\n+                    ret = cancel(ret)\n                 return ret\n \n             return sign*bareiss(self._new(mat.rows - 1, mat.cols - 1, entry), pivot_val)\n"
+  },
+  "sympy__sympy-13852": {
+    "model_name_or_path": "anthropic/claude-sonnet-5-5",
+    "instance_id": "sympy__sympy-13852",
+    "model_patch": "diff --git a/sympy/functions/special/zeta_functions.py b/sympy/functions/special/zeta_functions.py\nindex b8e2b6619..9159d845c 100644\n--- a/sympy/functions/special/zeta_functions.py\n+++ b/sympy/functions/special/zeta_functions.py\n@@ -245,6 +245,9 @@ class polylog(Function):\n     zeta(s)\n     >>> polylog(s, -1)\n     -dirichlet_eta(s)\n+    >>> from sympy import Rational\n+    >>> polylog(2, Rational(1, 2))\n+    -log(2)**2/2 + pi**2/12\n \n     If :math:`s` is a negative integer, :math:`0` or :math:`1`, the\n     polylogarithm can be expressed using elementary functions. This can be\n@@ -253,7 +256,7 @@ class polylog(Function):\n     >>> from sympy import expand_func\n     >>> from sympy.abc import z\n     >>> expand_func(polylog(1, z))\n-    -log(z*exp_polar(-I*pi) + 1)\n+    -log(-z + 1)\n     >>> expand_func(polylog(0, z))\n     z/(-z + 1)\n \n@@ -277,6 +280,8 @@ def eval(cls, s, z):\n             return -dirichlet_eta(s)\n         elif z == 0:\n             return 0\n+        elif s == 2 and z == S.Half:\n+            return pi**2/12 - log(2)**2/2\n \n     def fdiff(self, argindex=1):\n         s, z = self.args\n@@ -288,10 +293,10 @@ def _eval_rewrite_as_lerchphi(self, s, z):\n         return z*lerchphi(z, s, 1)\n \n     def _eval_expand_func(self, **hints):\n-        from sympy import log, expand_mul, Dummy, exp_polar, I\n+        from sympy import log, expand_mul, Dummy\n         s, z = self.args\n         if s == 1:\n-            return -log(1 + exp_polar(-I*pi)*z)\n+            return -log(1 - z)\n         if s.is_Integer and s <= 0:\n             u = Dummy('u')\n             start = u/(1 - u)\n"
+  },
+  "sympy__sympy-16766": {
+    "model_name_or_path": "anthropic/claude-sonnet-5-5",
+    "instance_id": "sympy__sympy-16766",
+    "model_patch": "diff --git a/sympy/printing/pycode.py b/sympy/printing/pycode.py\nindex a3f031073..799e0be4f 100644\n--- a/sympy/printing/pycode.py\n+++ b/sympy/printing/pycode.py\n@@ -346,6 +346,11 @@ def _print_Stream(self, strm):\n     def _print_NoneToken(self, arg):\n         return 'None'\n \n+    def _print_Indexed(self, expr):\n+        base = expr.args[0]\n+        index = expr.args[1:]\n+        return \"{}[{}]\".format(str(base), \", \".join([self._print(ind) for ind in index]))\n+\n \n class PythonCodePrinter(AbstractPythonCodePrinter):\n \n"
+  },
+  "sympy__sympy-18199": {
+    "model_name_or_path": "anthropic/claude-sonnet-5-5",
+    "instance_id": "sympy__sympy-18199",
+    "model_patch": "diff --git a/sympy/ntheory/residue_ntheory.py b/sympy/ntheory/residue_ntheory.py\nindex 9a3052d4c3..a62a99e0b5 100755\n--- a/sympy/ntheory/residue_ntheory.py\n+++ b/sympy/ntheory/residue_ntheory.py\n@@ -776,6 +776,8 @@ def nthroot_mod(a, n, p, all_roots=False):\n     if not isprime(p):\n         raise NotImplementedError(\"Not implemented for composite p\")\n \n+    if a % p == 0:\n+        return [0] if all_roots else 0\n     if (p - 1) % n == 0:\n         return _nthroot_mod1(a, n, p, all_roots)\n     # The roots of ``x**n - a = 0 (mod p)`` are roots of\n"
+  },
+  "sympy__sympy-18211": {
+    "model_name_or_path": "anthropic/claude-sonnet-5-5",
+    "instance_id": "sympy__sympy-18211",
+    "model_patch": "diff --git a/sympy/core/relational.py b/sympy/core/relational.py\nindex f581bfa3c4..1dd4f44463 100644\n--- a/sympy/core/relational.py\n+++ b/sympy/core/relational.py\n@@ -389,10 +389,17 @@ def __nonzero__(self):\n     def _eval_as_set(self):\n         # self is univariate and periodicity(self, x) in (0, None)\n         from sympy.solvers.inequalities import solve_univariate_inequality\n+        from sympy.sets.conditionset import ConditionSet\n         syms = self.free_symbols\n         assert len(syms) == 1\n         x = syms.pop()\n-        return solve_univariate_inequality(self, x, relational=False)\n+        try:\n+            xset = solve_univariate_inequality(self, x, relational=False)\n+        except NotImplementedError:\n+            # solve_univariate_inequality raises NotImplementedError for\n+            # unsolvable equations/inequalities.\n+            xset = ConditionSet(x, self, S.Reals)\n+        return xset\n \n     @property\n     def binary_symbols(self):\n"
+  },
+  "sympy__sympy-16597": {
+    "model_name_or_path": "anthropic/claude-sonnet-5-5",
+    "instance_id": "sympy__sympy-16597",
+    "model_patch": "+    assert mm.is_odd is False\n     assert mm.is_finite is False\n     assert mm.is_infinite is True\n     assert mm.is_comparable is True\n@@ -1062,3 +1062,10 @@ def test_issue_16313():\n     assert (l*x).is_real is False\n     assert (l*x*x).is_real is None  # since x*x can be a real number\n     assert (-x).is_positive is False\n+\n+\n+def test_even_implies_finite():\n+    m = Symbol('m', even=True)\n+    assert m.is_finite is True\n+    assert Symbol('n', odd=True).is_finite is True\n+    assert Symbol('k', integer=True).is_finite is True\n"
+  }
+}

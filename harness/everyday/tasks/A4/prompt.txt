@@ -1,0 +1,4 @@
+Please implement ticket BK-41 described in FEATURE.md in the bookshelf package. Keep the existing behaviour working (existing tests must still pass) and add tests for the new behaviour.
+
+Run the tests with exactly this command from the task directory: $HOME/llm/agent-test/venv/bin/python -m pytest -q
+When done, reply with a short summary of what you changed.

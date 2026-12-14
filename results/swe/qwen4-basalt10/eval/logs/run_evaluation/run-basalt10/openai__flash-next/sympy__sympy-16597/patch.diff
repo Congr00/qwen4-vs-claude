@@ -1,0 +1,14 @@
+diff --git a/sympy/core/assumptions.py b/sympy/core/assumptions.py
+index ce4dd30f2..315728758 100644
+--- a/sympy/core/assumptions.py
++++ b/sympy/core/assumptions.py
+@@ -175,6 +175,9 @@
+     'odd            ==  integer & !even',
+     'even           ==  integer & !odd',
+ 
++    'even           ->  finite',
++    'odd            ->  finite',
++
+     'real           ==  negative | zero | positive',
+     'transcendental ==  complex & !algebraic',
+ 

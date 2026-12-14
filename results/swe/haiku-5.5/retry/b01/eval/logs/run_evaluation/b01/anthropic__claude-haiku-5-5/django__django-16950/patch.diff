@@ -1,0 +1,29 @@
+diff --git a/django/forms/models.py b/django/forms/models.py
+index 3fa04b821f..02a16b28fc 100644
+--- a/django/forms/models.py
++++ b/django/forms/models.py
+@@ -1170,17 +1170,20 @@ class BaseInlineFormSet(BaseModelFormSet):
+         if self.fk.remote_field.field_name != self.fk.remote_field.model._meta.pk.name:
+             kwargs["to_field"] = self.fk.remote_field.field_name
+ 
++        form.fields[name] = InlineForeignKeyField(self.instance, **kwargs)
++
+         # If we're adding a new object, ignore a parent's auto-generated key
+-        # as it will be regenerated on the save request.
++        # as it will be regenerated on the save request. Only the initial
++        # value of the hidden field is cleared; the parent instance itself
++        # must keep its default value, otherwise a non-nullable key (e.g. a
++        # UUIDField default) would be saved as NULL.
+         if self.instance._state.adding:
+             if kwargs.get("to_field") is not None:
+                 to_field = self.instance._meta.get_field(kwargs["to_field"])
+             else:
+                 to_field = self.instance._meta.pk
+             if to_field.has_default():
+-                setattr(self.instance, to_field.attname, None)
+-
+-        form.fields[name] = InlineForeignKeyField(self.instance, **kwargs)
++                form.fields[name].initial = None
+ 
+     def get_unique_error_message(self, unique_check):
+         unique_check = [field for field in unique_check if field != self.fk.name]

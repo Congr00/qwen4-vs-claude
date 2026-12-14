@@ -1,0 +1,6 @@
+Build a small command-line expense tracker in Python (standard library only) in this directory.
+- expenses.py with argparse subcommands: add <amount> <category> [--note TEXT] [--date YYYY-MM-DD], list [--category C] [--month YYYY-MM], report --month YYYY-MM (totals per category, sorted, plus a grand total), delete <id>.
+- Store data in SQLite (expenses.db next to the script, or the path in the EXPENSES_DB environment variable).
+- Validate input: positive amounts with at most 2 decimals, valid dates; print a clear error and exit with code 2 on bad input.
+- test_expenses.py with unittest tests covering every subcommand and the validation errors (use a temporary database).
+- Run the tests with python -m unittest and fix until they all pass. Then reply with a short summary.

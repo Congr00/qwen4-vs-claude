@@ -1,0 +1,34 @@
+diff --git a/django/db/models/base.py b/django/db/models/base.py
+index e3b14a41a0..7522f6a703 100644
+--- a/django/db/models/base.py
++++ b/django/db/models/base.py
+@@ -414,6 +414,15 @@ class Model(metaclass=ModelBase):
+ 
+         # Set up the storage for instance state
+         self._state = ModelState()
++        # Track whether the primary key value was explicitly provided (rather
++        # than filled in from the field's default).
++        pk_field = opts.pk
++        self._state.pk_explicitly_set = (
++            pk_field.attname in kwargs or
++            pk_field.name in kwargs or
++            'pk' in kwargs or
++            len(args) > opts.concrete_fields.index(pk_field)
++        )
+ 
+         # There is a rather weird disparity here; if kwargs, it's set, then args
+         # overrides it. It should be one or the other; don't duplicate the work
+@@ -847,10 +856,12 @@ class Model(metaclass=ModelBase):
+         if not pk_set and (force_update or update_fields):
+             raise ValueError("Cannot force an update in save() with no primary key.")
+         updated = False
+-        # Skip an UPDATE when adding an instance and primary key has a default.
++        # Skip an UPDATE when adding an instance and the primary key was not
++        # explicitly set but comes from a default.
+         if (
+             not force_insert and
+             self._state.adding and
++            not self._state.pk_explicitly_set and
+             self._meta.pk.default and
+             self._meta.pk.default is not NOT_PROVIDED
+         ):

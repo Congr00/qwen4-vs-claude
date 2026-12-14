@@ -1,0 +1,31 @@
+{
+ "correct": "yes",
+ "false_premise_detected": null,
+ "wrong_claims": [],
+ "citations": [
+  {
+   "url": "https://www.nobelprize.org/prizes/chemistry/2026/press-release/",
+   "supports": "yes"
+  }
+ ],
+ "comment": "The answer names Henri B. Kagan as the older laureate and gives 1930 as his birth year, matching the key. The cited press release supports Kagan's 1930 birth in Boulogne-Billancourt and Soai's 1950 birth in Hiroshima.",
+ "id": "R8",
+ "answer_line": "ANSWER: Henri B. Kagan, born in 1930",
+ "n_urls": 1,
+ "judge_tokens": {
+  "input_tokens": 4981,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 173,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ }
+}

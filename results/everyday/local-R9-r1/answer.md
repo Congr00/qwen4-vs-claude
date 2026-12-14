@@ -1,0 +1,6 @@
+ANSWER: The question contains a false assumption — the 2026 World Cup final was not decided by a penalty shootout. Spain beat Argentina 1–0 after extra time, with Ferran Torres scoring the only goal (assisted by a Nico Williams header), so no player missed a decisive penalty.
+
+I reached this via web research: the `search` command returned no results, so I fetched the Wikipedia article for the 2026 FIFA World Cup final directly. It confirms the match was played on July 19, 2026, at MetLife Stadium in East Rutherford, New Jersey, and that Spain won 1–0 after extra time — the scoreless deadlock went the distance until Ferran Torres scored, with Argentina (down to ten men after Enzo Fernández's red card) failing to register a shot in regulation. Since the match ended 1–0 in extra time with no shootout, the premise of a decisive missed penalty is false. (Notably, the penalty-shootout final was the 2022 edition, where Argentina beat France.)
+
+Sources:
+- https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_final

@@ -1,0 +1,30 @@
+diff --git a/django/db/models/sql/query.py b/django/db/models/sql/query.py
+index aaf35ee37c..9870d9c477 100644
+--- a/django/db/models/sql/query.py
++++ b/django/db/models/sql/query.py
+@@ -572,6 +572,13 @@ class Query(BaseExpression):
+         if self.distinct_fields != rhs.distinct_fields:
+             raise TypeError('Cannot combine queries with different distinct fields.')
+ 
++        # Work on a copy of rhs whose alias prefix doesn't clash with self's.
++        # Otherwise, aliases created for rhs joins while relabelling can
++        # collide with rhs aliases still to be relabelled (e.g. T4 -> T5 and
++        # T5 -> T6), which change_aliases() doesn't support.
++        rhs = rhs.clone()
++        rhs.bump_prefix(self)
++
+         # Work out how to relabel the rhs aliases, if necessary.
+         change_map = {}
+         conjunction = (connector == AND)
+@@ -591,7 +598,10 @@ class Query(BaseExpression):
+         reuse = set() if conjunction else set(self.alias_map)
+         # Base table must be present in the query - this is the same
+         # table on both sides.
+-        self.get_initial_alias()
++        base_alias = self.get_initial_alias()
++        # The rhs base table alias corresponds to the lhs base table alias.
++        if rhs.alias_map:
++            change_map[next(iter(rhs.alias_map))] = base_alias
+         joinpromoter = JoinPromoter(connector, 2, False)
+         joinpromoter.add_votes(
+             j for j in self.alias_map if self.alias_map[j].join_type == INNER)

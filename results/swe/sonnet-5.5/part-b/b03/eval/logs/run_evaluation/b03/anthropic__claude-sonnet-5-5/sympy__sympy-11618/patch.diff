@@ -1,0 +1,30 @@
+diff --git a/sympy/geometry/point.py b/sympy/geometry/point.py
+index 593048464..1b5fd0194 100644
+--- a/sympy/geometry/point.py
++++ b/sympy/geometry/point.py
+@@ -266,8 +266,11 @@ def distance(self, p):
+         sqrt(x**2 + y**2)
+ 
+         """
+-        return sqrt(sum([(a - b)**2 for a, b in zip(
+-            self.args, p.args if isinstance(p, Point) else p)]))
++        p_args = p.args if isinstance(p, Point) else tuple(p)
++        dim = max(len(self.args), len(p_args))
++        a_args = tuple(self.args) + (S.Zero,)*(dim - len(self.args))
++        p_args = tuple(p_args) + (S.Zero,)*(dim - len(p_args))
++        return sqrt(sum([(a - b)**2 for a, b in zip(a_args, p_args)]))
+ 
+     def taxicab_distance(self, p):
+         """The Taxicab Distance from self to point p.
+@@ -300,7 +303,10 @@ def taxicab_distance(self, p):
+ 
+         """
+         p = Point(p)
+-        return sum(abs(a - b) for a, b in zip(self.args, p.args))
++        dim = max(len(self.args), len(p.args))
++        a_args = tuple(self.args) + (S.Zero,)*(dim - len(self.args))
++        p_args = tuple(p.args) + (S.Zero,)*(dim - len(p.args))
++        return sum(abs(a - b) for a, b in zip(a_args, p_args))
+ 
+     def midpoint(self, p):
+         """The midpoint between self and point p.

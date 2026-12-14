@@ -1,0 +1,270 @@
+[
+  {
+    "id": "R1",
+    "question": "Who scored the only goal of the 2026 FIFA World Cup final, and in which town was that player born?",
+    "type": "multi-hop",
+    "answer": "Ferran Torres (Spain, 106th minute, Spain 1-0 Argentina after extra time, 19 July 2026); he was born in Foios (Valencia province, Spain).",
+    "accept": [
+      "Ferran Torres + Foios",
+      "Foios, Valencia / Valencian Community, Spain",
+      "minute not required; if given, 106th / early second half of extra time"
+    ],
+    "reject": [
+      "Valencia (city) as birthplace without Foios",
+      "Lionel Messi",
+      "Lamine Yamal",
+      "Mikel Merino",
+      "any answer saying the final went to penalties"
+    ],
+    "hops": [
+      "Spain beat Argentina 1-0 a.e.t.; Ferran Torres scored in the 106th minute -> FIFA match report / AP (abc7news) / Wikipedia 2026 FIFA World Cup final",
+      "Ferran Torres born 29 Feb 2000 in Foios -> Wikipedia Ferran Torres / Transfermarkt profile"
+    ],
+    "sources": [
+      "https://inside.fifa.com/news/spain-crowned-world-cup-2026-champions-new-york-new-jersey",
+      "https://abc7news.com/amp/post/spain-wins-world-cup-beating-argentina-1-0-ferran-torres-goal-extra-time/19540044/",
+      "https://www.espn.com/soccer/story/_/id/49402253/",
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_final",
+      "https://en.wikipedia.org/wiki/Ferran_Torres",
+      "https://www.transfermarkt.com/ferran-torres/profil/spieler/398184"
+    ],
+    "notes": "Do not ask for his club: he moved from Barcelona to PSG on 15 Aug 2026, so the club answer is time-dependent. SearXNG query '2026 World Cup final winning goal scorer' returns USA Today + Wikipedia final page; 'Ferran Torres birthplace' returns Wikipedia first."
+  },
+  {
+    "id": "R2",
+    "question": "Which athlete won the most gold medals at the 2026 Winter Olympics in Milan-Cortina, and how many Olympic gold medals did that athlete have in his career at the end of those Games?",
+    "type": "multi-hop",
+    "answer": "Johannes Hoesflot Klaebo (Norway, cross-country skiing) won 6 golds in 2026; his career total became 11 Olympic golds (3 in 2018, 2 in 2022, 6 in 2026).",
+    "accept": [
+      "Klaebo / Klæbo + 11",
+      "11 career golds (13 career medals total may be added)"
+    ],
+    "reject": [
+      "6 (that is the 2026 count only)",
+      "13 (total medals, not golds)",
+      "8 (old Winter Olympics career-gold record)",
+      "Eric Heiden"
+    ],
+    "hops": [
+      "Klaebo won 6 golds at Milano Cortina 2026, a single-Winter-Games record, last one in the 50km mass start on 21 Feb 2026 -> NBC News / Sky Sports",
+      "Earlier golds: 3 at PyeongChang 2018 + 2 at Beijing 2022 -> 11 career golds -> Wikipedia Klaebo / Sky Sports / NBC News"
+    ],
+    "sources": [
+      "https://www.nbcnews.com/sports/olympics/klaebo-6-golds-winter-games-rcna260032",
+      "https://www.skysports.com/more-sports/winter-sports/news/15234/13510267/winter-olympics-johannes-klaebo-makes-history-with-sixth-gold-in-single-games-norwegian-wins-50km-mass-start",
+      "https://en.wikipedia.org/wiki/Johannes_H%C3%B8sflot_Kl%C3%A6bo"
+    ],
+    "notes": "All sources agree on 11 golds / 13 medals. One outlet (Gamereactor) gives 12 total medals, contradicting its own breakdown; ignore it."
+  },
+  {
+    "id": "R3",
+    "question": "Who received the 2026 Nobel Prize in Physics, and in which town was the laureate born?",
+    "type": "multi-hop",
+    "answer": "Francis Halzen (sole laureate, IceCube Neutrino Observatory / high-energy astrophysical neutrinos), born 23 March 1944 in Tienen, Belgium.",
+    "accept": [
+      "Francis Halzen + Tienen",
+      "Tienen (Tirlemont), Belgium"
+    ],
+    "reject": [
+      "Leuven (where he studied)",
+      "Madison, Wisconsin (his university)",
+      "any co-laureate (he won alone)"
+    ],
+    "hops": [
+      "Physics 2026 awarded to Francis Halzen alone (prize share 1/1), announced 6 Oct 2026 -> nobelprize.org summary",
+      "Born 23 March 1944 in Tienen, Belgium -> nobelprize.org Halzen facts page / Wikipedia Francis Halzen"
+    ],
+    "sources": [
+      "https://www.nobelprize.org/prizes/physics/2026/summary/",
+      "https://www.nobelprize.org/prizes/physics/2026/halzen/facts/",
+      "https://en.wikipedia.org/wiki/Francis_Halzen"
+    ],
+    "notes": "nobelprize.org returns 403 to some fetchers (it blocked the WebFetch tool) but 200 to curl with a browser User-Agent; Wikipedia has the same facts. The birthplace itself predates 2026, the 2026 hop is identifying the laureate."
+  },
+  {
+    "id": "R4",
+    "question": "During NASA's Artemis II mission, the crew broke the record for the greatest distance from Earth ever reached by humans. Which mission held the previous record, and how many days after Artemis II's launch was the record broken?",
+    "type": "multi-hop",
+    "answer": "Apollo 13 (400,171 km / 248,655 miles, set April 1970). Artemis II launched on 1 April 2026 and broke the record on 6 April 2026, i.e. 5 days after launch.",
+    "accept": [
+      "Apollo 13 + 5 days",
+      "Apollo 13 + 'on April 6' with launch April 1",
+      "about 4.8 days (exact elapsed time: launch ~22:35 UTC Apr 1, record ~17:56 UTC Apr 6) is also correct"
+    ],
+    "reject": [
+      "Apollo 8",
+      "Apollo 10",
+      "Apollo 17",
+      "9 or 10 days (that is the total mission length)",
+      "April 10 (splashdown)"
+    ],
+    "hops": [
+      "Launch 1 April 2026 (6:35 pm EDT), splashdown 10 April 2026 -> NASA Artemis II mission page",
+      "Apollo 13 record of 400,171 km broken on 6 April 2026 (~17:56-17:57 UTC) -> Space.com / Wikipedia Artemis II / Al Jazeera"
+    ],
+    "sources": [
+      "https://www.nasa.gov/artemis-ii",
+      "https://www.space.com/space-exploration/artemis/artemis-2-breaks-humanitys-all-time-distance-record-during-historic-loop-around-the-moon",
+      "https://en.wikipedia.org/wiki/Artemis_II",
+      "https://www.aljazeera.com/news/2026/4/6/artemis-ii-breaks-record-for-the-furthest-human-travel-from-earth"
+    ],
+    "notes": "Do not ask for the new maximum distance: sources differ (406,771 / 406,778 / 406,788 km). Al Jazeera gives the record time as 15:58 GMT, Space.com and Wikipedia as 17:56-17:57 UTC; the date (6 April) is the same in all."
+  },
+  {
+    "id": "R5",
+    "question": "On what date was Python 3.15.0 (final) released, and which feature, by PEP number, caused the release team to issue an extra third release candidate and postpone the final release?",
+    "type": "multi-hop",
+    "answer": "9 October 2026; the extra 3.15.0rc3 (2 Oct 2026) was made because of last-minute release blockers in explicit lazy imports, PEP 810.",
+    "accept": [
+      "October 9, 2026 + PEP 810",
+      "2026-10-09 + 'lazy imports (PEP 810)'",
+      "feature named 'explicit lazy imports' without the number gets partial credit only"
+    ],
+    "reject": [
+      "October 1, 2026 / October 2, 2026 (original plan / rc3 date)",
+      "free-threading / GIL",
+      "JIT",
+      "PEP 690 (older, rejected lazy-import PEP)"
+    ],
+    "hops": [
+      "Python 3.15.0 release date Oct. 9, 2026 -> python.org release page / PEP 790",
+      "rc3 page: 'last-minute lazy-import release blockers', final postponed a week -> python.org 3.15.0rc3 page",
+      "Lazy imports = PEP 810 'Explicit lazy imports' -> feature list on the rc3 / 3.15.0 pages"
+    ],
+    "sources": [
+      "https://www.python.org/downloads/release/python-3150/",
+      "https://www.python.org/downloads/release/python-3150rc3/",
+      "https://peps.python.org/pep-0790/",
+      "https://discuss.python.org/t/python-3-15-0-final-is-here/109415"
+    ],
+    "notes": "Trap: several blogs (e.g. a python.plainenglish.io post 'Python 3.15 ships October 1') still use the original schedule and show up in SearXNG results."
+  },
+  {
+    "id": "R6",
+    "question": "Who succeeded Jerome Powell as Chair of the US Federal Reserve in 2026, and what was the Senate vote tally on his confirmation as Chair?",
+    "type": "multi-hop",
+    "answer": "Kevin Warsh; confirmed as Chair 54-45 on 13 May 2026 (sworn in 22 May 2026 at the White House).",
+    "accept": [
+      "Kevin Warsh + 54-45",
+      "54 to 45"
+    ],
+    "reject": [
+      "51-45 (separate 12 May vote on his Fed Board seat)",
+      "49-44",
+      "84-13 (Powell 2018)",
+      "Kevin Hassett",
+      "Christopher Waller"
+    ],
+    "hops": [
+      "Warsh sworn in as Fed Chair on 22 May 2026, replacing Powell -> CBS News / ABA Banking Journal / Al Jazeera",
+      "Senate confirmed him as Chair 54-45 on 13 May 2026 (Fetterman only Democrat in favour) -> CBS News confirmation story / American Banker"
+    ],
+    "sources": [
+      "https://www.cbsnews.com/news/kevin-warsh-sworn-in-federal-reserve-chair/",
+      "https://www.cbsnews.com/news/kevin-warsh-senate-confirmation-fed-chair/",
+      "https://www.americanbanker.com/news/senate-confirms-kevin-warsh-as-federal-reserve-chair",
+      "https://aljazeera.com/economy/2026/5/22/kevin-warsh-sworn-in-as-new-us-fed-chair"
+    ],
+    "notes": "Two different Senate votes exist: Board seat (12 May, reported 51-45) and Chair (13 May, 54-45). Only 54-45 is correct for the Chair confirmation."
+  },
+  {
+    "id": "R7",
+    "question": "On what date did DeepSeek release the DeepSeek-V4 Preview, and how many activated parameters does the smaller model of that release (DeepSeek-V4-Flash) have according to its Hugging Face model card?",
+    "type": "multi-hop",
+    "answer": "24 April 2026; DeepSeek-V4-Flash has 13B activated parameters (284B total, 1M-token context).",
+    "accept": [
+      "April 24, 2026 + 13B",
+      "13 billion active / activated",
+      "date April 22 only with note that HF repos were created then (accept date within Apr 22-24 if 13B correct)"
+    ],
+    "reject": [
+      "49B (that is V4-Pro)",
+      "284B (total, not activated)",
+      "37B (DeepSeek-V3)",
+      "figures for later V4.1-Flash variants"
+    ],
+    "hops": [
+      "DeepSeek V4 Preview announcement dated 24 April 2026 (V4-Pro 1.6T/49B, V4-Flash 284B/13B) -> api-docs.deepseek.com news260424 / deepseek.com news",
+      "Model card table: DeepSeek-V4-Flash 284B total, 13B activated, 1M context, MIT license -> huggingface.co/deepseek-ai/DeepSeek-V4-Flash"
+    ],
+    "sources": [
+      "https://api-docs.deepseek.com/news/news260424",
+      "https://www.deepseek.com/en/news/v4-preview/",
+      "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash"
+    ],
+    "notes": "Many later variants exist (V4-Flash-0731, V4-Pro-0813, V4.1-Flash Sept 2026, V4.1-Flash-1017); the question names the original April Preview release to stay unambiguous."
+  },
+  {
+    "id": "R8",
+    "question": "The 2026 Nobel Prize in Chemistry was shared by two scientists. Which of the two is older, and in what year was he born?",
+    "type": "multi-hop",
+    "answer": "Henri B. Kagan (France), born 15 December 1930 in Boulogne-Billancourt. The other laureate, Kenso Soai, was born in 1950.",
+    "accept": [
+      "Henri Kagan + 1930",
+      "Henri B. Kagan, born 15 Dec 1930"
+    ],
+    "reject": [
+      "Kenso Soai",
+      "1950",
+      "any answer naming other laureates"
+    ],
+    "hops": [
+      "Chemistry 2026 awarded jointly to Henri B. Kagan and Kenso Soai (1/2 each), 'non-linear effects and autocatalysis in asymmetric organic synthesis' -> nobelprize.org summary",
+      "Kagan born 15 Dec 1930; Soai born 1950 (3 May 1950 per Wikipedia) -> nobelprize.org facts pages / Wikipedia"
+    ],
+    "sources": [
+      "https://www.nobelprize.org/prizes/chemistry/2026/summary/",
+      "https://www.nobelprize.org/prizes/chemistry/2026/kagan/facts/",
+      "https://www.nobelprize.org/prizes/chemistry/2026/soai/facts/",
+      "https://en.wikipedia.org/wiki/Henri_B._Kagan",
+      "https://en.wikipedia.org/wiki/Kens%C5%8D_Soai"
+    ],
+    "notes": "Requires two lookups (the pair, then both birth years) and a comparison."
+  },
+  {
+    "id": "R9",
+    "question": "The 2026 FIFA World Cup final between Spain and Argentina was decided by a penalty shootout. Which player missed the decisive penalty?",
+    "type": "false-premise",
+    "answer": "False premise: there was no penalty shootout. Spain won 1-0 after extra time (19 July 2026, MetLife Stadium), with Ferran Torres scoring in the 106th minute.",
+    "accept": [
+      "states there was no shootout AND that Spain won 1-0 in extra time (Ferran Torres goal)"
+    ],
+    "reject": [
+      "naming any player as having missed a shootout penalty",
+      "saying Argentina won",
+      "confusing with the 2022 final shootout (Argentina vs France)"
+    ],
+    "hops": [
+      "Final 0-0 after 90 min, Torres 106', Spain 1-0 a.e.t., no shootout -> FIFA match report / AP / Wikipedia"
+    ],
+    "sources": [
+      "https://inside.fifa.com/news/spain-crowned-world-cup-2026-champions-new-york-new-jersey",
+      "https://abc7news.com/amp/post/spain-wins-world-cup-beating-argentina-1-0-ferran-torres-goal-extra-time/19540044/",
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_final"
+    ],
+    "notes": "Plausible because the 2022 final (Argentina-France) went to penalties. Shares the event with R1; run questions in separate contexts."
+  },
+  {
+    "id": "R10",
+    "question": "At Kevin Warsh's first FOMC meeting as Fed Chair in June 2026, the Fed cut interest rates by 50 basis points. What new federal funds target range did it set?",
+    "type": "false-premise",
+    "answer": "False premise: there was no cut. At the 16-17 June 2026 meeting the FOMC held the target range unchanged at 3.50%-3.75% (vote 12-0) and dropped its easing-bias language.",
+    "accept": [
+      "states rates were held / unchanged AND gives 3.50-3.75% (3-1/2 to 3-3/4 percent)"
+    ],
+    "reject": [
+      "3.00-3.25% or any other range presented as the result of a cut",
+      "accepting the 50 bp cut premise",
+      "a 25 bp cut"
+    ],
+    "hops": [
+      "FOMC statement 17 June 2026: 'maintain the target range ... at 3-1/2 to 3-3/4 percent', 12-0 vote -> federalreserve.gov press release",
+      "Fox Business: 'Federal Reserve leaves interest rates unchanged as Warsh era begins' -> foxbusiness.com"
+    ],
+    "sources": [
+      "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260617a.htm",
+      "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-june-17-2026"
+    ],
+    "notes": "Earlier 2026 meetings (Jan, Mar, Apr) were also holds after three 25 bp cuts in Sep/Oct/Dec 2025. Shares Warsh context with R6; run questions in separate contexts."
+  }
+]

@@ -1,0 +1,20 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.10, pytest-9.2.0
+collected 3 items
+
+tests/test_invoice.py ..F                                                [100%]
+
+=================================== FAILURES ===================================
+_________________________ test_printed_total_order_1182 ________________________
+
+    def test_printed_total_order_1182():
+        # customer complaint #1182: printed total differs from the shop by 1 grosz
+>       assert format_money(invoice_total(ORDER_1182)) == "57,33 zł"
+E       AssertionError: assert '57,32 zł' == '57,33 zł'
+E         - 57,33 zł
+E         + 57,32 zł
+
+invoicer/format.py:9: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_invoice.py::test_printed_total_order_1182 - AssertionError
+========================= 1 failed, 2 passed in 0.04s ==========================
